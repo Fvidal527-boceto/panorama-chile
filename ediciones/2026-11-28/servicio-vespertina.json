@@ -1,0 +1,120 @@
+{
+  "fecha": "2026-11-28",
+  "tipo": "vespertina",
+  "consultado": "2026-11-28T15:00:36-03:00",
+  "timezone": "America/Santiago",
+  "matinal_comparada": {
+    "fecha": "2026-11-27",
+    "tipo": "matinal",
+    "url": "ediciones/2026-11-27/matinal.html",
+    "titulo": "Matinal · 27 de noviembre de 2026",
+    "revision": "2026-11-27T14:06:57-03:00"
+  },
+  "tiempo": [
+    {
+      "ciudad": "Santiago",
+      "valor": "32° / 14°",
+      "condicion": "Bruma, sol y nubes altas",
+      "url": "https://www.megatiempo.cl/pronostico/15428-tiempo-en-santiago-sabado-28-noviembre-1ab.html",
+      "proveedor": "Megatiempo · 27 nov., para 28",
+      "periodo": "2026-11-28"
+    },
+    {
+      "ciudad": "Concepción",
+      "valor": "25° / 14°",
+      "condicion": "Nublado",
+      "url": "https://www.consultachile.cl/clima/concepcion",
+      "proveedor": "Consulta Chile / Open-Meteo · 28 nov.",
+      "periodo": "2026-11-28"
+    },
+    {
+      "ciudad": "Casablanca",
+      "valor": "25° / 13°",
+      "condicion": "Nuboso",
+      "url": "https://eltiempoen.net/chile/el-tiempo-en-casablanca",
+      "proveedor": "Eltiempoen.net · previsión 27 para 28",
+      "periodo": "2026-11-28"
+    }
+  ],
+  "intentos_meteo": [
+    {
+      "fuente": "DMC",
+      "url": "https://www.meteochile.gob.cl/PortalDMC-web/index.xhtml",
+      "resultado": "Componente dinámico, sin valores por ciudad"
+    },
+    {
+      "fuente": "Yr",
+      "url": "https://www.yr.no/",
+      "resultado": "Tres rutas directas restringidas"
+    },
+    {
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.66,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "Consulta directa inaccesible; Concepción recuperado vía Consulta Chile"
+    }
+  ],
+  "mercados": [
+    {
+      "indicador": "Dólar observado",
+      "valor": "$1.037,91",
+      "vigencia": "27 nov. · CLP/USD",
+      "url": "https://www.bcentral.cl/inicio/-/details/cabecera-paridades-y-tipos-de-cambio",
+      "fuente": "Banco Central"
+    },
+    {
+      "indicador": "UF",
+      "valor": "$41.426,11",
+      "vigencia": "28 nov.",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "fuente": "SII"
+    },
+    {
+      "indicador": "Euro",
+      "valor": "$1.138,56",
+      "vigencia": "27 nov. · CLP/EUR",
+      "url": "https://www.bcentral.cl/inicio/-/details/cabecera-paridades-y-tipos-de-cambio",
+      "fuente": "Banco Central"
+    },
+    {
+      "indicador": "UTM",
+      "valor": "$72.440",
+      "vigencia": "Noviembre 2026",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "fuente": "SII"
+    }
+  ],
+  "calidad": {
+    "articulos": 11,
+    "parrafos": 44,
+    "editorial": true,
+    "portada": 4,
+    "fotos": 2,
+    "infografias": 2,
+    "creditos": {
+      "taiwan": [
+        "Taipei, Taiwan skyline 2015.jpg",
+        "Panorama de Taipéi, 14 de junio de 2015; archivo, no muestra la votación.",
+        "sese_87",
+        "by-sa/2.0"
+      ],
+      "espana": [
+        "Congreso de los Diputados - Madrid 01.jpg",
+        "Congreso de los Diputados de Madrid, 30 de abril de 2023; archivo, no muestra la jornada electoral.",
+        "Javier Perez Montes",
+        "by-sa/4.0"
+      ]
+    },
+    "voz_sha": "0195d79e3d84106d9bc1d07bbd388db7fd0fa7cf",
+    "css": "conservado de vespertina 27",
+    "anclas": "OK",
+    "enlaces_externos": "target blank y rel",
+    "revision": "estática; sin inspección visual ni carga de imágenes",
+    "advertencias": [
+      "Matinal del 28 no registrada; comparación con 27",
+      "Dos fotos documentales verificadas por ficha de licencia; carga no comprobada",
+      "Profundidad reducida frente a reportajes largos; tiempos calculados según texto",
+      "Pronósticos alternativos; Casablanca publicado el 27 para el 28",
+      "No se ejecutaron tests Node ni inspección visual"
+    ]
+  }
+}
