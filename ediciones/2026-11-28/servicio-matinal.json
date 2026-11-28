@@ -1,0 +1,131 @@
+{
+  "fecha": "2026-11-28",
+  "tipo": "matinal",
+  "consultado": "2026-11-28T17:20:22-03:00",
+  "zona_horaria": "America/Santiago",
+  "meteorologia": [
+    {
+      "city": "Santiago",
+      "max": 32,
+      "min": 14,
+      "condition": "Bruma, sol y nubes altas",
+      "provider": "Megatiempo",
+      "url": "https://www.megatiempo.cl/pronostico/15428-tiempo-en-santiago-sabado-28-noviembre-1ab.html",
+      "emision": "2026-11-27",
+      "periodo": "día completo",
+      "fecha": "2026-11-28",
+      "tipo": "pronóstico",
+      "unidad": "°C",
+      "consultado": "2026-11-28T17:20:22-03:00"
+    },
+    {
+      "city": "Concepción",
+      "max": 25,
+      "condition": "Despejado",
+      "provider": "DMC vía Weather Chile",
+      "url": "https://weatherchile.app/ciudad/concepcion",
+      "emision": "2026-11-28T05:35:00-03:00",
+      "periodo": "día completo",
+      "fecha": "2026-11-28",
+      "tipo": "pronóstico",
+      "unidad": "°C",
+      "consultado": "2026-11-28T17:20:22-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "max": 28,
+      "min": 13,
+      "condition": "Nubes y claros",
+      "provider": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "emision": "2026-11-27",
+      "periodo": "día completo · Región de Valparaíso",
+      "fecha": "2026-11-28",
+      "tipo": "pronóstico",
+      "unidad": "°C",
+      "consultado": "2026-11-28T17:20:22-03:00"
+    }
+  ],
+  "intentos_meteorologicos": [
+    {
+      "provider": "DMC",
+      "url": "https://www.meteochile.gob.cl/PortalDMC-web/index.xhtml",
+      "resultado": "Pronóstico local de Concepción disponible en reproducción fechada de Weather Chile."
+    },
+    {
+      "provider": "Megatiempo",
+      "url": "https://www.megatiempo.cl/pronostico/15428-tiempo-en-santiago-sabado-28-noviembre-1ab.html",
+      "resultado": "Pronóstico específico para Santiago del 28, publicado el 27."
+    },
+    {
+      "provider": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "resultado": "Ficha de Casablanca de la Región de Valparaíso, pronóstico del 27 para el 28, contrastado con https://www.tiempo.es/el-tiempo/para-7-dias/chile-casablanca-cl3896410.html."
+    }
+  ],
+  "economia": [
+    {
+      "indicador": "Dólar observado",
+      "valor": "$1.037,91",
+      "unidad": "CLP/USD",
+      "vigencia": "2026-11-27",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio/-/details/cabecera-paridades-y-tipos-de-cambio",
+      "consultado": "2026-11-28T17:20:22-03:00"
+    },
+    {
+      "indicador": "UF",
+      "valor": "$41.426,11",
+      "unidad": "CLP/UF",
+      "vigencia": "2026-11-28",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "consultado": "2026-11-28T17:20:22-03:00"
+    },
+    {
+      "indicador": "Euro",
+      "valor": "$1.138,56",
+      "unidad": "CLP/EUR",
+      "vigencia": "2026-11-27",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio/-/details/cabecera-paridades-y-tipos-de-cambio",
+      "consultado": "2026-11-28T17:20:22-03:00"
+    },
+    {
+      "indicador": "UTM",
+      "valor": "$72.440",
+      "unidad": "CLP/UTM",
+      "vigencia": "2026-11",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "consultado": "2026-11-28T17:20:22-03:00"
+    }
+  ],
+  "fotografias": [
+    {
+      "ubicacion": "hero-visual",
+      "autor": "Elemaki",
+      "origen": "https://commons.wikimedia.org/wiki/File:MonedaSantiagoChile.jpg",
+      "licencia": "https://creativecommons.org/licenses/by/3.0/",
+      "transformacion": "reducción y conversión a WebP",
+      "bytes": 46418,
+      "ancho": 960,
+      "alto": 315
+    },
+    {
+      "ubicacion": "story-media",
+      "autor": "AMPERIO",
+      "origen": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados%2C_Madrid.jpg",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "transformacion": "reducción y conversión a WebP",
+      "bytes": 37216,
+      "ancho": 448,
+      "alto": 600
+    }
+  ],
+  "recuperacion": {
+    "motivo": "El control de GitHub detectó que la Matinal no estaba publicada.",
+    "control_original": "https://github.com/Fvidal527-boceto/panorama-chile/actions/runs/46176823360",
+    "cierre_real": "2026-11-28T17:20:22-03:00"
+  }
+}
