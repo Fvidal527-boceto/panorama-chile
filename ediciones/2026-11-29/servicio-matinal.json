@@ -1,0 +1,101 @@
+{
+  "fecha": "2026-11-29",
+  "tipo": "matinal",
+  "consultado": "2026-11-29T09:33:30-03:00",
+  "zona_horaria": "America/Santiago",
+  "meteorologia": [
+    {
+      "city": "Santiago",
+      "max": 29,
+      "min": 15,
+      "condition": "Cubierto",
+      "provider": "DMC vía Weather Chile",
+      "url": "https://weatherchile.app/ciudad/stgoc",
+      "fecha": "2026-11-29",
+      "consultado": "2026-11-29T09:33:30-03:00",
+      "periodo": "pronóstico para el día",
+      "unidad": "°C"
+    },
+    {
+      "city": "Concepción",
+      "max": 23,
+      "min": 14,
+      "condition": "Nubosidad",
+      "provider": "DMC vía Weather Chile / VLN Radio",
+      "url": "https://weatherchile.app/ciudad/concepcion",
+      "fecha": "2026-11-29",
+      "consultado": "2026-11-29T09:33:30-03:00",
+      "periodo": "pronóstico para el día",
+      "unidad": "°C",
+      "fuente_minima": "https://www.vlnradio.cl/noticias/nacional/2026/11/28/pronostico-del-tiempo-en-concepcion-para-el-domingo-29-de-noviembre-de-2026/"
+    },
+    {
+      "city": "Casablanca",
+      "max": 28,
+      "min": 16,
+      "condition": "Nubes y claros",
+      "provider": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "fecha": "2026-11-29",
+      "consultado": "2026-11-29T09:33:30-03:00",
+      "periodo": "pronóstico para el día",
+      "unidad": "°C"
+    }
+  ],
+  "economia": [
+    {
+      "indicador": "Dólar observado",
+      "valor": "$1.037,91",
+      "unidad": "CLP/USD",
+      "vigencia": "2026-11-27",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio/-/details/cabecera-paridades-y-tipos-de-cambio"
+    },
+    {
+      "indicador": "UF",
+      "valor": "$41.433,00",
+      "unidad": "CLP/UF",
+      "vigencia": "2026-11-29",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm"
+    },
+    {
+      "indicador": "Euro",
+      "valor": "$1.138,56",
+      "unidad": "CLP/EUR",
+      "vigencia": "2026-11-27",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio/-/details/cabecera-paridades-y-tipos-de-cambio"
+    },
+    {
+      "indicador": "UTM",
+      "valor": "$72.440",
+      "unidad": "CLP/UTM",
+      "vigencia": "2026-11",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm"
+    }
+  ],
+  "fotografias": [
+    {
+      "ubicacion": "hero-visual",
+      "origen": "https://commons.wikimedia.org/wiki/File:Palacio_de_Comunicaciones,_Plaza_de_Cibeles,_Madrid,_Espa%C3%B1a,_2017-05-18,_DD_29-31_HDR.jpg",
+      "autor": "Diego Delso",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "transformacion": "reducción y conversión a WebP",
+      "bytes": 60528
+    },
+    {
+      "ubicacion": "story-media",
+      "origen": "https://commons.wikimedia.org/wiki/File:Metro_Plaza_de_Armas_tren_NS74.jpg",
+      "autor": "Sfs90",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "transformacion": "reducción y conversión a WebP",
+      "bytes": 45468
+    }
+  ],
+  "recuperacion": {
+    "cierre_real": "2026-11-29T09:33:30-03:00",
+    "motivo": "Ejecución programada con intervención requerida y sin edición registrada."
+  }
+}
