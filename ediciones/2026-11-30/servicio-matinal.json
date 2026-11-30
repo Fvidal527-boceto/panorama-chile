@@ -1,0 +1,177 @@
+{
+  "fecha": "2026-11-30",
+  "tipo": "matinal",
+  "consultado": "2026-11-30T17:12:00-03:00",
+  "zona_horaria": "America/Santiago",
+  "meteorologia": [
+    {
+      "city": "Santiago",
+      "max": null,
+      "min": null,
+      "condition": "Sin dato verificado",
+      "provider": "DMC/Yr",
+      "url": "https://www.meteochile.gob.cl/PortalDMC-web/index.xhtml",
+      "fecha": "2026-11-30",
+      "consultado": "2026-11-30T17:12:00-03:00",
+      "periodo": "día de la edición",
+      "unidad": "°C",
+      "nota": "No se logró confirmar fuente meteorológica verificable para el corte histórico 07:30; se conserva Sin dato verificado."
+    },
+    {
+      "city": "Concepción",
+      "max": null,
+      "min": null,
+      "condition": "Sin dato verificado",
+      "provider": "DMC/Yr",
+      "url": "https://www.yr.no/en/forecast/daily-table/2-3893894/Chile/Biobio/Provincia%20de%20Concepción/Concepción",
+      "fecha": "2026-11-30",
+      "consultado": "2026-11-30T17:12:00-03:00",
+      "periodo": "día de la edición",
+      "unidad": "°C",
+      "nota": "No se logró confirmar fuente meteorológica verificable para el corte histórico 07:30; se conserva Sin dato verificado."
+    },
+    {
+      "city": "Casablanca",
+      "max": null,
+      "min": null,
+      "condition": "Sin dato verificado",
+      "provider": "DMC/Yr",
+      "url": "https://www.yr.no/en/forecast/daily-table/2-3896410/Chile/Región%20de%20Valparaíso/Provincia%20de%20Valparaíso/Casablanca",
+      "fecha": "2026-11-30",
+      "consultado": "2026-11-30T17:12:00-03:00",
+      "periodo": "día de la edición",
+      "unidad": "°C",
+      "nota": "No se logró confirmar fuente meteorológica verificable para el corte histórico 07:30; se conserva Sin dato verificado."
+    }
+  ],
+  "economia": [
+    {
+      "indicador": "Dólar observado",
+      "valor": "$1.037,91",
+      "unidad": "CLP/USD",
+      "vigencia": "2026-11-27",
+      "fuente": "Banco Central de Chile",
+      "url": "https://www.bcentral.cl/inicio/-/details/cabecera-paridades-y-tipos-de-cambio"
+    },
+    {
+      "indicador": "UF",
+      "valor": "$41.439,89",
+      "unidad": "CLP/UF",
+      "vigencia": "2026-11-30",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm"
+    },
+    {
+      "indicador": "Euro",
+      "valor": "$1.138,56",
+      "unidad": "CLP/EUR",
+      "vigencia": "2026-11-27",
+      "fuente": "Banco Central de Chile",
+      "url": "https://www.bcentral.cl/inicio/-/details/cabecera-paridades-y-tipos-de-cambio"
+    },
+    {
+      "indicador": "UTM",
+      "valor": "$72.440",
+      "unidad": "CLP/UTM",
+      "vigencia": "2026-11",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm"
+    }
+  ],
+  "fotografias": [
+    {
+      "ubicacion": "portada",
+      "origen": "SVG original conceptual sobre sismo",
+      "autor": "PANORAMA",
+      "licencia": "Ilustración conceptual original; no es fotografía del terremoto",
+      "transformacion": "vectorial e integrada en HTML",
+      "bytes": 0
+    }
+  ],
+  "control_calidad": {
+    "fotografias_reales": 0,
+    "ilustraciones": 1,
+    "procedencia": "Ilustración SVG original de PANORAMA",
+    "licencia": "original",
+    "protagonista": "Sí; concepto de ondas sísmicas",
+    "carga": "integrada en HTML",
+    "repeticion_dos_dias": "sin fotografía; arte vectorial original",
+    "revision_visual": "no efectuada; estructura y CSS inspeccionados",
+    "escritorio_movil": "no efectuado",
+    "alerta": "Sin fotografía documental con derechos verificados; se emplea ilustración conceptual, identificada. Inspección visual no aprobada."
+  },
+  "control_10": [
+    {
+      "criterio": "Hechos y cifras enlazados",
+      "estado": "conforme",
+      "detalle": "Cifras centrales tienen fuente enlazada en cada artículo."
+    },
+    {
+      "criterio": "Corte temporal",
+      "estado": "conforme",
+      "detalle": "Corte 07:30; el dato electoral fue publicado antes."
+    },
+    {
+      "criterio": "Pluralidad temática",
+      "estado": "conforme",
+      "detalle": "Chile, internacional y educación superior."
+    },
+    {
+      "criterio": "Hecho y análisis",
+      "estado": "conforme",
+      "detalle": "Separación entre datos y opinión."
+    },
+    {
+      "criterio": "No invención",
+      "estado": "conforme",
+      "detalle": "Cifras atribuidas y estados declarados."
+    },
+    {
+      "criterio": "Tiempo y mercados",
+      "estado": "parcial",
+      "detalle": "Mercados verificados; clima sin dato verificado."
+    },
+    {
+      "criterio": "Derechos visuales",
+      "estado": "conforme con excepción",
+      "detalle": "Ilustración original identificada; no hay fotografía documental."
+    },
+    {
+      "criterio": "Maquetación",
+      "estado": "verificación técnica",
+      "detalle": "CSS responsivo; inspección visual no efectuada."
+    },
+    {
+      "criterio": "Lector y accesibilidad",
+      "estado": "verificación técnica",
+      "detalle": "Script integrado; encabezados y enlaces revisados."
+    },
+    {
+      "criterio": "Disponibilidad pública",
+      "estado": "pendiente",
+      "detalle": "Se comprobará después del commit."
+    }
+  ],
+  "etapas": [
+    {
+      "etapa": 1,
+      "estado": "completa",
+      "detalle": "Investigación y manuscrito ajustados al corte 07:30."
+    },
+    {
+      "etapa": 2,
+      "estado": "completa con limitación",
+      "detalle": "HTML autónomo y lector por voz; inspección visual no efectuada."
+    },
+    {
+      "etapa": 3,
+      "estado": "integrada en commit atómico",
+      "detalle": "El HTML, este respaldo y el índice se incorporan en un solo commit; disponibilidad pública se comprobará después."
+    }
+  ],
+  "recuperacion": {
+    "cierre_real": "2026-11-30T07:30:00-03:00",
+    "motivo": "Recuperación extraordinaria autorizada; disponibilidad posterior al horario objetivo.",
+    "disponible_desde_commit": "2026-11-30T17:16:24-03:00"
+  }
+}
