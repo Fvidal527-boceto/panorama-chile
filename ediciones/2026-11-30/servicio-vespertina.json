@@ -1,0 +1,121 @@
+{
+  "fecha": "2026-11-30",
+  "tipo": "vespertina",
+  "consultado": "2026-11-30T16:58:23-03:00",
+  "zona_horaria": "America/Santiago",
+  "meteorologia": [
+    {
+      "city": "Santiago",
+      "max": null,
+      "min": null,
+      "condition": "Sin dato verificado",
+      "provider": "DMC WRF vía TiempoChile",
+      "url": "https://tiempochile.cl/tiempo/santiago/",
+      "fecha": "2026-11-30",
+      "consultado": "2026-11-30T16:58:23-03:00",
+      "periodo": "período restante; referencia 16:00",
+      "unidad": "°C",
+      "nota": "Valores puntuales de modelo a las 16:00; no se presenta máxima ni mínima diaria."
+    },
+    {
+      "city": "Concepción",
+      "max": null,
+      "min": null,
+      "condition": "Sin dato verificado",
+      "provider": "DMC WRF vía TiempoChile",
+      "url": "https://tiempochile.cl/tiempo/concepcion/",
+      "fecha": "2026-11-30",
+      "consultado": "2026-11-30T16:58:23-03:00",
+      "periodo": "período restante; referencia 16:00",
+      "unidad": "°C",
+      "nota": "Valores puntuales de modelo a las 16:00; no se presenta máxima ni mínima diaria."
+    },
+    {
+      "city": "Casablanca",
+      "max": null,
+      "min": null,
+      "condition": "Sin dato verificado",
+      "provider": "DMC",
+      "url": "https://climatologia.meteochile.gob.cl/application/informacion/catastroEstaciones/",
+      "fecha": "2026-11-30",
+      "consultado": "2026-11-30T16:58:23-03:00",
+      "periodo": "sin pronóstico confirmado",
+      "unidad": "°C",
+      "nota": "No fue posible confirmar un pronóstico de Casablanca; el catálogo DMC consultado no ofrece información en línea para la estación."
+    }
+  ],
+  "economia": [
+    {
+      "indicador": "Dólar observado",
+      "valor": "$1.033,62",
+      "unidad": "CLP/USD",
+      "vigencia": "2026-11-30",
+      "fuente": "Banco Central de Chile",
+      "url": "https://www.bcentral.cl/inicio/-/details/cabecera-paridades-y-tipos-de-cambio"
+    },
+    {
+      "indicador": "UF",
+      "valor": "$41.439,89",
+      "unidad": "CLP/UF",
+      "vigencia": "2026-11-30",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm"
+    },
+    {
+      "indicador": "Euro",
+      "valor": "$1.130,63",
+      "unidad": "CLP/EUR",
+      "vigencia": "2026-11-30",
+      "fuente": "Banco Central de Chile",
+      "url": "https://www.bcentral.cl/inicio/-/details/cabecera-paridades-y-tipos-de-cambio"
+    },
+    {
+      "indicador": "UTM",
+      "valor": "$72.440",
+      "unidad": "CLP/UTM",
+      "vigencia": "2026-11",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm"
+    }
+  ],
+  "fotografias": [
+    {
+      "ubicacion": "portada",
+      "origen": "SVG original embebido",
+      "autor": "PANORAMA",
+      "licencia": "Ilustración conceptual original; no representa documentalmente el sismo",
+      "transformacion": "vectorial e integrada en HTML",
+      "bytes": 0
+    }
+  ],
+  "control_calidad": {
+    "fotografias_reales": 0,
+    "ilustraciones": 1,
+    "imagen_protagonista": true,
+    "repeticion_dos_dias": "no aplicable; ilustración original",
+    "revision_visual": "no efectuada; comprobación estructural y CSS solamente",
+    "inspeccion_escritorio_movil": "no efectuada",
+    "alerta": "No se consiguió validar una fotografía documental con licencia y pertinencia. La portada usa ilustración conceptual original, correctamente identificada. No se afirma conformidad visual."
+  },
+  "etapas": [
+    {
+      "etapa": 1,
+      "estado": "completa",
+      "detalle": "Manuscrito periodístico verificado para corte 15:30; hechos posteriores excluidos."
+    },
+    {
+      "etapa": 2,
+      "estado": "completa con limitación",
+      "detalle": "HTML autónomo, diseño 2.3 reinterpretado en estructura responsiva; lector por voz integrado. Inspección visual no disponible."
+    },
+    {
+      "etapa": 3,
+      "estado": "pendiente",
+      "detalle": "Commit atómico y comprobación pública aún no ejecutados."
+    }
+  ],
+  "recuperacion": {
+    "cierre_real": "2026-11-30T15:30:00-03:00",
+    "motivo": "Recuperación extraordinaria solicitada por el propietario; la Vespertina no figuraba en el índice. Publicación posterior al horario objetivo, sin simular disponibilidad original."
+  }
+}
