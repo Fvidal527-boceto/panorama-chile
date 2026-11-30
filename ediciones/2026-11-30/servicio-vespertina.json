@@ -81,11 +81,12 @@
   "fotografias": [
     {
       "ubicacion": "portada",
-      "origen": "SVG original embebido",
+      "origen": "SVG original conceptual de industria y minería",
       "autor": "PANORAMA",
       "licencia": "Ilustración conceptual original; no representa documentalmente el sismo",
       "transformacion": "vectorial e integrada en HTML",
-      "bytes": 0
+      "bytes": 0,
+      "nota": "Ilustración contextual del reportaje principal; no es imagen documental."
     }
   ],
   "control_calidad": {
@@ -111,12 +112,12 @@
     {
       "etapa": 3,
       "estado": "publicación técnica comprobada",
-      "detalle": "HTML histórico y alias corregidos en commit atómico; verificados en GitHub y Pages."
+      "detalle": "HTML histórico y alias corregidos en commits atómicos; verificados en GitHub y Pages."
     }
   ],
   "recuperacion": {
     "cierre_real": "2026-11-30T15:30:00-03:00",
     "motivo": "Recuperación extraordinaria solicitada por el propietario; la Vespertina no figuraba en el índice. Publicación posterior al horario objetivo, sin simular disponibilidad original.",
-    "html_ajuste": "Corrección estructural del HTML después de la verificación pública; los cinco artículos quedan ordenados bajo Chile, Mundo y Educación. La hora inicial de disponibilidad se conserva en el historial Git; la revisión actual del índice refleja esta corrección."
+    "html_ajuste": "Corrección estructural del HTML después de la verificación pública; los cinco artículos quedan ordenados bajo Chile, Mundo y Educación. La hora inicial de disponibilidad se conserva en el historial Git; la revisión actual del índice refleja esta corrección. Nueva ilustración de portada alineada con el reportaje industrial, aplicada 2026-11-30T17:10:58-03:00."
   }
 }
