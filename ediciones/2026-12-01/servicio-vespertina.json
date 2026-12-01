@@ -1,0 +1,100 @@
+{
+  "fecha": "2026-12-01",
+  "tipo": "vespertina",
+  "consulta": "2026-12-01T14:58:39-03:00",
+  "zona": "America/Santiago",
+  "weather": [
+    {
+      "ciudad": "Santiago",
+      "condicion": "Sin lluvia en el modelo DMC",
+      "min": 16,
+      "max": 24.4,
+      "periodo": "15:00–23:00",
+      "url": "https://tiempochile.cl/tiempo/santiago/",
+      "proveedor": "TiempoChile / DMC WRF",
+      "nota": "Rango de horas restantes, no mínima diaria; serie del 1 dic. 04:00."
+    },
+    {
+      "ciudad": "Concepción",
+      "condicion": "Despejado",
+      "min": 15,
+      "max": 23,
+      "periodo": "día completo",
+      "url": "https://www.consultachile.cl/clima/concepcion",
+      "proveedor": "ConsultaChile / Open-Meteo",
+      "nota": "DMC visible del 26 nov. descartada; contrastado con VLN Radio del 30 nov."
+    },
+    {
+      "ciudad": "Casablanca",
+      "condicion": "Despejado",
+      "min": 15,
+      "max": 28,
+      "periodo": "mediodía y noche del pronóstico",
+      "url": "https://www.tiempo.es/el-tiempo/para-7-dias/chile-casablanca-cl3896410.html",
+      "proveedor": "Tiempo.es",
+      "nota": "Máxima de mediodía y mínima del tramo nocturno 23–05; no mínima diaria."
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1034.97,
+      "moneda": "CLP",
+      "vigencia": "2026-12-01",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/detalle/contenido-general-tipos-de-cambio-y-paridades"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41446.78,
+      "moneda": "CLP",
+      "vigencia": "2026-12-01",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/detalle/contenido-general-tipos-de-cambio-y-paridades"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1125.21,
+      "moneda": "CLP",
+      "vigencia": "2026-12-01",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/detalle/contenido-general-tipos-de-cambio-y-paridades"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "moneda": "CLP",
+      "vigencia": "2026-12",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/detalle/contenido-general-tipos-de-cambio-y-paridades"
+    }
+  ],
+  "intentos": [
+    {
+      "fuente": "DMC / TiempoChile",
+      "url": "https://tiempochile.cl/tiempo/santiago/",
+      "resultado": "vigente Santiago"
+    },
+    {
+      "fuente": "DMC / TiempoChile",
+      "url": "https://tiempochile.cl/tiempo/concepcion/",
+      "resultado": "26 nov; descartado"
+    },
+    {
+      "fuente": "DMC / TiempoChile",
+      "url": "https://tiempochile.cl/tiempo/casablanca/",
+      "resultado": "inaccesible"
+    },
+    {
+      "fuente": "Yr",
+      "url": "https://www.yr.no/en/forecast/daily-table/2-3871336/Chile/Santiago%20Metropolitan/Santiago/Santiago",
+      "resultado": "inaccesible"
+    },
+    {
+      "fuente": "Open-Meteo API",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "inaccesible directamente; respaldo publicado por ConsultaChile"
+    }
+  ],
+  "limitaciones": [
+    "No existe matinal del 1 dic en índice al inicio; comparación con matinal del 30 nov.",
+    "Casablanca: mínima nocturna no equivale a mínima diaria.",
+    "Consulta de servicios al inicio de la ejecución."
+  ]
+}
