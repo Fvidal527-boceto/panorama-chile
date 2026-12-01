@@ -1,0 +1,60 @@
+{
+  "fecha": "2026-12-01",
+  "tipo": "matinal",
+  "consulta": "2026-12-01T07:00:56-03:00",
+  "zona": "America/Santiago",
+  "weather": [
+    {
+      "ciudad": "Santiago",
+      "condicion": "Parcialmente nublado",
+      "min": 14,
+      "max": 29,
+      "url": "https://www.megatiempo.cl/pronostico/15456-tiempo-en-santiago-martes-1-diciembre-1ab.html"
+    },
+    {
+      "ciudad": "Concepción",
+      "condicion": "Despejado",
+      "min": 15,
+      "max": 23,
+      "url": "https://www.vlnradio.cl/noticias/nacional/2026/11/30/pronostico-del-tiempo-en-concepcion-para-el-martes-1-de-diciembre-de-2026/"
+    },
+    {
+      "ciudad": "Casablanca",
+      "condicion": "Despejado",
+      "min": 15,
+      "max": 28,
+      "url": "https://www.tiempo.es/el-tiempo/para-7-dias/chile-casablanca-cl3896410.html"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1034.97,
+      "vigencia": "2026-12-01",
+      "moneda": "CLP",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/detalle/contenido-general-tipos-de-cambio-y-paridades"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41446.78,
+      "vigencia": "2026-12-01",
+      "moneda": "CLP",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/detalle/contenido-general-tipos-de-cambio-y-paridades"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1125.21,
+      "vigencia": "2026-12-01",
+      "moneda": "CLP",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/detalle/contenido-general-tipos-de-cambio-y-paridades"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "vigencia": "2026-12-01",
+      "moneda": "CLP",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/detalle/contenido-general-tipos-de-cambio-y-paridades"
+    }
+  ],
+  "nota": "Evidencia reconstruida de la edición matinal preparada en la mañana; fuentes no reconsultadas durante la recuperación. Casablanca: mínima del tramo nocturno."
+}
