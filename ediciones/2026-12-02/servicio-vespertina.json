@@ -1,0 +1,76 @@
+{
+  "fecha": "2026-12-02",
+  "tipo": "vespertina",
+  "consulta": "2026-12-02T18:28:54-03:00",
+  "zona": "America/Santiago",
+  "weather": [
+    {
+      "ciudad": "Santiago",
+      "condicion": "Sin dato verificado",
+      "min": null,
+      "max": null,
+      "fuente": "Clarín",
+      "url": "https://www.clarin.com/informacion-general/clima-hoy-santiago-chile-pronostico-tiempo-miercoles-2-diciembre-2026_0_ocxbooESoY.html",
+      "vigencia": "2026-12-02",
+      "limitacion": "Fuente del borrador inaccesible en recuperación"
+    },
+    {
+      "ciudad": "Concepción",
+      "condicion": "Despejado",
+      "min": 15,
+      "max": 25,
+      "fuente": "Consulta Chile / Open-Meteo",
+      "url": "https://www.consultachile.cl/clima/concepcion",
+      "vigencia": "2026-12-02",
+      "limitacion": "Pronóstico emitido el 28 de noviembre para el 2 de diciembre; no observación ni actualización vespertina"
+    },
+    {
+      "ciudad": "Casablanca",
+      "condicion": "Despejado",
+      "min": 10,
+      "max": 21,
+      "fuente": "MeteoNavigator",
+      "url": "https://meteonavigator.com/cl/clima/casablanca",
+      "vigencia": "2026-12-02"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1031.93,
+      "vigencia": "2026-12-02",
+      "moneda": "CLP",
+      "fuente": "Banco Central (UTM: SII vía Banco Central)",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio?_afrLoop=10200863797963&_afrWindowId=18pg92b0yw_6&_afrWindowMode=0&id=BCCH_PUBLICACI_103794_ES"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41453.67,
+      "vigencia": "2026-12-02",
+      "moneda": "CLP",
+      "fuente": "Banco Central (UTM: SII vía Banco Central)",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio?_afrLoop=10200863797963&_afrWindowId=18pg92b0yw_6&_afrWindowMode=0&id=BCCH_PUBLICACI_103794_ES"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1120.57,
+      "vigencia": "2026-12-02",
+      "moneda": "CLP",
+      "fuente": "Banco Central (UTM: SII vía Banco Central)",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio?_afrLoop=10200863797963&_afrWindowId=18pg92b0yw_6&_afrWindowMode=0&id=BCCH_PUBLICACI_103794_ES"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "vigencia": "2026-12",
+      "moneda": "CLP",
+      "fuente": "Banco Central (UTM: SII vía Banco Central)",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio?_afrLoop=10200863797963&_afrWindowId=18pg92b0yw_6&_afrWindowMode=0&id=BCCH_PUBLICACI_103794_ES"
+    }
+  ],
+  "recuperacion": {
+    "blob_original": "775aba5a5658c5876af1cbafc69ae8f895b7c4d7",
+    "cierre_real": "2026-12-02T18:28:54-03:00",
+    "nota": "Evidencia reconstruida del HTML previamente producido; cuatro indicadores y Casablanca contrastados nuevamente. No se verificó cada enlace ni renderizado en navegador."
+  }
+}
