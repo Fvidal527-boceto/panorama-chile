@@ -1,0 +1,86 @@
+{
+  "fecha": "2026-12-02",
+  "tipo": "matinal",
+  "consulta": "2026-12-02T07:02:10-03:00",
+  "zona": "America/Santiago",
+  "weather": [
+    {
+      "ciudad": "Santiago",
+      "condicion": "Nublado",
+      "min": 15,
+      "max": 31,
+      "url": "https://www.clarin.com/informacion-general/clima-hoy-santiago-chile-pronostico-tiempo-miercoles-2-diciembre-2026_0_ocxbooESoY.html",
+      "fuente": "Clarín",
+      "vigencia": "2026-12-02"
+    },
+    {
+      "ciudad": "Concepción",
+      "condicion": "Soleado",
+      "min": 14,
+      "max": 33,
+      "url": "https://www.datetimeonline.com/weather/chile/concepcion",
+      "fuente": "DateTimeOnline",
+      "vigencia": "2026-12-02"
+    },
+    {
+      "ciudad": "Casablanca",
+      "condicion": "Mayormente despejado",
+      "min": 15,
+      "max": 23,
+      "url": "https://weather.windbornesystems.com/weather/chile/casablanca/",
+      "fuente": "WindBorne",
+      "vigencia": "2026-12-02"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1031.93,
+      "vigencia": "2026-12-02",
+      "moneda": "CLP",
+      "url": "https://www.gslb.cndp.cl/web/banco-central",
+      "fuente": "Banco Central (portal)"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41453.67,
+      "vigencia": "2026-12-02",
+      "moneda": "CLP",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "fuente": "SII"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1125.21,
+      "vigencia": "2026-12-01",
+      "moneda": "CLP",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/detalle/contenido-general-tipos-de-cambio-y-paridades",
+      "fuente": "Banco Central"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "vigencia": "2026-12",
+      "moneda": "CLP",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/detalle/contenido-general-tipos-de-cambio-y-paridades",
+      "fuente": "Banco Central"
+    }
+  ],
+  "intentos_meteorologia": [
+    {
+      "fuente": "DMC",
+      "url": "https://www.meteochile.gob.cl/PortalDMC-web/index.xhtml",
+      "resultado": "Portal consultado, componentes dinámicos sin valores recuperables."
+    },
+    {
+      "fuente": "Yr / MET Norway",
+      "resultado": "Enlaces de las tres localidades inaccesibles en la consulta."
+    },
+    {
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "Consulta directa inaccesible."
+    }
+  ],
+  "nota": "Pronósticos alternativos fechados para el 2 dic.; pueden diferir según el modelo. Euro: última vigencia disponible del 1 dic. Fotos de archivo, no del hecho noticioso."
+}
