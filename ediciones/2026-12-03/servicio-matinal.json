@@ -1,0 +1,154 @@
+{
+  "fecha": "2026-12-03",
+  "tipo": "matinal",
+  "consultado_en": "2026-12-03T06:57:03-03:00",
+  "zona_horaria": "America/Santiago",
+  "periodo": "día completo",
+  "tiempo": [
+    {
+      "ciudad": "Santiago",
+      "min": 17,
+      "max": 31,
+      "condicion": "Parcialmente nublado",
+      "fuente": "Megatiempo",
+      "url": "https://www.megatiempo.cl/pronostico/15494-tiempo-en-santiago-jueves-3-diciembre-1ab.html",
+      "vigencia": "2026-12-03",
+      "publicacion": "2026-12-02",
+      "contraste": "https://www.tvn.cl/actualidad-y-tendencias/tvtiempo/pronostico-del-tiempo-jueves-3-de-diciembre-de-2026-tv-tiempo"
+    },
+    {
+      "ciudad": "Concepción",
+      "min": 17,
+      "max": 26,
+      "condicion": "Nublado",
+      "fuente": "Tiempo.cl",
+      "url": "https://www.tiempo.cl/tiempo-en-concepcion/10-dias",
+      "vigencia": "2026-12-03",
+      "contraste": "https://1g.cl/clima/concepcion",
+      "nota": "1g atribuye datos a Open-Meteo; coincide en extremos. Fuente principal muestra condición diaria."
+    },
+    {
+      "ciudad": "Casablanca",
+      "min": 15,
+      "max": 28,
+      "condicion": "Intervalos de sol y nubes",
+      "fuente": "AccuWeather",
+      "url": "https://www.accuweather.com/es/cl/casablanca/61301/10-day-weather-forecast/61301",
+      "vigencia": "2026-12-03",
+      "nota": "Conversión redondeada de 59/82 °F; localidad Valparaíso. Meteored Chile devuelve una localidad/serie incompatible (5/12 °C), descartada. Tiempo.es confirma rango aproximado.",
+      "contraste": "https://www.tiempo.es/el-tiempo/para-7-dias/chile-casablanca-cl3896410.html"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1024.61,
+      "display": "$1.024,61",
+      "vigencia": "2026-12-03",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/indicadoressiete/secure/Indicadoresdiarios.aspx"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41460.56,
+      "display": "$41.460,56",
+      "vigencia": "2026-12-03",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1110.57,
+      "display": "$1.110,57",
+      "vigencia": "2026-12-03",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/indicadoressiete/secure/Indicadoresdiarios.aspx"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm"
+    }
+  ],
+  "intentos_meteorologicos": [
+    {
+      "proveedor": "DMC",
+      "url": "https://www.meteochile.gob.cl/PortalDMC-web/index.xhtml",
+      "resultado": "Portal cargó mensaje de espera/iframe; no tabla verificable"
+    },
+    {
+      "proveedor": "Yr",
+      "url": "https://www.yr.no/en/forecast/daily-table/2-3871336/Chile/Santiago%20Metropolitan/Provincia%20de%20Santiago/Santiago",
+      "resultado": "URL no accesible por herramienta web"
+    },
+    {
+      "proveedor": "Yr",
+      "url": "https://www.yr.no/en/forecast/daily-table/2-3893894/Chile/Biobio/Provincia%20de%20Concepci%C3%B3n/Concepci%C3%B3n",
+      "resultado": "URL no accesible por herramienta web"
+    },
+    {
+      "proveedor": "Yr",
+      "url": "https://www.yr.no/en/forecast/daily-table/2-3896410/Chile/Regi%C3%B3n%20de%20Valpara%C3%ADso/Provincia%20de%20Valpara%C3%ADso/Casablanca",
+      "resultado": "URL no accesible por herramienta web"
+    },
+    {
+      "proveedor": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "URL no accesible por herramienta web; se usaron respaldos fechados"
+    }
+  ],
+  "calidad_visual": {
+    "fotografias": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Mapocho_river_en_Santiago.jpg/960px-Mapocho_river_en_Santiago.jpg",
+        "origin": "https://commons.wikimedia.org/wiki/File:Mapocho_river_en_Santiago.jpg",
+        "author": "Basilicofresco",
+        "license": "CC BY-SA 4.0",
+        "lic": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Río Mapocho y edificios de Santiago",
+        "caption": "El Mapocho en Santiago, 17 de mayo de 2025. Archivo; no muestra la contingencia actual.",
+        "acceso_web_verificado": true,
+        "renderizado_en_edicion": "pendiente",
+        "peso_bytes": "no medido"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Chilean_cherries.jpg/500px-Chilean_cherries.jpg",
+        "origin": "https://commons.wikimedia.org/wiki/File:Chilean_cherries.jpg",
+        "author": "François Nguyen",
+        "license": "CC BY 2.0",
+        "lic": "https://creativecommons.org/licenses/by/2.0/",
+        "alt": "Cerezas chilenas en envase comercial",
+        "caption": "Cerezas chilenas envasadas, archivo 2024. No corresponden a la campaña actual.",
+        "acceso_web_verificado": true,
+        "renderizado_en_edicion": "pendiente",
+        "peso_bytes": "no medido"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Maracatu_Na%C3%A7%C3%A3o_-_Recife%2C_Pernambuco%2C_Brazil.jpg/330px-Maracatu_Na%C3%A7%C3%A3o_-_Recife%2C_Pernambuco%2C_Brazil.jpg",
+        "origin": "https://commons.wikimedia.org/wiki/File:Maracatu_Na%C3%A7%C3%A3o_-_Recife,_Pernambuco,_Brazil.jpg",
+        "author": "Prefeitura de Olinda",
+        "license": "CC BY 2.0",
+        "lic": "https://creativecommons.org/licenses/by/2.0/",
+        "alt": "Integrantes de un cortejo de Maracatu Nação",
+        "caption": "Maracatu Nação, Pernambuco, fotografía de archivo de 2014; no muestra la ceremonia de la Unesco.",
+        "acceso_web_verificado": true,
+        "renderizado_en_edicion": "pendiente",
+        "peso_bytes": "no medido"
+      }
+    ],
+    "cantidad_fotografias": 3,
+    "ilustraciones": 0,
+    "imagen_portada": true,
+    "inspeccion_visual": "no efectuada; navegador de edición no disponible",
+    "control_estatico": "anclas, IDs, CSS existente, lector íntegro y conteo de artículos comprobados",
+    "repeticion": "no coincide con referencias consultadas del 1 y 2 dic."
+  },
+  "limitaciones": [
+    "La hora de consulta corresponde a la comprobación local durante la investigación, no a una hora certificada de cierre.",
+    "Pronósticos de fuentes alternativas; DMC, Yr y API directa no entregaron datos verificables. Concepción contrastada con portal que atribuye datos a Open-Meteo.",
+    "No se midieron bytes de los JPG remotos ni se hizo prueba de voz audible."
+  ]
+}
