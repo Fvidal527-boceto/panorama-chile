@@ -1,0 +1,132 @@
+{
+  "fecha": "2026-12-03",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-03T15:00:15-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "condition": "Nubosidad parcial",
+      "min": 17,
+      "max": 31,
+      "period": "día completo",
+      "source": "Megatiempo",
+      "url": "https://www.megatiempo.cl/pronostico/15494-tiempo-en-santiago-jueves-3-diciembre-1ab.html",
+      "fecha": "2026-12-03",
+      "consultado": "2026-12-03T15:00:15-03:00",
+      "unidad": "°C"
+    },
+    {
+      "city": "Concepción",
+      "condition": "Despejado",
+      "min": 17,
+      "max": 27,
+      "period": "día completo",
+      "source": "1g / Open-Meteo",
+      "url": "https://1g.cl/clima/concepcion",
+      "fecha": "2026-12-03",
+      "consultado": "2026-12-03T15:00:15-03:00",
+      "unidad": "°C"
+    },
+    {
+      "city": "Casablanca",
+      "condition": "Poco nublado",
+      "min": 16,
+      "max": 29,
+      "period": "mediodía y noche 3–4 dic.",
+      "source": "Tiempo.es",
+      "url": "https://www.tiempo.es/el-tiempo/para-7-dias/chile-casablanca-cl3896410.html",
+      "fecha": "2026-12-03",
+      "consultado": "2026-12-03T15:00:15-03:00",
+      "unidad": "°C"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1024.61,
+      "display": "$1.024,61",
+      "vigencia": "2026-12-03",
+      "url": "https://si3.bcentral.cl/Bdemovil/bde/indicadoresdiarios",
+      "moneda": "CLP",
+      "fuente": "Banco Central",
+      "consultado": "2026-12-03T15:00:15-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41460.56,
+      "display": "$41.460,56",
+      "vigencia": "2026-12-03",
+      "url": "https://si3.bcentral.cl/Bdemovil/bde/indicadoresdiarios",
+      "moneda": "CLP",
+      "fuente": "Banco Central",
+      "consultado": "2026-12-03T15:00:15-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1110.57,
+      "display": "$1.110,57",
+      "vigencia": "2026-12-03",
+      "url": "https://si3.bcentral.cl/Bdemovil/bde/indicadoresdiarios",
+      "moneda": "CLP",
+      "fuente": "Banco Central",
+      "consultado": "2026-12-03T15:00:15-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "moneda": "CLP",
+      "fuente": "SII",
+      "consultado": "2026-12-03T15:00:15-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    }
+  ],
+  "intentos": [
+    "DMC: meteogramas Pudahuel y Carriel Sur consultados; fuentes complementarias con extremos diarios explícitos.",
+    "Yr: robots.txt impide acceso.",
+    "Open-Meteo API Casablanca: URL inaccesible; Tiempo.es ofrece períodos explícitos.",
+    "Casablanca Meteored descartado por discrepancia y ubicación no suficientemente clara."
+  ],
+  "control": {
+    "fotografias": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Valparaiso%27s_Port_and_cityscape.jpg/960px-Valparaiso%27s_Port_and_cityscape.jpg",
+        "alt": "Puerto y ciudad de Valparaíso",
+        "autor": "Kyle Simourd · 2006",
+        "origen": "https://commons.wikimedia.org/wiki/File:Valparaiso%27s_Port_and_cityscape.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0/",
+        "archivo": true,
+        "carga_directa": "abierta mediante consulta web"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Congreso_de_los_Diputados%2C_Madrid.jpg/500px-Congreso_de_los_Diputados%2C_Madrid.jpg",
+        "alt": "Congreso de los Diputados de España",
+        "autor": "AMPERIO · 2010",
+        "origen": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados,_Madrid.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "archivo": true,
+        "carga_directa": "abierta mediante consulta web"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Building_of_the_International_Criminal_Court_in_The_Hague.jpg/250px-Building_of_the_International_Criminal_Court_in_The_Hague.jpg",
+        "alt": "Antigua sede de la CPI en La Haya",
+        "autor": "Hanhil · 2006",
+        "origen": "https://commons.wikimedia.org/wiki/File:Building_of_the_International_Criminal_Court_in_The_Hague.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "archivo": true,
+        "carga_directa": "abierta mediante consulta web"
+      }
+    ],
+    "revision_visual": "no ejecutada en navegador; control estático",
+    "voz": "script íntegro; audio no probado",
+    "matinal": "2026-12-03",
+    "articulos": 11,
+    "bytes": 62533
+  }
+}
