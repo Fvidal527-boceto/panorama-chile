@@ -1,0 +1,86 @@
+{
+  "fecha": "2026-12-04",
+  "tipo": "matinal",
+  "timezone": "America/Santiago",
+  "consultado_en": "2026-12-04T07:03:50-03:00",
+  "weather": [
+    {
+      "ciudad": "Santiago",
+      "min": 15,
+      "max": 26,
+      "condicion": "Nublado",
+      "fuente": "1g.cl / Open-Meteo",
+      "url": "https://1g.cl/clima/santiago",
+      "vigencia": "2026-12-04",
+      "actualizacion": "02:49",
+      "periodo": "día completo",
+      "intentos": [
+        "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330020",
+        "https://tiempochile.cl/tiempo/santiago/ (DMC/MET Norway: intervalo incompleto, 20 de 24 horas)",
+        "Yr: acceso bloqueado"
+      ]
+    },
+    {
+      "ciudad": "Concepción",
+      "min": 14,
+      "max": 22,
+      "condicion": "Niebla matinal; cubierto en la tarde",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "vigencia": "2026-12-04",
+      "actualizacion": "05:31",
+      "periodo": "día completo",
+      "intentos": [
+        "https://tiempochile.cl/tiempo/concepcion/ (DMC: 20 de 24 horas, no extremos diarios)",
+        "Yr: acceso bloqueado",
+        "https://www.1g.cl/clima/concepcion (Open-Meteo, estimación alternativa)"
+      ]
+    },
+    {
+      "ciudad": "Casablanca",
+      "min": 13,
+      "max": 23,
+      "condicion": "Nublado",
+      "fuente": "Tiempo.es",
+      "url": "https://www.tiempo.es/el-tiempo/para-7-dias/chile-casablanca-cl3896410.html",
+      "vigencia": "2026-12-04",
+      "periodo": "jornada 05:00 a 05:00 siguiente",
+      "intentos": [
+        "Búsqueda DMC sin resultado específico para Casablanca Valparaíso",
+        "Yr: acceso bloqueado",
+        "Meteored: localidad homónima no confirmada; descartada"
+      ]
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1026.1,
+      "vigencia": "2026-12-04",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41467.45,
+      "vigencia": "2026-12-04",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1109.66,
+      "vigencia": "2026-12-04",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm"
+    }
+  ],
+  "limitaciones": "Pronósticos de proveedores distintos; no observaciones. Casablanca: mínima nocturna del período del proveedor. No se consultó directamente la API Open-Meteo; se usó su redistribución pública. Datos de modelos: Open-Meteo CC BY 4.0."
+}
