@@ -1,0 +1,117 @@
+{
+  "fecha": "2026-12-04",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-04T14:59:23-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "condition": "Parcialmente nuboso",
+      "min": 16,
+      "max": 27,
+      "source": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "fecha": "2026-12-04",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-04T14:59:23-03:00"
+    },
+    {
+      "city": "Concepción",
+      "condition": "Lluvia débil y nubes",
+      "min": 15,
+      "max": 19,
+      "source": "Meteored",
+      "url": "https://www.meteored.cl/concepcion-1-521078.html",
+      "fecha": "2026-12-04",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-04T14:59:23-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "condition": "Cubierto",
+      "min": 15,
+      "max": 26,
+      "source": "Weather Chile / DMC",
+      "url": "https://weatherchile.app/ciudad/casablanca",
+      "emision": "2026-12-03T16:56:00-03:00",
+      "contraste": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "fecha": "2026-12-04",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-04T14:59:23-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1026.1,
+      "display": "$1.026,10",
+      "vigencia": "2026-12-04",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "moneda": "CLP",
+      "consultado": "2026-12-04T14:59:23-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41467.45,
+      "display": "$41.467,45",
+      "vigencia": "2026-12-04",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "moneda": "CLP",
+      "consultado": "2026-12-04T14:59:23-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1109.66,
+      "display": "$1.109,66",
+      "vigencia": "2026-12-04",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "moneda": "CLP",
+      "consultado": "2026-12-04T14:59:23-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "moneda": "CLP",
+      "consultado": "2026-12-04T14:59:23-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    }
+  ],
+  "intentos": [
+    "DMC Santiago y Concepción: meteogramas consultados; extremos diarios no recuperados inequívocamente; respaldo Meteored.",
+    "Yr/MET Norway: robots.txt.",
+    "Casablanca DMC estación 330221: ficha disponible, meteograma inaccesible. Open-Meteo API directa: URL inaccesible. Weather Chile reproduce pronóstico DMC del 3 dic. 16:56; Meteored coincide en extremos."
+  ],
+  "control": {
+    "articulos": 11,
+    "fotografias": [
+      "<figure class=\"hero-visual\" style=\"margin:14px auto;max-width:960px;text-align:center\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/2/28/Sede_Del_Mercosur_01.jpg\" alt=\"Sede del Mercosur en Montevideo\" loading=\"eager\" decoding=\"async\" style=\"display:block;max-width:100%;width:100%;height:auto;margin:auto\"><figcaption class=\"figcaption\">Sede del Mercosur en Montevideo · Archivo · Intendencia de Montevideo / Agustín Fernández Gabard · 2019 · <a href=\"https://commons.wikimedia.org/wiki/File:Sede_Del_Mercosur_01.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a>.</figcaption></figure>",
+      "<figure class=\"photo\" style=\"margin:14px auto;max-width:620px;text-align:center\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/4/4e/Fachada_do_Supremo_Tribunal_Federal_%28STF%29_%2854334559198%29.jpg\" alt=\"Fachada del Supremo Tribunal Federal en Brasilia\" loading=\"lazy\" decoding=\"async\" style=\"display:block;max-width:100%;width:100%;height:auto;margin:auto\"><figcaption class=\"figcaption\">Fachada del Supremo Tribunal Federal en Brasilia · Archivo · Pedro França / Agência Senado · 2025 · <a href=\"https://commons.wikimedia.org/wiki/File:Fachada_do_Supremo_Tribunal_Federal_(STF)_(54334559198).jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> · <a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 2.0</a>.</figcaption></figure>",
+      "<figure class=\"photo\" style=\"margin:14px auto;max-width:620px;text-align:center\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/The_Federal_Reserve_-_Washington_DC.jpg/1280px-The_Federal_Reserve_-_Washington_DC.jpg\" alt=\"Edificio de la Reserva Federal en Washington\" loading=\"lazy\" decoding=\"async\" style=\"display:block;max-width:100%;width:100%;height:auto;margin:auto\"><figcaption class=\"figcaption\">Edificio de la Reserva Federal en Washington · Archivo · Tony Webster · 2024 · <a href=\"https://commons.wikimedia.org/wiki/File:The_Federal_Reserve_-_Washington_DC.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> · <a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 2.0</a>.</figcaption></figure>"
+    ],
+    "lector": "Script íntegro; audio no probado",
+    "visual": "Control estático; sin render de navegador",
+    "matinal": {
+      "fecha": "2026-12-04",
+      "sha": "d4ae2ee71871deb0ee49656c202f003c11c2df3d",
+      "nota": "Registrada en GitHub; acceso público no confirmado"
+    },
+    "limitaciones": [
+      "Fuente primaria de exposición CFA no recuperada; atribución a cobertura periodística.",
+      "Sin inspección visual ni prueba audible."
+    ],
+    "recuperacion": "2026-12-04T16:25:00-03:00"
+  }
+}
