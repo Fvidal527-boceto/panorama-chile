@@ -1,0 +1,137 @@
+{
+  "fecha": "2026-12-05",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-05T15:02:18-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "condition": "Nublado; nubosidad parcial de noche",
+      "min": 17,
+      "max": 25,
+      "period": "15:00–23:00 (rango de horas pronosticadas, no mínima diaria)",
+      "source": "Weather Chile / DMC",
+      "url": "https://weatherchile.app/ciudad/stgoc",
+      "emision": "2026-12-05 11:53",
+      "contraste": "https://tiempochile.cl/tiempo/santiago/",
+      "fecha": "2026-12-05",
+      "consultado": "2026-12-05T15:02:18-03:00",
+      "unidad": "°C"
+    },
+    {
+      "city": "Concepción",
+      "condition": "Cubierto, chubascos débiles",
+      "min": 15,
+      "max": 20,
+      "period": "día completo",
+      "source": "Weather Chile / DMC",
+      "url": "https://weatherchile.app/ciudad/concepcion",
+      "contraste": "https://tiempochile.cl/tiempo/concepcion/",
+      "fecha": "2026-12-05",
+      "consultado": "2026-12-05T15:02:18-03:00",
+      "unidad": "°C"
+    },
+    {
+      "city": "Casablanca",
+      "condition": "Cubierto y llovizna",
+      "min": 16,
+      "max": 25,
+      "period": "día completo",
+      "source": "Weather Chile / DMC",
+      "url": "https://weatherchile.app/ciudad/casablanca",
+      "emision": "2026-12-04 16:12",
+      "contraste": "https://www.weather-atlas.com/es/chile/casablanca-pronostico-del-tiempo-extendido",
+      "fecha": "2026-12-05",
+      "consultado": "2026-12-05T15:02:18-03:00",
+      "unidad": "°C"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1026.1,
+      "display": "$1.026,10",
+      "vigencia": "2026-12-04",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "consultado": "2026-12-05T15:02:18-03:00",
+      "moneda": "CLP"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41474.35,
+      "display": "$41.474,35",
+      "vigencia": "2026-12-05",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "consultado": "2026-12-05T15:02:18-03:00",
+      "moneda": "CLP"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1109.66,
+      "display": "$1.109,66",
+      "vigencia": "2026-12-04",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "consultado": "2026-12-05T15:02:18-03:00",
+      "moneda": "CLP"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "consultado": "2026-12-05T15:02:18-03:00",
+      "moneda": "CLP"
+    }
+  ],
+  "intentos": [
+    "DMC Quinta Normal: meteograma 05 dic. 07:00; TiempoChile DMC serie parcial y Weather Chile DMC actualizado 11:53, seleccionado rango restante 15–23 h.",
+    "DMC Carriel Sur: TiempoChile serie incompleta; Weather Chile reproduce pronóstico diario DMC.",
+    "Casablanca: Weather Chile identifica estación 330121 y emisión 4 dic. 16:12; Weather Atlas alternativa con discrepancia, preferido pronóstico DMC; Meteored sin identificación inequívoca descartado.",
+    "Yr y Open-Meteo API multiciudad: URL no accesible desde navegador de investigación."
+  ],
+  "control": {
+    "articulos": 11,
+    "anclas_faltantes": [],
+    "fotografias": [
+      {
+        "id": "poduje",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/MonedaSantiagoChile.jpg",
+        "autor": "José Porras (Elemaki), 23 mayo 2010",
+        "origen": "https://commons.wikimedia.org/wiki/File:MonedaSantiagoChile.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/3.0/",
+        "archivo": true,
+        "original_visualizado": true
+      },
+      {
+        "id": "belgica",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Federal_Parliament%2C_Brussels%2C_Belgium.jpg",
+        "autor": "Theedi, 23 julio 2017",
+        "origen": "https://commons.wikimedia.org/wiki/File:Federal_Parliament,_Brussels,_Belgium.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "archivo": true,
+        "original_visualizado": true
+      },
+      {
+        "id": "doha",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Doha_Skyline.jpg",
+        "autor": "Martin Belam, archivo publicado en 2007",
+        "origen": "https://commons.wikimedia.org/wiki/File:Doha_Skyline.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "archivo": true,
+        "original_visualizado": true
+      }
+    ],
+    "limitaciones": [
+      "Miniaturas de Wikimedia no accesibles en la herramienta; se usaron originales visualizados, de mayor peso que el presupuesto editorial (5,35 MB, 7,33 MB y 480 KB).",
+      "Sin render visual del HTML completo ni audio audible.",
+      "Matinal registrada en GitHub, SHA c7c0f6f83fbb3c40d6311afaf6692085af7a8214; consulta pública no accesible.",
+      "Cifra de Bupa atribuida a BioBioChile; demanda confidencial."
+    ],
+    "lector": "assets/lectura-voz.js íntegro"
+  }
+}
