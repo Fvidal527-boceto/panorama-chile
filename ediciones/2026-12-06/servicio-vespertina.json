@@ -1,0 +1,144 @@
+{
+  "fecha": "2026-12-06",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-06T15:05:54-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "condition": "Nubes y claros",
+      "min": 13,
+      "max": 28,
+      "source": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "fecha": "2026-12-06",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-06T15:05:54-03:00"
+    },
+    {
+      "city": "Concepción",
+      "condition": "Lluvia débil y nubes",
+      "min": 14,
+      "max": 21,
+      "source": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "fecha": "2026-12-06",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-06T15:05:54-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "condition": "Nubes y claros",
+      "min": 12,
+      "max": 24,
+      "source": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "fecha": "2026-12-06",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-06T15:05:54-03:00",
+      "emision": "2026-12-05"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1026.1,
+      "display": "$1.026,10",
+      "vigencia": "2026-12-04",
+      "url": "https://si3.bcentral.cl/Bdemovil/bde/indicadoresdiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-06T15:05:54-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41481.24,
+      "display": "$41.481,24",
+      "vigencia": "2026-12-06",
+      "url": "https://si3.bcentral.cl/Bdemovil/bde/indicadoresdiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-06T15:05:54-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1109.66,
+      "display": "$1.109,66",
+      "vigencia": "2026-12-04",
+      "url": "https://si3.bcentral.cl/Bdemovil/bde/indicadoresdiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-06T15:05:54-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "consultado": "2026-12-06T15:05:54-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    }
+  ],
+  "intentos": [
+    "DMC: portal https://www.meteochile.gob.cl/PortalDMC-web/index.xhtml solo devuelve componente en carga.",
+    "Yr/MET Norway: acceso bloqueado por robots.txt.",
+    "Open-Meteo: https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.82,-33.32&longitude=-70.67,-73.05,-71.41&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=America%2FSantiago&forecast_days=1 inaccesible desde consulta web.",
+    "Meteored: páginas geográficamente identificadas por región; se descartaron homónimos. Santiago contrastado con Megatiempo https://www.megatiempo.cl/pronostico/15541-tiempo-en-santiago-domingo-6-diciembre-1ab.html. Casablanca pronóstico emitido sábado 5 para domingo 6."
+  ],
+  "control": {
+    "articles": 11,
+    "photos": 3,
+    "missing": [],
+    "voice": true,
+    "bytes": 63188,
+    "externalLinksAll": true,
+    "disclaimer": true,
+    "fotografias": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Mapocho_river_en_Santiago.jpg/960px-Mapocho_river_en_Santiago.jpg",
+        "alt": "Río Mapocho en Santiago",
+        "autor": "Basilicofresco · 17 mayo 2025",
+        "origen": "https://commons.wikimedia.org/wiki/File:Mapocho_river_en_Santiago.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "archivo": true,
+        "carga": "miniatura abierta y visualizada en web; peso no medido"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/US_Capitol_Building_Front_New.jpg/960px-US_Capitol_Building_Front_New.jpg",
+        "alt": "Capitolio de Estados Unidos",
+        "autor": "Noclip (Wikimedia) · 2007",
+        "origen": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building_Front_New.jpg",
+        "licencia": "https://commons.wikimedia.org/wiki/File:US_Capitol_Building_Front_New.jpg",
+        "archivo": true,
+        "carga": "miniatura abierta y visualizada en web; peso no medido"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Knesset.jpg/960px-Knesset.jpg",
+        "alt": "Parlamento israelí en Jerusalén",
+        "autor": "James Emery · 4 mayo 2007",
+        "origen": "https://commons.wikimedia.org/wiki/File:Knesset.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0/",
+        "archivo": true,
+        "carga": "miniatura abierta y visualizada en web; peso no medido"
+      }
+    ],
+    "matinal": {
+      "fecha": "2026-12-05",
+      "nota": "Matinal del 6 ausente en índice; comparación con última registrada del 5; consulta pública inaccesible."
+    },
+    "limitaciones": [
+      "Sin render del HTML ni prueba audible.",
+      "Algunas fuentes primarias no recuperadas; atribución explícita a cobertura periodística.",
+      "Peso de miniaturas no medido."
+    ]
+  }
+}
