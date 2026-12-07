@@ -1,0 +1,143 @@
+{
+  "fecha": "2026-12-07",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-07T14:57:47-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "condition": "Nubes y claros",
+      "min": 13,
+      "max": 27,
+      "source": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "fecha": "2026-12-07",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-07T14:57:47-03:00"
+    },
+    {
+      "city": "Concepción",
+      "condition": "Lluvia débil y nubes",
+      "min": 12,
+      "max": 21,
+      "source": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "fecha": "2026-12-07",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-07T14:57:47-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "condition": "Parcialmente soleado",
+      "min": 11,
+      "max": 23,
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/es/cl/casablanca/61301/10-day-weather-forecast/61301",
+      "nota": "Conversión de 52/74 °F a Celsius redondeado; Tiempo.es confirma máximas cercanas a 24 °C, mínima nocturna 10 °C.",
+      "fecha": "2026-12-07",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-07T14:57:47-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1035.9,
+      "display": "$1.035,90",
+      "vigencia": "2026-12-07",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/indicadoressiete/secure/IndicadoresDiarios.aspx",
+      "moneda": "CLP",
+      "consultado": "2026-12-07T14:57:47-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41488.14,
+      "display": "$41.488,14",
+      "vigencia": "2026-12-07",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/indicadoressiete/secure/IndicadoresDiarios.aspx",
+      "moneda": "CLP",
+      "consultado": "2026-12-07T14:57:47-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1122.32,
+      "display": "$1.122,32",
+      "vigencia": "2026-12-07",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/indicadoressiete/secure/IndicadoresDiarios.aspx",
+      "moneda": "CLP",
+      "consultado": "2026-12-07T14:57:47-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "moneda": "CLP",
+      "consultado": "2026-12-07T14:57:47-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    }
+  ],
+  "intentos": [
+    "DMC Quinta Normal y Carriel Sur: meteogramas de 7 dic. consultados, extremos diarios no recuperados inequívocamente; respaldo Meteored con ciudad y fecha explícitas.",
+    "DMC Casablanca estación 330221: URL inaccesible. Yr/MET Norway: robots.txt. Open-Meteo API: URL de consulta múltiple inaccesible.",
+    "Casablanca: descartada página Meteored sin identificación regional con valores incompatibles; AccuWeather identifica Valparaíso y fecha, se convirtió 74/52 °F a 23/11 °C. Tiempo.es confirma magnitudes aproximadas. Concepción: descartada página homónima sin identificación regional; se usó Biobío."
+  ],
+  "control": {
+    "articulos": 12,
+    "fotografias": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Bus_de_RED_100%25_el%C3%A9ctrico_por_la_Alameda.jpg",
+        "alt": "Bus eléctrico de Red en la Alameda de Santiago",
+        "autor": "Igallards7 · 30 octubre 2023",
+        "origen": "https://commons.wikimedia.org/wiki/File:Bus_de_RED_100%25_el%C3%A9ctrico_por_la_Alameda.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/4.0/",
+        "label": "CC BY 4.0",
+        "archivo": true,
+        "carga_directa": "visualizada individualmente; original sin recorte"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Sede_do_Tribunal_Superior_Eleitoral%2C_em_Bras%C3%ADlia.jpg",
+        "alt": "Sede del Tribunal Superior Electoral en Brasilia",
+        "autor": "Alexandresena · 7 marzo 2012",
+        "origen": "https://commons.wikimedia.org/wiki/File:Sede_do_Tribunal_Superior_Eleitoral,_em_Bras%C3%ADlia.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "label": "CC BY-SA 4.0",
+        "archivo": true,
+        "carga_directa": "visualizada individualmente; original sin recorte"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg",
+        "alt": "Jardín de banderas del Palacio de las Naciones en Ginebra",
+        "autor": "Juan Sanchez Gil / MediaSociety · 18 agosto 2023",
+        "origen": "https://commons.wikimedia.org/wiki/File:Palais_des_Nations,_United_Nations,_Geneva.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "label": "CC BY-SA 4.0",
+        "archivo": true,
+        "carga_directa": "visualizada individualmente; original sin recorte"
+      }
+    ],
+    "anclas_faltantes": [],
+    "lector": "Script original íntegro; prueba audible pendiente",
+    "visual": "CSS de la edición anterior preservado (solo fecha de impresión); validación estática, sin render de navegador",
+    "matinal": {
+      "fecha": "2026-12-05",
+      "nota": "Matinal del 7 ausente (404); referencia registrada del 5, acceso público no comprobado."
+    },
+    "limitaciones": [
+      "No recuperada fuente primaria específica de decreto 157 y ejecución Dipres; atribución a medios identificados.",
+      "Montos salariales: discrepancia entre medios; se atribuye a El Economista, pendiente resolución oficial.",
+      "No se verificó audio ni render integral. La foto principal usa original de mayor peso; miniatura inaccesible."
+    ]
+  }
+}
