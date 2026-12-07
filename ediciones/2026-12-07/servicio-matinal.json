@@ -1,0 +1,53 @@
+{
+  "fecha": "2026-12-07",
+  "tipo": "matinal",
+  "inicio_consulta": "2026-12-07T07:01:53-03:00",
+  "recuperacion": "2026-12-07T20:09:03-03:00",
+  "nota": "Datos recuperados de la ejecución matinal, no reconsultados.",
+  "meteorologia": [
+    {
+      "ciudad": "Santiago",
+      "min": 13,
+      "max": 26,
+      "fuente": "Megatiempo",
+      "condicion": "Parcialmente nublado"
+    },
+    {
+      "ciudad": "Concepción",
+      "min": 13,
+      "max": 21,
+      "fuente": "Meteored",
+      "condicion": "Lluvia débil"
+    },
+    {
+      "ciudad": "Casablanca",
+      "min": 11,
+      "max": 23,
+      "fuente": "AccuWeather",
+      "condicion": "Parcialmente soleado"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1035.9,
+      "fuente": "Banco Central"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41488.14,
+      "fuente": "Banco Central"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1122.32,
+      "fuente": "Banco Central"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "fuente": "SII"
+    }
+  ],
+  "limitaciones": "Revisión visual y audible pendiente; fuentes enlazadas en HTML."
+}
