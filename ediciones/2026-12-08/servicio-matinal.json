@@ -1,0 +1,112 @@
+{
+  "fecha": "2026-12-08",
+  "tipo": "matinal",
+  "zona_horaria": "America/Santiago",
+  "consultado_en": "2026-12-08T06:58:11-03:00",
+  "meteorologia": [
+    {
+      "ciudad": "Santiago",
+      "min": 12,
+      "max": 28,
+      "condicion": "Nublado",
+      "fuente": "Megatiempo",
+      "url": "https://www.megatiempo.cl/pronostico/15562-tiempo-en-santiago-martes-8-diciembre-1ab.html",
+      "fecha": "2026-12-08",
+      "periodo": "día completo"
+    },
+    {
+      "ciudad": "Concepción",
+      "min": 13,
+      "max": 21,
+      "condicion": "Niebla matinal; lluvia débil",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "fecha": "2026-12-08",
+      "periodo": "día completo"
+    },
+    {
+      "ciudad": "Casablanca",
+      "min": 12,
+      "max": 24,
+      "condicion": "Sol entre nubes altas",
+      "fuente": "AccuWeather",
+      "url": "https://www.accuweather.com/es/cl/casablanca/61301/10-day-weather-forecast/61301",
+      "fecha": "2026-12-08",
+      "periodo": "día completo",
+      "nota": "75/53 °F convertidos y redondeados"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1035.9,
+      "display": "$1.035,90",
+      "vigencia": "2026-12-07",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41495.04,
+      "display": "$41.495,04",
+      "vigencia": "2026-12-08",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1122.32,
+      "display": "$1.122,32",
+      "vigencia": "2026-12-07",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm"
+    }
+  ],
+  "intentos": [
+    {
+      "fuente": "DMC",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330020",
+      "resultado": "Santiago: meteograma vigente, extremos diarios no inequívocos"
+    },
+    {
+      "fuente": "DMC",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/360019",
+      "resultado": "Concepción: emisión posterior a la hora de consulta, no utilizada"
+    },
+    {
+      "fuente": "DMC",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330221",
+      "resultado": "Casablanca: inaccesible"
+    },
+    {
+      "fuente": "Yr",
+      "url": "https://www.yr.no/",
+      "resultado": "Inaccesible"
+    },
+    {
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.82,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "Inaccesible"
+    }
+  ],
+  "control": {
+    "noticias": 11,
+    "editorial": 1,
+    "fotos": 2,
+    "voz": "Script original íntegro; reproducción audible no probada",
+    "visual": "CSS de matinal anterior conservado; anclas e IDs comprobados; revisión de pantalla pendiente",
+    "limitaciones": [
+      "No se midió el peso de la miniatura del Congreso de Brasil; ambas fotografías se abrieron en la consulta web.",
+      "Algunas notas usan entrevistas o cobertura secundaria identificada, sin comunicado directo.",
+      "Hora de consulta registrada; hora exacta de cierre no medida."
+    ]
+  }
+}
