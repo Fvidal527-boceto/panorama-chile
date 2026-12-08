@@ -1,0 +1,128 @@
+{
+  "fecha": "2026-12-08",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-08T14:56:57-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "min": 14,
+      "max": 26,
+      "condition": "Lluvia débil y nubes",
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "source": "Meteored",
+      "fecha": "2026-12-08",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-08T14:56:57-03:00"
+    },
+    {
+      "city": "Concepción",
+      "min": 13,
+      "max": 20,
+      "condition": "Neblina matinal; tarde parcialmente nubosa",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "source": "Meteored",
+      "fecha": "2026-12-08",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-08T14:56:57-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "min": 14,
+      "max": 24,
+      "condition": "Parcialmente nuboso",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "source": "Meteored",
+      "fecha": "2026-12-08",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-08T14:56:57-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1035.9,
+      "display": "$1.035,90",
+      "vigencia": "2026-12-07",
+      "url": "https://www.bcentral.cl/inicio",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-08T14:56:57-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41495.04,
+      "display": "$41.495,04",
+      "vigencia": "2026-12-08",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "consultado": "2026-12-08T14:56:57-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1122.32,
+      "display": "$1.122,32",
+      "vigencia": "2026-12-07",
+      "url": "https://www.bcentral.cl/inicio",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-08T14:56:57-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "consultado": "2026-12-08T14:56:57-03:00"
+    }
+  ],
+  "intentos": [
+    "DMC: consulta de estaciones y producto meteograma; Casablanca estación de observación fuera de servicio en tabla, estación WRF identificada pero no se recuperaron extremos diarios y condición conjunta.",
+    "Yr: acceso no disponible en consulta web.",
+    "Open-Meteo Free API: consulta directa multiciudad inaccesible en herramienta.",
+    "Meteored: fechas explícitas y región verificadas para tres ciudades; Casablanca contrastada con AccuWeather (76/55°F) y Tiempo.es; se descartó resultado ambiguo de otra Casablanca."
+  ],
+  "control": {
+    "articulos": 12,
+    "fotografias": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Santuario_de_Lo_V%C3%A1squez_2026.jpg/500px-Santuario_de_Lo_V%C3%A1squez_2026.jpg",
+        "alt": "Santuario de Lo Vásquez en Casablanca",
+        "credit": "Marce465 · 3 enero 2026",
+        "origin": "https://commons.wikimedia.org/wiki/File:Santuario_de_Lo_V%C3%A1squez_2026.jpg",
+        "lic": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "label": "CC BY-SA 4.0",
+        "note": "Miniatura verificada; imagen vertical de archivo."
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/SmogOverMexicoCity.jpg",
+        "alt": "Vista aérea del esmog en Ciudad de México",
+        "credit": "Fidel Gonzalez · 22 diciembre 2010",
+        "origin": "https://commons.wikimedia.org/wiki/File:SmogOverMexicoCity.jpg",
+        "lic": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "label": "CC BY-SA 3.0",
+        "note": "Original verificado; miniatura inaccesible; 2,3 MB."
+      }
+    ],
+    "anclas_faltantes": [],
+    "lector": "Código íntegro de assets/lectura-voz.js; sin prueba audible",
+    "visual": "CSS heredado; control estático, sin render integral",
+    "matinal": {
+      "fecha": "2026-12-08",
+      "sha": "976ee5228a671b1521adb2b6dabc15119dd46a24",
+      "nota": "Registrada en GitHub; consulta pública inaccesible."
+    },
+    "limitaciones": [
+      "No se recuperó fuente primaria de nueva acusación de Megaspeed ni estadística aduanera china; se atribuye a AP.",
+      "Fotografía del Mapocho descartada por fallo de carga; dos fotografías verificadas, una original superior al peso objetivo.",
+      "No hay balance definitivo de Lo Vásquez ni confirmación de última actualización ambiental mexicana."
+    ]
+  }
+}
