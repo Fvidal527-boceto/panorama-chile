@@ -1,0 +1,139 @@
+{
+  "fecha": "2026-12-09",
+  "tipo": "matinal",
+  "zona_horaria": "America/Santiago",
+  "consultado_en": "2026-12-09T06:59:16-03:00",
+  "meteorologia": [
+    {
+      "ciudad": "Santiago",
+      "min": 13,
+      "max": 26,
+      "condicion": "Despejado al amanecer; nubosidad parcial",
+      "fuente": "Megatiempo",
+      "url": "https://www.megatiempo.cl/pronostico/15585-tiempo-en-santiago-miercoles-9-diciembre-1ab.html",
+      "emision": "2026-12-08 16:53",
+      "fecha": "2026-12-09",
+      "periodo": "día completo",
+      "consultado": "2026-12-09T06:59:16-03:00"
+    },
+    {
+      "ciudad": "Concepción",
+      "min": 13,
+      "max": 20,
+      "condicion": "Nubes y claros",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "emision": "Pronóstico del 8 para el 9",
+      "fecha": "2026-12-09",
+      "periodo": "día completo",
+      "consultado": "2026-12-09T06:59:16-03:00"
+    },
+    {
+      "ciudad": "Casablanca",
+      "min": 13,
+      "max": 26,
+      "condicion": "Principalmente nublado",
+      "fuente": "AccuWeather",
+      "url": "https://www.accuweather.com/es/cl/casablanca/61301/10-day-weather-forecast/61301",
+      "nota": "55/79 °F convertidos a °C y redondeados",
+      "fecha": "2026-12-09",
+      "periodo": "día completo",
+      "consultado": "2026-12-09T06:59:16-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1028.39,
+      "display": "$1.028,39",
+      "vigencia": "2026-12-09",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio",
+      "consultado": "2026-12-09T06:59:16-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41501.94,
+      "display": "$41.501,94",
+      "vigencia": "2026-12-09",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio",
+      "consultado": "2026-12-09T06:59:16-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1117.69,
+      "display": "$1.117,69",
+      "vigencia": "2026-12-09",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio",
+      "consultado": "2026-12-09T06:59:16-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "consultado": "2026-12-09T06:59:16-03:00"
+    }
+  ],
+  "intentos": [
+    {
+      "fuente": "DMC Santiago",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330020",
+      "resultado": "Emisión indicada 09:00 del 9, posterior a la consulta local; no utilizada"
+    },
+    {
+      "fuente": "DMC Concepción",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/360019",
+      "resultado": "Emisión indicada 09:00 del 9; no utilizada"
+    },
+    {
+      "fuente": "DMC Casablanca",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330221",
+      "resultado": "Inaccesible"
+    },
+    {
+      "fuente": "Yr",
+      "url": "https://www.yr.no/",
+      "resultado": "Inaccesible"
+    },
+    {
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.82,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "Inaccesible"
+    },
+    {
+      "fuente": "Tiempo.es Casablanca",
+      "url": "https://www.tiempo.es/el-tiempo/para-7-dias/chile-casablanca-cl3896410.html",
+      "resultado": "Máxima 26°C, mínima nocturna 12°C en período distinto; se eligió rango diario AccuWeather"
+    },
+    {
+      "fuente": "VLN Radio Santiago",
+      "url": "https://www.vlnradio.cl/noticias/nacional/region-metropolitana/2026/12/08/santiago-pronostico-del-miercoles-9-de-diciembre-de-2026/",
+      "resultado": "14/27°C, previsión diferente; se eligió reporte meteorólogo Megatiempo"
+    },
+    {
+      "fuente": "Tesorería",
+      "url": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio",
+      "resultado": "Confirma cuatro indicadores del 9"
+    }
+  ],
+  "control": {
+    "noticias": 12,
+    "editorial": 1,
+    "fotos": 2,
+    "html_bytes": 66981,
+    "anclas_sin_destino": [],
+    "voz": "Script original íntegro; reproducción audible no comprobada",
+    "visual": "CSS de matinal anterior intacto; inspección estructural, render pendiente",
+    "limitaciones": [
+      "Fotografía Landtag: miniatura consultada, peso no medido; retrato Pelosi original 162 KB según Commons.",
+      "No se localizaron comunicados primarios directos de TC, gira chilena ni emergencia paraguaya; fuentes secundarias atribuidas.",
+      "No se reconsultó retrospectivamente la noticia mexicana del 7; se incluye como tema no cubierto en la edición del 8.",
+      "Los pronósticos pueden cambiar; DMC no utilizado por hora de emisión posterior a la consulta o falta de acceso."
+    ]
+  }
+}

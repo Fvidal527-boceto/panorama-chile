@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T14:56:57-03:00",
+  "updated_at": "2026-12-09T06:59:16-03:00",
   "latest": {
     "matinal": {
-      "fecha": "2026-12-08",
+      "fecha": "2026-12-09",
       "tipo": "matinal",
-      "url": "ediciones/2026-12-08/matinal.html",
-      "titulo": "Matinal · 8 de diciembre de 2026"
+      "url": "ediciones/2026-12-09/matinal.html",
+      "titulo": "Matinal · 9 de diciembre de 2026"
     },
     "vespertina": {
       "fecha": "2026-12-08",
@@ -16,6 +16,12 @@
     }
   },
   "archivo": [
+    {
+      "fecha": "2026-12-09",
+      "tipo": "matinal",
+      "url": "ediciones/2026-12-09/matinal.html",
+      "titulo": "Matinal · 9 de diciembre de 2026"
+    },
     {
       "fecha": "2026-12-08",
       "tipo": "vespertina",
