@@ -1,0 +1,150 @@
+{
+  "fecha": "2026-12-09",
+  "tipo": "vespertina",
+  "consulta": "2026-12-09T14:57:21-03:00",
+  "zona_horaria": "America/Santiago",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "condition": "Llovizna (pronóstico diario)",
+      "min": 14,
+      "max": 27,
+      "source": "Periodismo2 / Open-Meteo",
+      "url": "https://periodismo2.cl/weather",
+      "contraste": "https://www.1g.cl/clima/santiago",
+      "fecha": "2026-12-09",
+      "consultado": "2026-12-09T14:57:21-03:00",
+      "period": "día completo",
+      "unidad": "°C"
+    },
+    {
+      "city": "Concepción",
+      "condition": "Nubes y claros",
+      "min": 13,
+      "max": 20,
+      "source": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "contraste": "https://weatherchile.app/ciudad/concepcion",
+      "fecha": "2026-12-09",
+      "consultado": "2026-12-09T14:57:21-03:00",
+      "period": "día completo",
+      "unidad": "°C"
+    },
+    {
+      "city": "Casablanca",
+      "condition": "Neblina; nubes y claros",
+      "min": 13,
+      "max": 25,
+      "source": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "contraste": "https://weatherchile.app/ciudad/casablanca",
+      "fecha": "2026-12-09",
+      "consultado": "2026-12-09T14:57:21-03:00",
+      "period": "día completo",
+      "unidad": "°C"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1028.39,
+      "display": "$1.028,39",
+      "vigencia": "2026-12-09",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio/-/details/master-revistas-en-li-11",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio",
+      "consultado": "2026-12-09T14:57:21-03:00",
+      "moneda": "CLP"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41501.94,
+      "display": "$41.501,94",
+      "vigencia": "2026-12-09",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio/-/details/master-revistas-en-li-11",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio",
+      "consultado": "2026-12-09T14:57:21-03:00",
+      "moneda": "CLP"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1117.69,
+      "display": "$1.117,69",
+      "vigencia": "2026-12-09",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio/-/details/master-revistas-en-li-11",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio",
+      "consultado": "2026-12-09T14:57:21-03:00",
+      "moneda": "CLP"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio",
+      "consultado": "2026-12-09T14:57:21-03:00",
+      "moneda": "CLP"
+    }
+  ],
+  "intentos": [
+    "DMC: meteogramas Santiago 330020 y Concepción 360019 del 9 dic. consultados; sin extremos diarios inequívocos en el extracto. Weather Chile reproduce DMC de Santiago y Concepción con máximas, sin mínima explícita; se usan respaldos completos.",
+    "DMC Casablanca 330221: URL inaccesible; Weather Chile reproduce 13/26, contraste con Meteored 13/25.",
+    "Yr: robots.txt. Open-Meteo API directa: URL inaccesible; Periodismo2 y 1g exponen pronóstico de Open-Meteo para Santiago.",
+    "Se descartaron resultados de localidades homónimas en Meteored."
+  ],
+  "control": {
+    "articulos": 11,
+    "bytes": 67235,
+    "anclas_faltantes": [],
+    "lectura_voz": "Script original incorporado íntegro; controles y audio sin prueba en navegador",
+    "fotografias": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Pal%C3%A1cio_La_Moneda.jpg",
+        "alt": "Fachada del Palacio de La Moneda, Santiago",
+        "author": "Fabiana Lima · 2013",
+        "origin": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_La_Moneda.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "label": "CC BY-SA 4.0",
+        "archivo": true,
+        "bytes": 1780000,
+        "carga": "imagen abierta y visualizada en consulta web"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Banco_de_Mexico.jpg",
+        "alt": "Detalle de la fachada del Banco de México",
+        "author": "Joaquín Martínez Rosado · 2009",
+        "origin": "https://commons.wikimedia.org/wiki/File:Banco_de_Mexico.jpg",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "label": "CC BY 3.0",
+        "archivo": true,
+        "bytes": 82000,
+        "carga": "imagen abierta y visualizada en consulta web"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/ASML_headquarters_Veldhoven.jpg/960px-ASML_headquarters_Veldhoven.jpg",
+        "alt": "Sede corporativa de ASML en Veldhoven",
+        "author": "A ansems · 2008; ajuste tonal de 2026",
+        "origin": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg",
+        "license": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg#Licensing",
+        "label": "Dominio público",
+        "archivo": true,
+        "carga": "imagen abierta y visualizada en consulta web"
+      }
+    ],
+    "matinal": {
+      "fecha": "2026-12-09",
+      "sha": "683ffee4c57b5500408ab76ab23a1eb50a46d80b",
+      "publica": "No confirmada: error de acceso web"
+    },
+    "limitaciones": [
+      "Sin inspección visual integral ni prueba de audio.",
+      "Foto principal original 1,78 MB: miniatura inaccesible; no se comprobó peso de la miniatura ASML.",
+      "Algunas notas sin fuente primaria accesible: se atribuyen a medios.",
+      "La decisión Fed y Copom queda pendiente por horario de cierre."
+    ]
+  }
+}
