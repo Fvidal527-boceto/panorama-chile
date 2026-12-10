@@ -1,0 +1,165 @@
+{
+  "fecha": "2026-12-10",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-10T14:57:49-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "condition": "Lluvia débil; cielo cubierto por la tarde",
+      "min": 15,
+      "max": 22,
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "source": "Meteored",
+      "fecha": "2026-12-10",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-10T14:57:49-03:00"
+    },
+    {
+      "city": "Concepción",
+      "condition": "Parcialmente nuboso; cubierto por la tarde",
+      "min": 12,
+      "max": 19,
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "source": "Meteored",
+      "fecha": "2026-12-10",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-10T14:57:49-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "condition": "Parcialmente nuboso",
+      "min": 13,
+      "max": 22,
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "source": "Meteored",
+      "fecha": "2026-12-10",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-10T14:57:49-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1024.18,
+      "display": "$1.024,18",
+      "url": "https://www.bcentral.cl/web/banco-central",
+      "vigencia": "2026-12-10",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-10T14:57:49-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41509.95,
+      "display": "$41.509,95",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "vigencia": "2026-12-10",
+      "fuente": "SII / Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-10T14:57:49-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1113.6,
+      "display": "$1.113,60",
+      "url": "https://www.bcentral.cl/web/banco-central",
+      "vigencia": "2026-12-10",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-10T14:57:49-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "consultado": "2026-12-10T14:57:49-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    }
+  ],
+  "intentos": [
+    {
+      "source": "DMC",
+      "url": "https://www.meteochile.gob.cl/PortalDMC-web/",
+      "resultado": "comprobando navegador; tabla climática consultada solo contiene observaciones, no pronóstico diario completo",
+      "observaciones": "https://climatologia.meteochile.gob.cl/application/diarioe/datosEstacionesPronostico"
+    },
+    {
+      "source": "Yr/MET Norway",
+      "url": "https://www.yr.no/en",
+      "resultado": "inaccesible desde herramienta"
+    },
+    {
+      "source": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.66,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "inaccesible"
+    },
+    {
+      "source": "Meteored",
+      "resultado": "tres pronósticos fechados; se usaron las páginas geográficas explícitas de Santiago, Biobío y Valparaíso, descartando resultados ambiguos homónimos"
+    }
+  ],
+  "control": {
+    "articulos": 12,
+    "fotografias": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Fachada_Banco_Central.jpg/960px-Fachada_Banco_Central.jpg",
+        "alt": "Fachada del Banco Central de Chile en Santiago",
+        "author": "Banco Central de Chile · 3 de abril de 2018",
+        "origin": "https://commons.wikimedia.org/wiki/File:Fachada_Banco_Central.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "label": "CC BY-SA 2.0",
+        "note": "Archivo; versión reducida",
+        "archivo": true,
+        "verificacion": "imagen y licencia consultadas"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/PlenarioSenadoFederal.jpg",
+        "alt": "Sala plenaria del Senado Federal brasileño",
+        "author": "Marcos Oliveira / Agência Senado · Senado Federal – TV Senado",
+        "origin": "https://commons.wikimedia.org/wiki/File:PlenarioSenadoFederal.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "label": "CC BY-SA 4.0",
+        "note": "Archivo; fecha de toma no indicada; original de 531 KB",
+        "archivo": true,
+        "verificacion": "imagen y licencia consultadas"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Knesset_Building_Jerusalem_Avney_Moreshet_dbe0b5c9.jpg/960px-Knesset_Building_Jerusalem_Avney_Moreshet_dbe0b5c9.jpg",
+        "alt": "Edificio de la Knéset en Jerusalén iluminado de noche",
+        "author": "Shlomo Spitzer / archivo Avney Moreshet · 11 de junio de 2026",
+        "origin": "https://commons.wikimedia.org/wiki/File:Knesset_Building_Jerusalem_Avney_Moreshet_dbe0b5c9.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.5/",
+        "label": "CC BY 2.5",
+        "note": "Archivo; versión reducida",
+        "archivo": true,
+        "verificacion": "imagen y licencia consultadas"
+      }
+    ],
+    "anclas_faltantes": [],
+    "lector": "script íntegro; sin prueba audible",
+    "visual": "revisión estática; sin navegador visual de página completa",
+    "matinal": {
+      "fecha": "2026-12-10",
+      "sha": "469d5977c7725157efed921c3a4c3af5cfeb7afe",
+      "limitacion": "acceso público no confirmado"
+    },
+    "limitaciones": [
+      "Original de foto del Senado 531 KB: miniatura no accesible; peso superior al objetivo.",
+      "No se midió tamaño de otras dos fotos reducidas.",
+      "Algunas notas se atribuyen a medios cuando no se recuperó fuente primaria."
+    ],
+    "ids_duplicados": [],
+    "html_bytes": 68090
+  }
+}
