@@ -1,0 +1,133 @@
+{
+  "fecha": "2026-12-10",
+  "tipo": "matinal",
+  "zona_horaria": "America/Santiago",
+  "consultado_en": "2026-12-10T06:59:01-03:00",
+  "meteorologia": [
+    {
+      "ciudad": "Santiago",
+      "min": 15,
+      "max": 19,
+      "condicion": "Lluvia débil",
+      "fuente": "Tiempo.cl",
+      "url": "https://www.tiempo.cl/tiempo-en-santiago",
+      "fecha": "2026-12-10",
+      "periodo": "día completo",
+      "consultado": "2026-12-10T06:59:01-03:00"
+    },
+    {
+      "ciudad": "Concepción",
+      "min": 12,
+      "max": 19,
+      "condicion": "Parcialmente nuboso",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "nota": "Pronóstico emitido el 9 para el 10; Tiempo.cl estima 13/18 y cielo cubierto.",
+      "fecha": "2026-12-10",
+      "periodo": "día completo",
+      "consultado": "2026-12-10T06:59:01-03:00"
+    },
+    {
+      "ciudad": "Casablanca",
+      "min": 13,
+      "max": 22,
+      "condicion": "Parcialmente nuboso",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "nota": "Pronóstico del 9 para el 10; AccuWeather prevé posibilidad de chubasco y 13/21 °C.",
+      "fecha": "2026-12-10",
+      "periodo": "día completo",
+      "consultado": "2026-12-10T06:59:01-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1024.18,
+      "display": "$1.024,18",
+      "vigencia": "2026-12-10",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio",
+      "consultado": "2026-12-10T06:59:01-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41509.95,
+      "display": "$41.509,95",
+      "vigencia": "2026-12-10",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio",
+      "consultado": "2026-12-10T06:59:01-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1113.6,
+      "display": "$1.113,60",
+      "vigencia": "2026-12-10",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio",
+      "consultado": "2026-12-10T06:59:01-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "consultado": "2026-12-10T06:59:01-03:00"
+    }
+  ],
+  "intentos": [
+    {
+      "fuente": "DMC Santiago",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330020",
+      "resultado": "meteograma con sello 09:00; no usado por ser posterior al inicio de consulta y no tener extremos diarios inequívocos"
+    },
+    {
+      "fuente": "DMC Concepción",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/360019",
+      "resultado": "meteograma con sello 08:00; no utilizado"
+    },
+    {
+      "fuente": "DMC Casablanca",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330221",
+      "resultado": "inaccesible"
+    },
+    {
+      "fuente": "Yr",
+      "url": "https://www.yr.no/",
+      "resultado": "inaccesible"
+    },
+    {
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.82,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "inaccesible"
+    },
+    {
+      "fuente": "Tiempo.cl Concepción",
+      "url": "https://www.tiempo.cl/tiempo-en-concepcion/manana",
+      "resultado": "13/18 °C y nublado; se seleccionó Meteored con región explícita"
+    },
+    {
+      "fuente": "AccuWeather Casablanca",
+      "url": "https://www.accuweather.com/es/cl/casablanca/61301/10-day-weather-forecast/61301",
+      "resultado": "70/55 °F, nublado y posible chubasco; se seleccionó Meteored, emisión día 9"
+    }
+  ],
+  "control": {
+    "noticias": 12,
+    "editorial": 1,
+    "fotos": 2,
+    "bytes_html": 68496,
+    "anclas": "OK",
+    "css": "idéntico a matinal anterior",
+    "voz": "script original íntegro, prueba audible pendiente",
+    "visual": "estructura comprobada; render completo pendiente",
+    "limitaciones": [
+      "No se pudo medir peso de miniatura de la Fed; fotografía antigua del BCE 35 KB.",
+      "Algunos enlaces secundarios y sitios oficiales solo accesibles en resultados de búsqueda; no se obtuvo texto original de reclamo fronterizo ni resolución de Contraloría.",
+      "Fecha de consulta registrada, minuto exacto de cierre no medido."
+    ]
+  }
+}
