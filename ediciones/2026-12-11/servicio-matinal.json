@@ -1,0 +1,125 @@
+{
+  "fecha": "2026-12-11",
+  "tipo": "matinal",
+  "zona_horaria": "America/Santiago",
+  "inicio_consulta": "2026-12-11T07:01:52-03:00",
+  "meteorologia": [
+    {
+      "ciudad": "Santiago",
+      "min": 15,
+      "max": 27,
+      "condicion": "Chubascos tormentosos, nubosidad parcial",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "emision": "11 dic. 04:04, página",
+      "fecha": "2026-12-11",
+      "periodo": "día completo"
+    },
+    {
+      "ciudad": "Concepción",
+      "min": 13,
+      "max": 21,
+      "condicion": "Lluvia débil y nubosidad parcial",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "emision": "10 dic. 16:58, pronóstico para el 11",
+      "fecha": "2026-12-11",
+      "periodo": "día completo"
+    },
+    {
+      "ciudad": "Casablanca",
+      "min": 13,
+      "max": 26,
+      "condicion": "Lluvia débil y nubosidad parcial",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "emision": "10 dic. 00:51, pronóstico para el 11",
+      "fecha": "2026-12-11",
+      "periodo": "día completo"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1029.09,
+      "display": "$1.029,09",
+      "vigencia": "2026-12-11",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/indicadoressiete/secure/Indicadoresdiarios.aspx"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41517.96,
+      "display": "$41.517,96",
+      "vigencia": "2026-12-11",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1110.85,
+      "display": "$1.110,85",
+      "vigencia": "2026-12-11",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/indicadoressiete/secure/Indicadoresdiarios.aspx"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm"
+    }
+  ],
+  "intentos": [
+    {
+      "fuente": "DMC Santiago",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330021",
+      "resultado": "meteograma del día, sin extremos diarios inequívocos en extracto"
+    },
+    {
+      "fuente": "DMC Concepción",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/360019",
+      "resultado": "meteograma del día, sin extremos diarios inequívocos en extracto"
+    },
+    {
+      "fuente": "DMC Casablanca",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330221",
+      "resultado": "inaccesible"
+    },
+    {
+      "fuente": "Yr",
+      "url": "https://www.yr.no/",
+      "resultado": "inaccesible"
+    },
+    {
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.82,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "inaccesible"
+    },
+    {
+      "fuente": "AccuWeather Casablanca",
+      "url": "https://www.accuweather.com/es/cl/casablanca/61301/10-day-weather-forecast/61301",
+      "resultado": "pronóstico alternativo 72/56 °F, divergencia de máxima; se mantiene Meteored explícitamente identificado"
+    },
+    {
+      "fuente": "Tiempo.es Casablanca",
+      "url": "https://www.tiempo.es/el-tiempo/para-7-dias/chile-casablanca-cl3896410.html",
+      "resultado": "27° máxima, mínima nocturna de período distinto"
+    }
+  ],
+  "control": {
+    "noticias": 12,
+    "editorial": 1,
+    "fotos": 2,
+    "voz": "script íntegro; audio no probado",
+    "visual": "revisión estructural, render pendiente",
+    "limitaciones": [
+      "Hora de inicio registrada; minuto exacto de cierre no disponible",
+      "No se midió peso de las miniaturas, ambas accesibles en consulta",
+      "Fuentes secundarias atribuidas en migración, México, Senado estadounidense y reservas brasileñas",
+      "Pronósticos de modelos pueden diferir; se excluyeron páginas de localidades homónimas sin identificación geográfica"
+    ]
+  }
+}
