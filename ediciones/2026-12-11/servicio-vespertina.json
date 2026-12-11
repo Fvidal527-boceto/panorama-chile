@@ -1,0 +1,171 @@
+{
+  "fecha": "2026-12-11",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-11T14:58:34-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "min": 15,
+      "max": 25,
+      "condition": "Chubascos y tormentas",
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "source": "Meteored",
+      "fecha": "2026-12-11",
+      "period": "día completo",
+      "consultado": "2026-12-11T14:58:34-03:00",
+      "unidad": "°C"
+    },
+    {
+      "city": "Concepción",
+      "min": 13,
+      "max": 22,
+      "condition": "Lluvia débil, cubierto",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "source": "Meteored",
+      "fecha": "2026-12-11",
+      "period": "día completo",
+      "consultado": "2026-12-11T14:58:34-03:00",
+      "unidad": "°C"
+    },
+    {
+      "city": "Casablanca",
+      "min": 14,
+      "max": 26,
+      "condition": "Lluvia débil, nubosidad parcial",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "source": "Meteored",
+      "fecha": "2026-12-11",
+      "period": "día completo",
+      "consultado": "2026-12-11T14:58:34-03:00",
+      "unidad": "°C"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1029.09,
+      "display": "$1.029,09",
+      "vigencia": "2026-12-11",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio",
+      "moneda": "CLP",
+      "consultado": "2026-12-11T14:58:34-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41517.96,
+      "display": "$41.517,96",
+      "vigencia": "2026-12-11",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio",
+      "moneda": "CLP",
+      "consultado": "2026-12-11T14:58:34-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1110.85,
+      "display": "$1.110,85",
+      "vigencia": "2026-12-11",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio",
+      "moneda": "CLP",
+      "consultado": "2026-12-11T14:58:34-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "moneda": "CLP",
+      "consultado": "2026-12-11T14:58:34-03:00"
+    }
+  ],
+  "intentos": [
+    {
+      "fuente": "DMC",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330021",
+      "resultado": "Meteograma Pudahuel del 11 dic., sin extremos diarios y condición inequívocos en extracto."
+    },
+    {
+      "fuente": "DMC",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/360019",
+      "resultado": "Meteograma Carriel Sur del 11 dic.; se prefirió pronóstico diario explícito."
+    },
+    {
+      "fuente": "DMC",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330221",
+      "resultado": "Inaccesible"
+    },
+    {
+      "fuente": "Yr",
+      "url": "https://www.yr.no/en",
+      "resultado": "Inaccesible"
+    },
+    {
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.66,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "Inaccesible"
+    },
+    {
+      "fuente": "Meteored",
+      "resultado": "Páginas explícitas de región chilena verificadas; páginas ambiguas de ciudades homónimas descartadas."
+    }
+  ],
+  "control": {
+    "articulos": 11,
+    "anclas_faltantes": [],
+    "fotografias": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/960px-United_States_Capitol_-_west_front.jpg",
+        "alt": "Fachada occidental del Capitolio de Estados Unidos",
+        "autor": "Architect of the Capitol",
+        "fecha": "1997",
+        "origen": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg",
+        "licencia": "Dominio público en EE.UU.",
+        "licurl": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg",
+        "nota": "Versión reducida",
+        "archivo": true,
+        "carga": "Visualizada por consulta web"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Tomato_varieties_at_Porto_Alegre_organic_food_fair_-_Brazil.jpg",
+        "alt": "Tomates de una feria orgánica de Porto Alegre",
+        "autor": "André Ganzarolli Martins",
+        "fecha": "28 enero 2017",
+        "origen": "https://commons.wikimedia.org/wiki/File:Tomato_varieties_at_Porto_Alegre_organic_food_fair_-_Brazil.jpg",
+        "licencia": "CC BY-SA 4.0",
+        "licurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "nota": "Original; 1,51 MB",
+        "archivo": true,
+        "carga": "Visualizada por consulta web"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Ukraine-Kyiv-Maidan_Nezalezhnosti.JPG",
+        "alt": "Plaza de la Independencia de Kyiv",
+        "autor": "Levchuk Volodymyr (UAWeBeR)",
+        "fecha": "22 enero 2008",
+        "origen": "https://commons.wikimedia.org/wiki/File:Ukraine-Kyiv-Maidan_Nezalezhnosti.JPG",
+        "licencia": "CC BY 3.0",
+        "licurl": "https://creativecommons.org/licenses/by/3.0/",
+        "nota": "Original; 773 KB",
+        "archivo": true,
+        "carga": "Visualizada por consulta web"
+      }
+    ],
+    "lector": "Script íntegro del repositorio; sin prueba audible",
+    "visual": "Control estático; sin render integral",
+    "matinal": {
+      "fecha": "2026-12-11",
+      "sha": "d3157fb4b7203a119aec55f1abc0d014f95c09c5",
+      "nota": "Registrada en GitHub; acceso público no confirmado"
+    },
+    "limitaciones": [
+      "Dos fotografías originales superan objetivo de peso; miniaturas inaccesibles.",
+      "Cuprum, INE mexicano, inflación brasileña y reacción israelí: cobertura atribuida, no todas las fuentes primarias accesibles.",
+      "No se ejecutaron pruebas de navegador ni audio."
+    ]
+  }
+}
