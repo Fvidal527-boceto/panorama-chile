@@ -1,0 +1,158 @@
+{
+  "fecha": "2026-12-12",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-12T15:03:49-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "min": 14,
+      "max": 22,
+      "condition": "Chubascos tormentosos",
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "source": "Meteored",
+      "fecha": "2026-12-12",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-12T15:03:49-03:00"
+    },
+    {
+      "city": "Concepción",
+      "min": 13,
+      "max": 20,
+      "condition": "Lluvia y posibles tormentas",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "source": "Meteored",
+      "fecha": "2026-12-12",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-12T15:03:49-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "min": 15,
+      "max": 21,
+      "condition": "Chubascos tormentosos",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "source": "Meteored",
+      "fecha": "2026-12-12",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-12T15:03:49-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1029.09,
+      "display": "$1.029,09",
+      "vigencia": "2026-12-11",
+      "url": "https://www.bcentral.cl/inicio/-/asset_publisher/Exzd7l9NC3Y6/content/valores-de-la-uf-e-ivp",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-12T15:03:49-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41525.97,
+      "display": "$41.525,97",
+      "vigencia": "2026-12-12",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "fuente": "SII / Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-12T15:03:49-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1110.85,
+      "display": "$1.110,85",
+      "vigencia": "2026-12-11",
+      "url": "https://www.bcentral.cl/inicio/-/asset_publisher/Exzd7l9NC3Y6/content/valores-de-la-uf-e-ivp",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-12T15:03:49-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "consultado": "2026-12-12T15:03:49-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    }
+  ],
+  "intentos": [
+    {
+      "fuente": "DMC",
+      "url": "https://www.meteochile.gob.cl/PortalDMC-web/index.xhtml",
+      "resultado": "Portal con iframes; sin valores diarios extraíbles para las tres ciudades."
+    },
+    {
+      "fuente": "Yr",
+      "resultado": "Las tres URLs de ciudad inaccesibles."
+    },
+    {
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "URL inaccesible."
+    }
+  ],
+  "control": {
+    "articulos": 12,
+    "anclas_faltantes": [],
+    "fotografias": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Mapocho_river_en_Santiago.jpg/960px-Mapocho_river_en_Santiago.jpg",
+        "alt": "Río Mapocho en Santiago",
+        "author": "Basilicofresco, 17 mayo 2025",
+        "origin": "https://commons.wikimedia.org/wiki/File:Mapocho_river_en_Santiago.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "label": "CC BY-SA 4.0",
+        "note": "versión reducida",
+        "archivo": true,
+        "carga": "visualizada individualmente mediante web"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Miami_-_City_Skyline_from_Biscayne_Bay_1.jpg/960px-Miami_-_City_Skyline_from_Biscayne_Bay_1.jpg",
+        "alt": "Vista de Miami desde la bahía de Biscayne",
+        "author": "P. Hughes, 23 diciembre 2011",
+        "origin": "https://commons.wikimedia.org/wiki/File:Miami_-_City_Skyline_from_Biscayne_Bay_1.jpg",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "label": "CC BY 4.0",
+        "note": "versión reducida",
+        "archivo": true,
+        "carga": "visualizada individualmente mediante web"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Parlament_de_Catalunya_fa%C3%A7ana.jpg",
+        "alt": "Fachada del Parlamento de Cataluña",
+        "author": "Enguany, archivo subido en 2008",
+        "origin": "https://commons.wikimedia.org/wiki/File:Parlament_de_Catalunya_fa%C3%A7ana.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "label": "CC BY-SA 3.0",
+        "note": "original de 478 KB",
+        "archivo": true,
+        "carga": "visualizada individualmente mediante web"
+      }
+    ],
+    "matinal": {
+      "fecha": "2026-12-12",
+      "sha": "09bebb8a64779368c70f01a20c58a469bad4b082",
+      "publica": "no verificable"
+    },
+    "lector": "Script íntegro de assets/lectura-voz.js; sin prueba audible",
+    "visual": "Control estático; sin render integral",
+    "limitaciones": [
+      "Original de foto del Parlament 478 KB; miniatura inaccesible. Tamaño de otras miniaturas no medido.",
+      "Fuentes primarias de algunas notas no recuperadas; atribución explícita a medios.",
+      "Comparación con matinal registrada en GitHub, acceso público no comprobado.",
+      "No se ejecutaron pruebas Node del repositorio."
+    ]
+  }
+}
