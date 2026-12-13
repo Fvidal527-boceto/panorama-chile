@@ -1,0 +1,118 @@
+{
+  "fecha": "2026-12-13",
+  "tipo": "matinal",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-13T07:00:39-03:00",
+  "meteorologia": [
+    {
+      "ciudad": "Santiago",
+      "min": 12,
+      "max": 19,
+      "condicion": "Chubascos tormentosos",
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "fuente": "Meteored",
+      "fecha": "2026-12-13",
+      "periodo": "día completo"
+    },
+    {
+      "ciudad": "Concepción",
+      "min": 12,
+      "max": 19,
+      "condicion": "Lluvia débil",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "fuente": "Meteored",
+      "fecha": "2026-12-13",
+      "periodo": "día completo"
+    },
+    {
+      "ciudad": "Casablanca",
+      "min": 13,
+      "max": 20,
+      "condicion": "Nubes y claros",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "fuente": "Meteored",
+      "fecha": "2026-12-13",
+      "periodo": "día completo"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1029.09,
+      "display": "$1.029,09",
+      "vigencia": "2026-12-11",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio/-/details/listado-de-bonos-bcu"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41533.99,
+      "display": "$41.533,99",
+      "vigencia": "2026-12-13",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1110.85,
+      "display": "$1.110,85",
+      "vigencia": "2026-12-11",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio/-/details/listado-de-bonos-bcu"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm"
+    }
+  ],
+  "intentos": [
+    {
+      "fuente": "DMC Santiago",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330020",
+      "resultado": "meteograma sin rango diario inequívoco; hora de generación no aclarada"
+    },
+    {
+      "fuente": "DMC Concepción",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/360019",
+      "resultado": "meteograma sin rango diario inequívoco"
+    },
+    {
+      "fuente": "DMC Casablanca",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330221",
+      "resultado": "inaccesible"
+    },
+    {
+      "fuente": "Yr",
+      "url": "https://www.yr.no/",
+      "resultado": "inaccesible"
+    },
+    {
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.82,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "inaccesible"
+    },
+    {
+      "fuente": "Tiempo.cl",
+      "url": "https://www.tiempo.cl/tiempo-en-concepcion",
+      "resultado": "confirma 12/19 y chubascos"
+    }
+  ],
+  "control": {
+    "noticias": 11,
+    "editorial": 1,
+    "fotos": 2,
+    "voz": "script íntegro de edición previa",
+    "notas_voz": 1,
+    "anclas": "OK",
+    "visual": "pendiente",
+    "limitaciones": [
+      "Miniaturas de Commons con autor y licencia verificados; carga binaria y peso no comprobados",
+      "Algunas noticias basadas en fuentes periodísticas secundarias identificadas",
+      "No se realizó prueba audible ni render visual"
+    ]
+  }
+}
