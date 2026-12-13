@@ -1,0 +1,145 @@
+{
+  "fecha": "2026-12-13",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-13T14:56:52-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "condition": "Lluvia débil y nubes",
+      "min": 12,
+      "max": 19,
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "sourceTime": "14:07",
+      "source": "Meteored",
+      "fecha": "2026-12-13",
+      "period": "día completo",
+      "consultado": "2026-12-13T14:56:52-03:00",
+      "unidad": "°C"
+    },
+    {
+      "city": "Concepción",
+      "condition": "Lluvia débil y nubes",
+      "min": 12,
+      "max": 19,
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "sourceTime": "12:05",
+      "source": "Meteored",
+      "fecha": "2026-12-13",
+      "period": "día completo",
+      "consultado": "2026-12-13T14:56:52-03:00",
+      "unidad": "°C"
+    },
+    {
+      "city": "Casablanca",
+      "condition": "Nubes y claros",
+      "min": 13,
+      "max": 20,
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "sourceTime": "06:48",
+      "source": "Meteored",
+      "fecha": "2026-12-13",
+      "period": "día completo",
+      "consultado": "2026-12-13T14:56:52-03:00",
+      "unidad": "°C"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1029.09,
+      "display": "$1.029,09",
+      "vigencia": "2026-12-11",
+      "url": "https://www.bcentral.cl/inicio/-/asset_publisher/Exzd7l9NC3Y6/content/valores-de-la-uf-e-ivp",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-13T14:56:52-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41533.99,
+      "display": "$41.533,99",
+      "vigencia": "2026-12-13",
+      "url": "https://www.bcentral.cl/inicio/-/asset_publisher/Exzd7l9NC3Y6/content/valores-de-la-uf-e-ivp",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-13T14:56:52-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1110.85,
+      "display": "$1.110,85",
+      "vigencia": "2026-12-11",
+      "url": "https://www.bcentral.cl/inicio/-/asset_publisher/Exzd7l9NC3Y6/content/valores-de-la-uf-e-ivp",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-13T14:56:52-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "consultado": "2026-12-13T14:56:52-03:00"
+    }
+  ],
+  "intentos": [
+    "DMC: portal oficial devolvió comprobación de navegador; no se recuperaron extremos diarios por ciudad.",
+    "Yr: URL de pronóstico de Santiago inaccesible.",
+    "Open-Meteo: solicitud multiciudad para 13 dic. inaccesible.",
+    "Meteored: elegidas fichas geográficas identificadas explícitamente como Santiago RM, Concepción Biobío (SCIE), Casablanca Valparaíso; descartadas fichas homónimas."
+  ],
+  "control": {
+    "articulos": 11,
+    "fotografias": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/YAIRLAPID200.jpg",
+        "origin": "https://commons.wikimedia.org/wiki/File:YAIRLAPID200.jpg",
+        "author": "Haim Zach / Government Press Office de Israel",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "label": "CC BY-SA 3.0",
+        "alt": "Yair Lapid en una recepción diplomática de 2022",
+        "date": "5 mayo 2022",
+        "archivo": true,
+        "carga": "visualizada individualmente"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Trump_National_Doral.jpg/500px-Trump_National_Doral.jpg",
+        "origin": "https://commons.wikimedia.org/wiki/File:Trump_National_Doral.jpg",
+        "author": "Albert Boneta",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "label": "CC BY-SA 4.0",
+        "alt": "Vista del complejo Trump National Doral, sede de la cumbre",
+        "date": "14 noviembre 2021",
+        "archivo": true,
+        "carga": "visualizada individualmente"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Leo_XIV_%2813_October_2025%29.jpg",
+        "origin": "https://commons.wikimedia.org/wiki/File:Leo_XIV_(13_October_2025).jpg",
+        "author": "Ricardo Stuckert / Presidencia de Brasil",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "label": "CC BY-SA 4.0",
+        "alt": "León XIV en el Palacio Apostólico",
+        "date": "13 octubre 2025",
+        "archivo": true,
+        "carga": "visualizada individualmente"
+      }
+    ],
+    "anclas_faltantes": [],
+    "lector": "Código original de assets/lectura-voz.js incorporado íntegro; no se probó audio.",
+    "visual": "Control estático; sin render integral.",
+    "matinal": {
+      "fecha": "2026-12-13",
+      "sha": "52d2a9d59b6e5458c2c55d9a9a5a22b74e0d12c9",
+      "nota": "Registrada en GitHub; URL pública inaccesible."
+    },
+    "limitaciones": [
+      "Algunas noticias dependen de cobertura periodística atribuida; no se recuperaron todos los comunicados originales.",
+      "No se midió el peso de la miniatura Doral."
+    ]
+  }
+}
