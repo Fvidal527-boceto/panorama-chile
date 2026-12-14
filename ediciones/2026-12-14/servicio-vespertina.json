@@ -1,0 +1,118 @@
+{
+  "fecha": "2026-12-14",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-14T14:56:08-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "condition": "Soleado",
+      "min": 9,
+      "max": 26,
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "source": "Meteored",
+      "fecha": "2026-12-14",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-14T14:56:08-03:00"
+    },
+    {
+      "city": "Concepción",
+      "condition": "Nubes y claros",
+      "min": 13,
+      "max": 22,
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "source": "Meteored",
+      "fecha": "2026-12-14",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-14T14:56:08-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "condition": "Soleado",
+      "min": 11,
+      "max": 25,
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "source": "Meteored",
+      "fecha": "2026-12-14",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-14T14:56:08-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1031.2,
+      "display": "$1.031,20",
+      "vigencia": "2026-12-14",
+      "url": "https://www.bcentral.cl/inicio",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-14T14:56:08-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41542,
+      "display": "$41.542,00",
+      "vigencia": "2026-12-14",
+      "url": "https://www.bcentral.cl/inicio",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-14T14:56:08-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1111.33,
+      "display": "$1.111,33",
+      "vigencia": "2026-12-14",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/Series/MOV_ID_TC2",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-14T14:56:08-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "consultado": "2026-12-14T14:56:08-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    }
+  ],
+  "intentos": [
+    "DMC: estación Pudahuel https://climatologia.meteochile.gob.cl/application/diariob/visorDeDatosEma/330021 ofrece observaciones, no pronóstico diario; búsqueda DMC de las tres ciudades sin extremos diarios verificables.",
+    "Yr: acceso bloqueado por robots.txt.",
+    "Open-Meteo: consulta conjunta de coordenadas y extremos diarios inaccesible mediante navegador. Se recurrió a Meteored, fichas específicas de Chile.",
+    "Concepción: descartado resultado homónimo no identificado como Biobío; se utilizó ficha explícita de Biobío SCIE."
+  ],
+  "control": {
+    "articulos": 12,
+    "fotografias": 3,
+    "imagenes": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Foto_oficial_do_Presidente_da_Rep%C3%BAblica_Luiz_In%C3%A1cio_Lula_da_Silva.jpg/500px-Foto_oficial_do_Presidente_da_Rep%C3%BAblica_Luiz_In%C3%A1cio_Lula_da_Silva.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Edificio_del_Congreso_Nacional%2C_Valpara%C3%ADso_20230903_02.jpg/960px-Edificio_del_Congreso_Nacional%2C_Valpara%C3%ADso_20230903_02.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/2/2f/Europa_building.jpg"
+    ],
+    "anclas_rotas": [],
+    "voz": "Código íntegro assets/lectura-voz.js; prueba audible no realizada",
+    "visual": "Revisión estática, fotos individuales visualizadas; sin render integral",
+    "matinal": {
+      "fecha": "2026-12-14",
+      "sha": "cb8eb9510678c344f27a6a1103fcdcc27b3d8038",
+      "publica": "No confirmada por herramienta de navegación"
+    },
+    "limitaciones": [
+      "Peso de fotos miniatura no medido; foto edificio Europa 324 KB, miniatura inaccesible.",
+      "Fuentes primarias de algunos hechos no accesibles, cobertura atribuida.",
+      "Pruebas Node y render de navegador no ejecutados."
+    ]
+  }
+}
