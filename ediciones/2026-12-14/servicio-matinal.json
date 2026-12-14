@@ -1,0 +1,67 @@
+{
+  "fecha": "2026-12-14",
+  "tipo": "matinal",
+  "consulta": "2026-12-14T07:02:43-03:00",
+  "recuperacion": "2026-12-14T08:18:00-03:00",
+  "zona_horaria": "America/Santiago",
+  "meteorologia": [
+    {
+      "ciudad": "Santiago",
+      "min": 10,
+      "max": 25,
+      "condicion": "Despejado",
+      "fuente": "VLN Radio",
+      "url": "https://www.vlnradio.cl/noticias/nacional/region-metropolitana/2026/12/13/asi-estara-el-lunes-14-de-diciembre-en-santiago/",
+      "vigencia": "2026-12-14"
+    },
+    {
+      "ciudad": "Concepción",
+      "min": 13,
+      "max": 22,
+      "condicion": "Nubes y claros",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "vigencia": "2026-12-14"
+    },
+    {
+      "ciudad": "Casablanca",
+      "min": 11,
+      "max": 25,
+      "condicion": "Soleado",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "vigencia": "2026-12-14"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1031.2,
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio",
+      "vigencia": "2026-12-14"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41542,
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "vigencia": "2026-12-14"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1111.33,
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio",
+      "vigencia": "2026-12-14"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "vigencia": "2026-12"
+    }
+  ],
+  "limitaciones": "Recuperado de consulta matinal. DMC sin resumen diario extraído; Yr bloqueado; alternativas VLN, Megatiempo, Meteored y Tiempo.es. No reconsultado en recuperación."
+}
