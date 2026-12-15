@@ -1,0 +1,93 @@
+{
+  "fecha": "2026-12-15",
+  "tipo": "matinal",
+  "consulta": "2026-12-15T11:38:38-03:00",
+  "zona_horaria": "America/Santiago",
+  "meteorologia": [
+    {
+      "ciudad": "Santiago",
+      "min": 13.8,
+      "max": 27.7,
+      "condicion": "Sin lluvia prevista",
+      "fuente": "DMC (WRF), vía Duplos",
+      "url": "https://duplos.cl/actualidad/tiempo-santiago-martes-15-diciembre-2026-temperaturas-sector/294304/2026/12/15/",
+      "intentos": [
+        "DMC Quinta Normal: meteograma vigente, sin extremos completos extraídos",
+        "Yr: bloqueado",
+        "Duplos: extremos modelados de Quinta Normal para el día"
+      ],
+      "contraste": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330020",
+      "vigencia": "2026-12-15",
+      "unidad": "°C",
+      "periodo": "día completo",
+      "tipo": "pronóstico"
+    },
+    {
+      "ciudad": "Concepción",
+      "min": 11,
+      "max": 21,
+      "condicion": "Nubes y claros",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "intentos": [
+        "DMC Carriel Sur: meteograma vigente sin resumen extraído",
+        "Yr bloqueado",
+        "Meteored estación SCIE; DMC vía Weather Chile estima 23° máxima, distinta del modelo Meteored"
+      ],
+      "contraste": "https://weatherchile.app/ciudad/concepcion",
+      "vigencia": "2026-12-15",
+      "unidad": "°C",
+      "periodo": "día completo",
+      "tipo": "pronóstico"
+    },
+    {
+      "ciudad": "Casablanca",
+      "min": 12,
+      "max": 27,
+      "condicion": "Niebla matinal, claros después",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "intentos": [
+        "DMC: sin resumen diario encontrado",
+        "Yr bloqueado",
+        "Meteored Valparaíso; contraste tiempo.com misma familia de modelo"
+      ],
+      "contraste": "https://www.tiempo.com/casablanca_chile-l18194.htm",
+      "vigencia": "2026-12-15",
+      "unidad": "°C",
+      "periodo": "día completo",
+      "tipo": "pronóstico"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1030.7,
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/bde/indicadoresdiarios",
+      "vigencia": "2026-12-15"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41550.02,
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "vigencia": "2026-12-15"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1107.33,
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/bde/indicadoresdiarios",
+      "vigencia": "2026-12-15"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "vigencia": "2026-12"
+    }
+  ],
+  "limitaciones": "DMC y Yr no ofrecieron resumen completo directamente extraíble. Se obtuvieron valores diarios de fuentes alternativas, sin necesidad de Open-Meteo; diferencias de modelos consignadas. Recuperación tardía, no simula publicación a las 07:30."
+}
