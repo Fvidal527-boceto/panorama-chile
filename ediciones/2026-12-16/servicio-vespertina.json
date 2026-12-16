@@ -1,0 +1,129 @@
+{
+  "fecha": "2026-12-16",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-16T14:59:52-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "condition": "Nubes y claros",
+      "min": 15,
+      "max": 32,
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "source": "Meteored",
+      "fecha": "2026-12-16",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-16T14:59:52-03:00"
+    },
+    {
+      "city": "Concepción",
+      "condition": "Nubes y claros",
+      "min": 12,
+      "max": 21,
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "source": "Meteored",
+      "fecha": "2026-12-16",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-16T14:59:52-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "condition": "Neblina, luego claros",
+      "min": 13,
+      "max": 28,
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "source": "Meteored",
+      "fecha": "2026-12-16",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-16T14:59:52-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1023.86,
+      "display": "$1.023,86",
+      "vigencia": "2026-12-16",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-16T14:59:52-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41558.04,
+      "display": "$41.558,04",
+      "vigencia": "2026-12-16",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-16T14:59:52-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1102.58,
+      "display": "$1.102,58",
+      "vigencia": "2026-12-16",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-16T14:59:52-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "consultado": "2026-12-16T14:59:52-03:00"
+    }
+  ],
+  "intentos": [
+    "DMC Quinta Normal: https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330020 mostró generación 16:00 posterior al cierre; Carriel Sur: https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/360019 tabla horaria sin extremos diarios comparables; Casablanca sin resultado DMC diario.",
+    "Yr https://www.yr.no/en/forecast/daily-table/2-3871336/Chile/Santiago%20Metropolitan/Santiago inaccesible; Open-Meteo https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1 inaccesible. Meteored vigente para las tres ciudades, verificadas región y fecha.",
+    "Banco Central y SII consultados hoy."
+  ],
+  "control": {
+    "articulos": 11,
+    "fotografias": 3,
+    "imagenes": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Fachada_Banco_Central.jpg/960px-Fachada_Banco_Central.jpg",
+        "origen": "https://commons.wikimedia.org/wiki/File:Fachada_Banco_Central.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "autor": "Banco Central de Chile, 3 de abril de 2018"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Geraldo_Alckmin2023.jpg",
+        "origen": "https://commons.wikimedia.org/wiki/File:Geraldo_Alckmin2023.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0/",
+        "autor": "Jefferson Rudy / Agência Senado, 1 de enero de 2023"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Exchange_of_captured_people_between_Ukraine_and_Russia%2C_2024-09-14_%2801%29.webp",
+        "origen": "https://commons.wikimedia.org/wiki/File:Exchange_of_captured_people_between_Ukraine_and_Russia,_2024-09-14_(01).webp",
+        "licencia": "https://creativecommons.org/licenses/by/4.0/",
+        "autor": "Ministerio del Interior de Ucrania / Mvs.gov.ua, 14 de septiembre de 2024"
+      }
+    ],
+    "html_caracteres": 66477,
+    "anclas_rotas": [],
+    "voz": "assets/lectura-voz.js íntegro; sin prueba audible",
+    "visual": "Revisión estructural; imágenes visualizadas individualmente; dos originales de 313 y 243 KB sobre presupuesto de 200 KB por inaccesibilidad de miniaturas; sin render completo ni prueba móvil",
+    "matinal": {
+      "fecha": "2026-12-16",
+      "sha": "fcf22e46223c0ec8505f1cbe050a3af2112619a5",
+      "publica": "No confirmada por navegador web; contrastada edición de GitHub"
+    },
+    "limitaciones": [
+      "El PDF visual de ventas de EE.UU. mostraba septiembre, se atribuye explícitamente la cifra de noviembre a Economy Facts.",
+      "Sin resultados de sesión de Senado de hoy confirmados al cierre; no se anticipan votaciones.",
+      "Fuentes secundarias atribuidas para IA, México, Mapocho y Venezuela."
+    ]
+  }
+}
