@@ -1,0 +1,121 @@
+{
+  "fecha": "2026-12-15",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-15T15:04:32-03:00",
+  "registro_recuperacion_preparado": "2026-12-15T22:44:13-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "condition": "Nubes y claros",
+      "min": 14,
+      "max": 30,
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "source": "Meteored",
+      "fecha": "2026-12-15",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-15T15:04:32-03:00"
+    },
+    {
+      "city": "Concepción",
+      "condition": "Nubes y claros",
+      "min": 12,
+      "max": 21,
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "source": "Meteored",
+      "fecha": "2026-12-15",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-15T15:04:32-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "condition": "Niebla y claros",
+      "min": 12,
+      "max": 27,
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "source": "Meteored",
+      "fecha": "2026-12-15",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-15T15:04:32-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1030.7,
+      "display": "$1.030,70",
+      "vigencia": "2026-12-15",
+      "url": "https://si3.bcentral.cl/Bdemovil/bde/indicadoresdiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-15T15:04:32-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41550.02,
+      "display": "$41.550,02",
+      "vigencia": "2026-12-15",
+      "url": "https://si3.bcentral.cl/Bdemovil/bde/indicadoresdiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-15T15:04:32-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1107.33,
+      "display": "$1.107,33",
+      "vigencia": "2026-12-15",
+      "url": "https://si3.bcentral.cl/Bdemovil/bde/indicadoresdiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-15T15:04:32-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "consultado": "2026-12-15T15:04:32-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    }
+  ],
+  "intentos": [
+    "DMC: meteogramas Quinta Normal https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330020 y Pudahuel https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330021 no aportaron extremos del pronóstico diario comparables; Carriel Sur mostraba generación posterior al cierre; búsqueda Casablanca sin dato diario DMC verificable.",
+    "Yr: https://www.yr.no/en/forecast/daily-table/2-3871336/Chile/Santiago%20Metropolitan/Santiago inaccesible.",
+    "Open-Meteo: https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1 inaccesible; Meteored contenía datos explícitos del 15 de diciembre.",
+    "UTM contrastada en SII; indicadores Banco Central contrastados con TGR."
+  ],
+  "control": {
+    "articulos": 11,
+    "fotografias": 3,
+    "imagenes": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/R%C3%ADo_Mapocho%2C_Santiago_20200203_12.jpg/960px-R%C3%ADo_Mapocho%2C_Santiago_20200203_12.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Claudia_Sheinbaum_Feb._2025.jpg/500px-Claudia_Sheinbaum_Feb._2025.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Strait_of_Hormuz_%28MODIS_2020-12-04%29.jpg/960px-Strait_of_Hormuz_%28MODIS_2020-12-04%29.jpg"
+    ],
+    "anclas_rotas": [],
+    "voz": "Código íntegro assets/lectura-voz.js; prueba audible no realizada",
+    "visual": "Revisión estática: 11 artículos, 3 imágenes con pies y créditos, IDs únicos, anclas válidas, enlaces externos en nueva pestaña; fotos visualizadas individualmente. Render integral intentado: Chromium no instalado correctamente (ejecutable ausente).",
+    "matinal": {
+      "fecha": "2026-12-15",
+      "sha": "fd2331a502c728b0a47c641eafea9fcb94efee91",
+      "publica": "No confirmada por herramienta de navegación; comparación con histórico matinal registrado en GitHub."
+    },
+    "limitaciones": [
+      "Peso de miniaturas no medido.",
+      "Enlace oficial trilateral recuperado mediante búsqueda; apertura directa falló, contraste AFP y agenda canadiense.",
+      "Pronóstico consultado al cierre 15:04 para el día completo; no corresponde a una previsión actualizada a la hora de recuperación. No se reutilizaron pronósticos de días anteriores.",
+      "Reportes del 14 de diciembre identificados como antecedentes, no como hechos del 15.",
+      "Se preserva el cierre editorial real; publicación de recuperación posterior a las 15:30."
+    ]
+  }
+}
