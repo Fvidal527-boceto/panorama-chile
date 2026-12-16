@@ -1,0 +1,90 @@
+{
+  "fecha": "2026-12-16",
+  "tipo": "matinal",
+  "consulta": "2026-12-16T06:56:31-03:00",
+  "zona_horaria": "America/Santiago",
+  "meteorologia": [
+    {
+      "ciudad": "Santiago",
+      "min": 16,
+      "max": 31,
+      "condicion": "Nubes y claros",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "vigencia": "2026-12-16",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "tipo": "pronóstico",
+      "intentos": [
+        "DMC vía TiempoChile: rango parcial 14–27,7 °C, 20 de 24 horas; no comparable a jornada completa: https://tiempochile.cl/",
+        "Yr: robots.txt",
+        "Meteored: pronóstico diario completo; contraste AccuWeather Quinta Normal (85/62°F)"
+      ]
+    },
+    {
+      "ciudad": "Concepción",
+      "min": 12,
+      "max": 21,
+      "condicion": "Nubes y claros",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "vigencia": "2026-12-16",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "tipo": "pronóstico",
+      "intentos": [
+        "DMC Carriel Sur: meteograma disponible, sin extremos diarios extraídos: https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/360019",
+        "Yr: robots.txt",
+        "Meteored: ciudad y región verificadas; contraste Meteobox, modelos difieren"
+      ]
+    },
+    {
+      "ciudad": "Casablanca",
+      "min": 13,
+      "max": 28,
+      "condicion": "Neblina, luego claros",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "vigencia": "2026-12-16",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "tipo": "pronóstico",
+      "intentos": [
+        "DMC: sin resumen específico recuperado",
+        "Yr: robots.txt",
+        "Meteored: URL Valparaíso Chile; contraste Tiempo.es 29/14 °C y AccuWeather 83/56°F; descartado homónimo"
+      ]
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1023.86,
+      "vigencia": "2026-12-16",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41558.04,
+      "vigencia": "2026-12-16",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1102.58,
+      "vigencia": "2026-12-16",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm"
+    }
+  ],
+  "limitaciones": "DMC no entregó extremos diarios completos extraíbles; Yr bloqueado; se utilizó Meteored con URLs geográficas verificadas y fuentes de contraste. No fue necesario usar Open-Meteo al recuperar los tres pronósticos. Fotos accesibles en consulta web, peso de miniatura de portada no medido. Maquetación comprobada estáticamente, no renderizada; audio no probado."
+}
