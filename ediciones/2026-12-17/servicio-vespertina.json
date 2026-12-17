@@ -1,0 +1,114 @@
+{
+  "fecha": "2026-12-17",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-17T15:01:21-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "condition": "Lluvia débil",
+      "min": 17,
+      "max": 23,
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "source": "Meteored",
+      "fecha": "2026-12-17",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-17T15:01:21-03:00"
+    },
+    {
+      "city": "Concepción",
+      "condition": "Lluvia débil",
+      "min": 15,
+      "max": 22,
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "source": "Meteored",
+      "fecha": "2026-12-17",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-17T15:01:21-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "condition": "Parcialmente nuboso",
+      "min": 14,
+      "max": 25,
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "source": "Meteored",
+      "fecha": "2026-12-17",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-17T15:01:21-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1009.79,
+      "display": "$1.009,79",
+      "vigencia": "2026-12-17",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-17T15:01:21-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41566.06,
+      "display": "$41.566,06",
+      "vigencia": "2026-12-17",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-17T15:01:21-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1077.68,
+      "display": "$1.077,68",
+      "vigencia": "2026-12-17",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-17T15:01:21-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "consultado": "2026-12-17T15:01:21-03:00"
+    }
+  ],
+  "intentos": [
+    "DMC https://www.meteochile.gob.cl/ devolvió comprobación de navegador; búsqueda de tres ciudades sin pronóstico completo verificable.",
+    "Yr https://www.yr.no/en/forecast/daily-table/2-3871336/Chile/Santiago%20Metropolitan/Santiago inaccesible; búsqueda de tres localidades sin valores comparables.",
+    "Open-Meteo https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1 inaccesible; Meteored mostró 17 dic para las tres ciudades.",
+    "Indicadores contrastados en Tesorería https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+  ],
+  "control": {
+    "articulos": 11,
+    "fotografias": 3,
+    "imagenes": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Pal%C3%A1cio_La_Moneda.jpg/960px-Pal%C3%A1cio_La_Moneda.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/European_Central_Bank_building.jpg/960px-European_Central_Bank_building.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/United_States_Capital%2C_West_Front_Side_View.jpg/960px-United_States_Capital%2C_West_Front_Side_View.jpg"
+    ],
+    "bytes": 64393,
+    "anclas_rotas": [],
+    "matinal": {
+      "fecha": "2026-12-17",
+      "sha": "65c95f0c43d74147ddb8f22aee5a0ffcc4b7f4b0",
+      "publica": "No confirmada; consultada directamente en GitHub."
+    },
+    "voz": "Copia íntegra de assets/lectura-voz.js; sin prueba audible",
+    "visual": "Revisión estática de estructura y visualización individual de tres fotos; sin render completo ni medición de peso de miniaturas",
+    "limitaciones": [
+      "Algunas noticias se basan en cobertura atribuida, no en documento primario accesible (renuncia, CPC, accidente, votación estadounidense, audiencia, TPS).",
+      "Se distinguen decisiones de ayer y proyecciones."
+    ]
+  }
+}
