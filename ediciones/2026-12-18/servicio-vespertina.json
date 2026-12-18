@@ -1,0 +1,130 @@
+{
+  "fecha": "2026-12-18",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-18T14:59:02-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "condition": "Lluvia débil, parcialmente nuboso",
+      "min": 17,
+      "max": 29,
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "source": "Meteored",
+      "fecha": "2026-12-18",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-18T14:59:02-03:00"
+    },
+    {
+      "city": "Concepción",
+      "condition": "Lluvia débil, parcialmente nuboso",
+      "min": 15,
+      "max": 21,
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "source": "Meteored",
+      "fecha": "2026-12-18",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-18T14:59:02-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "condition": "Lluvia moderada, parcialmente nuboso",
+      "min": 14,
+      "max": 26,
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "source": "Meteored",
+      "fecha": "2026-12-18",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-18T14:59:02-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1012.7,
+      "display": "$1.012,70",
+      "vigencia": "2026-12-18",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-18T14:59:02-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41574.08,
+      "display": "$41.574,08",
+      "vigencia": "2026-12-18",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-18T14:59:02-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1084.96,
+      "display": "$1.084,96",
+      "vigencia": "2026-12-18",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-18T14:59:02-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "consultado": "2026-12-18T14:59:02-03:00"
+    }
+  ],
+  "intentos": [
+    "Búsqueda DMC/MeteoChile para las tres localidades: sin mínimos y máximos diarios completos verificables; Diario Concepción reproduce pronóstico DMC de chubascos el viernes: https://www.diarioconcepcion.cl/ciudad/2026/12/17/clima-concepcion-pronostico-dmc-chubascos-despejado.html",
+    "Yr: https://www.yr.no/en/forecast/daily-table/2-3871336/Chile/Santiago%20Metropolitan/Santiago inaccesible",
+    "Open-Meteo: https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1 inaccesible; se seleccionan páginas Meteored con región chilena explícita y fecha 18",
+    "BCCh y SII contrastados con https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+  ],
+  "control": {
+    "articulos": 11,
+    "fotografias": 3,
+    "imagenes": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Diego_Ignacio_Schalper_Sep%C3%BAlveda.jpg",
+        "origen": "https://commons.wikimedia.org/wiki/File:Diego_Ignacio_Schalper_Sep%C3%BAlveda.jpg",
+        "licencia": "CC BY-SA 3.0 Chile",
+        "bytes": 63133
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Panoramica_Plaza_de_Armas-Puerto_Montt.JPG",
+        "origen": "https://commons.wikimedia.org/wiki/File:Panoramica_Plaza_de_Armas-Puerto_Montt.JPG",
+        "licencia": "CC BY 3.0",
+        "bytes": null
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/PalaisNations.jpg",
+        "origen": "https://commons.wikimedia.org/wiki/File:PalaisNations.jpg",
+        "licencia": "CC BY-SA 3.0",
+        "bytes": 68828
+      }
+    ],
+    "bytes": 69160,
+    "anclas_rotas": [],
+    "matinal": {
+      "fecha": "2026-12-18",
+      "sha": "a5a12efb5a4dccea12f0b4351464858df4db7ae7",
+      "publica": "No confirmada; histórico de GitHub leído y contrastado"
+    },
+    "voz": "Código íntegro assets/lectura-voz.js; sin prueba audible",
+    "visual": "Revisión estática, tres fotografías visualizadas por separado; sin render integral. Puerto Montt: 195 KB según Commons; tamaño exacto no medido.",
+    "limitaciones": [
+      "No se verificó el acceso público de la matinal",
+      "No se ejecutaron pruebas Node ni revisión móvil; fuentes secundarias atribuidas cuando no se obtuvo el documento primario",
+      "El dato mexicano es decisión del 17, no noticia ocurrida el 18; no desarrollada en matinal"
+    ]
+  }
+}
