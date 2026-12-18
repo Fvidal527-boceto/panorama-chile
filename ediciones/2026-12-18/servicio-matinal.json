@@ -1,0 +1,93 @@
+{
+  "fecha": "2026-12-18",
+  "tipo": "matinal",
+  "consulta": "2026-12-18T07:02:33-03:00",
+  "zona_horaria": "America/Santiago",
+  "meteorologia": [
+    {
+      "ciudad": "Santiago",
+      "min": 14,
+      "max": 30,
+      "condicion": "Nubosidad, sol durante el día",
+      "fuente": "DMC vía Weather Chile",
+      "url": "https://weatherchile.app/ciudad/stgoc",
+      "contraste": "https://www.meteored.cl/noticias/prediccion/el-calor-vuelve-a-santiago-este-fin-de-semana-las-temperaturas-alcanzaran-hasta-33-c-y-este-sera-el-dia-mas-caluroso.html",
+      "emision": "2026-12-17T16:40:00-03:00",
+      "vigencia": "2026-12-18",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "tipo": "pronóstico"
+    },
+    {
+      "ciudad": "Concepción",
+      "min": 15,
+      "max": 22,
+      "condicion": "Posibles chubascos matinales",
+      "fuente": "DMC vía Weather Chile",
+      "url": "https://weatherchile.app/ciudad/concepcion",
+      "contraste": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/clima-concepcion-pronostico-dmc-chubascos-despejado.html",
+      "emision": "2026-12-17T16:35:00-03:00",
+      "vigencia": "2026-12-18",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "tipo": "pronóstico"
+    },
+    {
+      "ciudad": "Casablanca",
+      "min": 13,
+      "max": 30,
+      "condicion": "Nubosidad parcial",
+      "fuente": "DMC vía Weather Chile",
+      "url": "https://weatherchile.app/ciudad/casablanca",
+      "contraste": "https://www.meteored.com.bo/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "emision": "2026-12-17T16:43:00-03:00",
+      "nota": "Meteored prevé 15/27 y lluvia débil; se prioriza el pronóstico DMC republicado.",
+      "vigencia": "2026-12-18",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "tipo": "pronóstico"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1012.7,
+      "vigencia": "2026-12-18",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "unidad": "CLP"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41574.08,
+      "vigencia": "2026-12-18",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "unidad": "CLP"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1084.96,
+      "vigencia": "2026-12-18",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "unidad": "CLP"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "unidad": "CLP"
+    }
+  ],
+  "intentos": [
+    "Búsqueda DMC/MeteoChile por ciudad: sin tabla diaria directa utilizable.",
+    "Yr: robots.txt bloquea consulta.",
+    "Open-Meteo API gratuita: URL de consulta inaccesible.",
+    "Weather Chile: pronóstico redactado por DMC con fecha de emisión, estación local y valores diarios; contraste con Meteored y Diario Concepción."
+  ],
+  "open_meteo_url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.82,-33.32&longitude=-70.66,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+  "limitaciones": "Pronósticos republicados por Weather Chile, no consulta directa DMC. Divergencia entre modelos, especialmente Casablanca. Se prioriza fuente DMC republicada. Valores económicos del Banco Central y SII vigentes a la fecha."
+}
