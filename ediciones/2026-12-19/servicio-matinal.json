@@ -1,0 +1,105 @@
+{
+  "fecha": "2026-12-19",
+  "tipo": "matinal",
+  "consulta": "2026-12-19T06:59:41-03:00",
+  "zona_horaria": "America/Santiago",
+  "meteorologia": [
+    {
+      "ciudad": "Santiago",
+      "min": 14,
+      "max": 29,
+      "condicion": "Nubosidad y calor",
+      "fuente": "DMC vía La Tendencia",
+      "url": "https://latendencia.cl/pronostico-del-tiempo-en-santiago-calor-del-viernes-18-al-domingo-20-de-diciembre/",
+      "contraste": "https://cooperativa.cl/noticias/pais/tiempo/meteorologia-anticipa-noches-calidas-y-un-fin-de-semana-abochornado/2026-12-18/174142.html",
+      "intentos": [
+        "Búsqueda directa DMC sin tabla extraída",
+        "Yr bloqueado por robots.txt",
+        "DMC republicada con mínimos y máximos por fecha; Cooperativa confirma nubosidad y calor",
+        "VLN y Megatiempo difieren en mínimos"
+      ],
+      "vigencia": "2026-12-19",
+      "periodo": "día completo",
+      "tipo": "pronóstico",
+      "unidad": "°C"
+    },
+    {
+      "ciudad": "Concepción",
+      "min": 10,
+      "max": 19,
+      "condicion": "Nubosidad parcial",
+      "fuente": "DMC vía Canal 9",
+      "url": "https://www.canal9.cl/episodios/2026/12/18/tiempo-en-concepcion-revisa-el-pronostico-para-este-sabado-19-y-domingo-20-de-diciembre",
+      "contraste": "https://www.diarioconcepcion.cl/ciudad/2026/12/17/clima-concepcion-pronostico-dmc-chubascos-despejado.html",
+      "intentos": [
+        "DMC republicada por Canal 9 el 18 dic., estación Carriel Sur",
+        "Yr bloqueado",
+        "Diario Concepción del 17 dic. pronosticaba 14/20; se prefiere actualización más reciente"
+      ],
+      "vigencia": "2026-12-19",
+      "periodo": "día completo",
+      "tipo": "pronóstico",
+      "unidad": "°C"
+    },
+    {
+      "ciudad": "Casablanca",
+      "min": 13,
+      "max": 28,
+      "condicion": "Parcialmente nublado",
+      "fuente": "Tiempo.es",
+      "url": "https://www.tiempo.es/el-tiempo/para-7-dias/chile-casablanca-cl3896410.html",
+      "contraste": "https://www.accuweather.com/en/cl/casablanca/61301/10-day-weather-forecast/61301",
+      "intentos": [
+        "Búsqueda DMC sin dato específico",
+        "Yr bloqueado por robots.txt",
+        "Open-Meteo API directa inaccesible en herramienta",
+        "Tiempo.es con región y fecha; AccuWeather confirma rango aproximado 13/27 °C",
+        "Se descartó resultado Meteored con localidad ambigua"
+      ],
+      "vigencia": "2026-12-19",
+      "periodo": "día completo",
+      "tipo": "pronóstico",
+      "unidad": "°C"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1012.7,
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "vigencia": "2026-12-18"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41582.1,
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "vigencia": "2026-12-19"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1084.96,
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "vigencia": "2026-12-18"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "vigencia": "2026-12"
+    }
+  ],
+  "limitaciones": "Pronósticos DMC republicados y fuente independiente para Casablanca; modelos y horas de emisión pueden diferir. Yr bloqueado. Open-Meteo para Casablanca inaccesible. Dólar y euro del último día hábil. Fotografías comprobadas en Commons y por acceso directo; no se ejecutó navegador de renderizado ni prueba audible.",
+  "control": {
+    "noticias": 10,
+    "lectura_minutos": 23,
+    "html_bytes": 63864,
+    "fotos": 2,
+    "anclas_sin_destino": 0,
+    "lector_voz": "conservado desde edición anterior",
+    "fotos_anteriores": "No se reutilizan las de matinal ni vespertina del 18 de diciembre."
+  }
+}
