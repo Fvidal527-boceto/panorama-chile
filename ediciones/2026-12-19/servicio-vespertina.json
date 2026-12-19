@@ -1,0 +1,136 @@
+{
+  "fecha": "2026-12-19",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-19T15:05:50-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "min": 15,
+      "max": 29,
+      "condition": "Nubes y claros",
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "source": "Meteored",
+      "fecha": "2026-12-19",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-19T15:05:50-03:00"
+    },
+    {
+      "city": "Concepción",
+      "min": 13,
+      "max": 21,
+      "condition": "Nubes y claros",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "source": "Meteored",
+      "fecha": "2026-12-19",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-19T15:05:50-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "min": 12,
+      "max": 26,
+      "condition": "Nubes y claros",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "source": "Meteored",
+      "fecha": "2026-12-19",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-19T15:05:50-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1012.7,
+      "display": "$1.012,70",
+      "vigencia": "2026-12-18",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio",
+      "consultado": "2026-12-19T15:05:50-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41582.1,
+      "display": "$41.582,10",
+      "vigencia": "2026-12-19",
+      "url": "https://www.bcentral.cl/inicio/-/details/655-7",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio",
+      "consultado": "2026-12-19T15:05:50-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1084.96,
+      "display": "$1.084,96",
+      "vigencia": "2026-12-18",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio",
+      "consultado": "2026-12-19T15:05:50-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio",
+      "consultado": "2026-12-19T15:05:50-03:00"
+    }
+  ],
+  "intentos": [
+    "DMC Quinta Normal https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330020 y Carriel Sur https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/360019: generación posterior al cierre indicado; no se emplearon. Búsqueda DMC Casablanca sin extremos verificables.",
+    "Yr Santiago https://www.yr.no/en/forecast/daily-table/2-3871336/Chile/Santiago%20Metropolitan/Santiago inaccesible.",
+    "Open-Meteo https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1 inaccesible.",
+    "Meteored: se eligieron URLs con identificación geográfica inequívoca para las tres ciudades; se descartaron resultados homónimos."
+  ],
+  "control": {
+    "articulos": 11,
+    "fotografias": 2,
+    "imagen_documental_adicional": 1,
+    "imagenes": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Embalse_de_relaves_Las_T%C3%B3rtolas-2.jpg/960px-Embalse_de_relaves_Las_T%C3%B3rtolas-2.jpg",
+        "alt": "Embalse Las Tórtolas de la operación Los Bronces, Colina",
+        "credito": "WeHaKa, 3 de diciembre de 2021. Archivo: no muestra el derrame ni su lugar de origen.",
+        "origen": "https://commons.wikimedia.org/wiki/File:Embalse_de_relaves_Las_T%C3%B3rtolas-2.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/2020-06-25_Chegada_das_%C3%A1guas_do_Rio_S%C3%A3o_Francisco_ao_Cear%C3%A1_-_28.jpg/960px-2020-06-25_Chegada_das_%C3%A1guas_do_Rio_S%C3%A3o_Francisco_ao_Cear%C3%A1_-_28.jpg",
+        "alt": "Canal de trasvase del São Francisco durante una visita presidencial",
+        "credito": "Alan Santos / Palácio do Planalto, 26 de junio de 2020. Archivo.",
+        "origen": "https://commons.wikimedia.org/wiki/File:2020-06-25_Chegada_das_%C3%A1guas_do_Rio_S%C3%A3o_Francisco_ao_Cear%C3%A1_-_28.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      {
+        "url": "https://cdn.loc.gov/service/pnp/cph/3b40000/3b41000/3b41300/3b41320r.jpg",
+        "alt": "Portada de una edición de 1543 de la obra de Copérnico",
+        "credito": "Library of Congress, cph.3b41320. Imagen documental de otro ejemplar; no es el recuperado.",
+        "origen": "https://commons.wikimedia.org/wiki/File:Title_page_of_De_revolutionibus_orbium_coelstium,_with_statement_that_the_sun,_and_not_the_earth,_is_the_center_of_our_universe_LCCN92516339.jpg",
+        "licencia": "https://www.loc.gov/pictures/item/92516339/"
+      }
+    ],
+    "anclas_rotas": [],
+    "voz": "Script original de assets/lectura-voz.js, sin prueba audible",
+    "visual": "Revisión estructural; carga de imágenes, peso individual y render integral no comprobados. Metadatos y licencias revisados en Commons y Library of Congress.",
+    "matinal": {
+      "fecha": "2026-12-19",
+      "sha": "05b07501d9569cd4993e710ebfd19110484ecfc9",
+      "publica": "No confirmada por herramienta de navegación; comparación del HTML registrado."
+    },
+    "limitaciones": [
+      "Algunas noticias se basan en cobertura periodística atribuida; no se obtuvo resolución original de la nueva medida cautelar ni expediente de Contraloría.",
+      "No se ejecutaron pruebas Node ni render de navegador."
+    ]
+  }
+}
