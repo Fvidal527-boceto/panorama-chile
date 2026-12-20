@@ -1,0 +1,136 @@
+{
+  "fecha": "2026-12-20",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-20T14:57:05-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "condition": "Parcialmente nuboso",
+      "min": 15,
+      "max": 30,
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "source": "Meteored",
+      "fecha": "2026-12-20",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-20T14:57:05-03:00"
+    },
+    {
+      "city": "Concepción",
+      "condition": "Parcialmente nuboso",
+      "min": 12,
+      "max": 21,
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "source": "Meteored",
+      "fecha": "2026-12-20",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-20T14:57:05-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "condition": "Nubes y claros",
+      "min": 13,
+      "max": 29,
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "source": "Meteored",
+      "fecha": "2026-12-20",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-20T14:57:05-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1012.7,
+      "display": "$1.012,70",
+      "vigencia": "2026-12-18",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-20T14:57:05-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41590.13,
+      "display": "$41.590,13",
+      "vigencia": "2026-12-20",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "consultado": "2026-12-20T14:57:05-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1084.96,
+      "display": "$1.084,96",
+      "vigencia": "2026-12-18",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-20T14:57:05-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "consultado": "2026-12-20T14:57:05-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    }
+  ],
+  "intentos": [
+    "DMC Quinta Normal: meteograma https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330020 con generación 17:00 posterior al cierre; DMC Carriel Sur citado por Canal 9 el 18 de diciembre; no se encontró previsión diaria DMC actualizada para Casablanca.",
+    "Yr Santiago https://www.yr.no/en/forecast/daily-table/2-3871336/Chile/Santiago%20Metropolitan/Santiago inaccesible; búsqueda Yr para tres ciudades sin valores comprobables.",
+    "Open-Meteo Free API https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1 inaccesible.",
+    "Meteored abierto por ciudad con pronóstico explícito para 20 dic; Casablanca confirmada por ruta Valparaíso, no localidad homónima.",
+    "BCCh, SII y Tesorería contrastados; dólar/euro último día hábil 18 dic, UF 20 dic y UTM diciembre."
+  ],
+  "control": {
+    "articulos": 12,
+    "fotografias": 3,
+    "imagenes": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Congreso_de_los_Diputados_-_Madrid_02.jpg/960px-Congreso_de_los_Diputados_-_Madrid_02.jpg",
+        "autor": "Javier Perez Montes, 1 de noviembre de 2023",
+        "origen": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_-_Madrid_02.jpg",
+        "licencia": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Palacio_de_los_Tribunales_de_Justicia_de_Santiago.jpg",
+        "autor": "Julia Sumangil, 10 de diciembre de 2022",
+        "origen": "https://commons.wikimedia.org/wiki/File:Palacio_de_los_Tribunales_de_Justicia_de_Santiago.jpg",
+        "licencia": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Plaza_de_la_Revolution_-_Cuba.jpg",
+        "autor": "Topolgnussy, 27 de noviembre de 2016",
+        "origen": "https://commons.wikimedia.org/wiki/File:Plaza_de_la_Revolution_-_Cuba.jpg",
+        "licencia": "Dominio público"
+      }
+    ],
+    "html_bytes": 71953,
+    "anclas_rotas": [],
+    "ids_duplicados": [],
+    "voz": "Código íntegro assets/lectura-voz.js; sin prueba audible.",
+    "visual": "Tres imágenes visualizadas individualmente; tamaños originales de Palacio 584 KB y Cuba 201 KB exceden presupuesto; tamaño miniatura Congreso no medido. No render integral ni prueba móvil.",
+    "matinal": {
+      "fecha": "2026-12-20",
+      "sha": "bdc8a7385cee1fd800994e81ba2107fd90949073",
+      "publica": "No confirmada; comparación con HTML registrado en GitHub."
+    },
+    "limitaciones": [
+      "No se confirmó resultado de la fiscalización de Los Bronces anunciada para hoy.",
+      "Algunas noticias se conocieron ayer o durante la mañana, no se afirma que todos los hechos sean posteriores al cierre matinal.",
+      "Fuentes periodísticas atribuidas cuando no se localizó primaria accesible; no se ejecutaron pruebas Node."
+    ]
+  }
+}
