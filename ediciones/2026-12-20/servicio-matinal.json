@@ -1,0 +1,96 @@
+{
+  "consulta": "2026-12-20T07:05:14-03:00",
+  "fecha": "2026-12-20",
+  "tipo": "matinal",
+  "zona_horaria": "America/Santiago",
+  "meteorologia": [
+    {
+      "ciudad": "Santiago",
+      "min": 15,
+      "max": 27,
+      "condicion": "Nubosidad",
+      "fuente": "DMC vía La Tendencia (temperaturas); Tiempo.es (condición)",
+      "url": "https://latendencia.cl/pronostico-del-tiempo-en-santiago-calor-del-viernes-18-al-domingo-20-de-diciembre/",
+      "contraste": "https://www.tiempo.es/el-tiempo/para-7-dias/chile-santiago_de_chile-cl0rm0019.html",
+      "intentos": [
+        "Portal DMC: componente sin datos extraídos; pronóstico general inaccesible",
+        "Yr bloqueado por robots.txt",
+        "Open-Meteo directo inaccesible",
+        "DMC republicada: 15/27 °C; Tiempo.es y otros modelos muestran nubosidad"
+      ],
+      "vigencia": "2026-12-20",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "tipo": "pronóstico"
+    },
+    {
+      "ciudad": "Concepción",
+      "min": 10,
+      "max": 20,
+      "condicion": "Sol y nubosidad en aumento",
+      "fuente": "DMC vía Canal 9",
+      "url": "https://www.canal9.cl/episodios/2026/12/18/tiempo-en-concepcion-revisa-el-pronostico-para-este-sabado-19-y-domingo-20-de-diciembre",
+      "contraste": "https://www.meteored.cl/concepcion-1-521078.html",
+      "intentos": [
+        "DMC directa sin datos extraídos",
+        "Yr bloqueado",
+        "Open-Meteo directo inaccesible",
+        "Canal 9 reproduce DMC Carriel Sur; Meteored ofrece 13/21 °C"
+      ],
+      "vigencia": "2026-12-20",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "tipo": "pronóstico"
+    },
+    {
+      "ciudad": "Casablanca",
+      "min": 13,
+      "max": 28,
+      "condicion": "Nubes y claros",
+      "fuente": "Meteored (Valparaíso, Chile)",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "contraste": "https://www.tiempo.com/casablanca_chile-l18194.htm",
+      "intentos": [
+        "DMC directa sin dato local extraído",
+        "Yr bloqueado",
+        "Open-Meteo directo inaccesible",
+        "Meteored localidad Valparaíso; Tiempo.com 13/29 °C; eltiempoen.net 13/27 °C"
+      ],
+      "vigencia": "2026-12-20",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "tipo": "pronóstico"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1012.7,
+      "vigencia": "2026-12-18",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41590.13,
+      "vigencia": "2026-12-20",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1084.96,
+      "vigencia": "2026-12-18",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm"
+    }
+  ],
+  "limitaciones": "Pronósticos de modelos y DMC republicada, no observaciones. DMC directa, Yr y Open-Meteo no entregaron datos utilizables; se emplearon alternativas con localidad y fecha verificadas. Diferencias entre modelos registradas. Domingo: tipos de cambio del último día hábil 18 dic."
+}
