@@ -1,0 +1,97 @@
+{
+  "fecha": "2026-12-21",
+  "tipo": "matinal",
+  "consulta": "2026-12-21T06:56:43-03:00",
+  "zona_horaria": "America/Santiago",
+  "meteorologia": [
+    {
+      "ciudad": "Santiago",
+      "min": 18,
+      "max": 26,
+      "condicion": "Parcialmente nuboso",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "vigencia": "2026-12-21",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "tipo": "pronóstico",
+      "intentos": [
+        "DMC portal: no entrega tabla diaria en extracción",
+        "Yr: robots.txt bloquea acceso",
+        "Open-Meteo API multiciudad: no accesible",
+        "Meteored: URL identifica región chilena y pronóstico del 21 de diciembre, emitido el 20"
+      ]
+    },
+    {
+      "ciudad": "Concepción",
+      "min": 15,
+      "max": 22,
+      "condicion": "Lluvia débil",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "vigencia": "2026-12-21",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "tipo": "pronóstico",
+      "intentos": [
+        "DMC portal: no entrega tabla diaria en extracción",
+        "Yr: robots.txt bloquea acceso",
+        "Open-Meteo API multiciudad: no accesible",
+        "Meteored: URL identifica región chilena y pronóstico del 21 de diciembre, emitido el 20"
+      ]
+    },
+    {
+      "ciudad": "Casablanca",
+      "min": 14,
+      "max": 24,
+      "condicion": "Parcialmente nuboso",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "vigencia": "2026-12-21",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "tipo": "pronóstico",
+      "intentos": [
+        "DMC portal: no entrega tabla diaria en extracción",
+        "Yr: robots.txt bloquea acceso",
+        "Open-Meteo API multiciudad: no accesible",
+        "Meteored: URL identifica región chilena y pronóstico del 21 de diciembre, emitido el 20"
+      ]
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1013.92,
+      "vigencia": "2026-12-21",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio/-/detalle/publicaciones/estadistica/informe-mensual-de-estadisticas-monetarias-y-financieras-septiembre-2025",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41598.15,
+      "vigencia": "2026-12-21",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1083.48,
+      "vigencia": "2026-12-21",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio/-/detalle/publicaciones/estadistica/informe-mensual-de-estadisticas-monetarias-y-financieras-septiembre-2025",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    }
+  ],
+  "limitaciones": "Pronósticos alternativos fechados para el 21; diferencias entre modelos no son observaciones. DMC y Yr no proporcionaron tabla diaria utilizable; Open-Meteo no accesible."
+}
