@@ -1,0 +1,126 @@
+{
+  "fecha": "2026-12-21",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-21T15:05:37-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "condition": "Cubierto",
+      "min": 15,
+      "max": 27,
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "source": "Meteored",
+      "fecha": "2026-12-21",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-21T15:05:37-03:00"
+    },
+    {
+      "city": "Concepción",
+      "condition": "Lluvia débil y claros",
+      "min": 16,
+      "max": 22,
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "source": "Meteored",
+      "fecha": "2026-12-21",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-21T15:05:37-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "condition": "Nubes y claros",
+      "min": 14,
+      "max": 26,
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "source": "Meteored",
+      "fecha": "2026-12-21",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-21T15:05:37-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1013.92,
+      "display": "$1.013,92",
+      "vigencia": "2026-12-21",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/details/contenido-general-ver-todos-los-indicadores-diarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-21T15:05:37-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41598.15,
+      "display": "$41.598,15",
+      "vigencia": "2026-12-21",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/details/contenido-general-ver-todos-los-indicadores-diarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-21T15:05:37-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1083.48,
+      "display": "$1.083,48",
+      "vigencia": "2026-12-21",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/details/contenido-general-ver-todos-los-indicadores-diarios",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-21T15:05:37-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "consultado": "2026-12-21T15:05:37-03:00"
+    }
+  ],
+  "intentos": [
+    "DMC: búsquedas de pronóstico fechado sin datos diarios comparables para las tres ciudades.",
+    "Yr: https://www.yr.no/en/forecast/daily-table/2-3871336/Chile/Santiago%20Metropolitan/Santiago inaccesible; búsqueda de tres ciudades sin datos comparables.",
+    "Open-Meteo: https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1 inaccesible. Meteored consultado para las tres ciudades con fecha explícita.",
+    "BCCh y SII contrastados con https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio."
+  ],
+  "control": {
+    "articulos": 12,
+    "palabras_cuerpo": 2271,
+    "fotografias": [
+      [
+        "https://upload.wikimedia.org/wikipedia/commons/1/1f/Front_of_the_Congreso_de_los_Diputados_en_Madrid%2C_Espa%C3%B1a_01.JPG",
+        "León frente al Congreso de los Diputados, Madrid",
+        "David Adam Kess, julio de 2014",
+        "https://commons.wikimedia.org/wiki/File:Front_of_the_Congreso_de_los_Diputados_en_Madrid,_Espa%C3%B1a_01.JPG",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Supremo_Tribunal_Federal_building_in_Brasilia_-_DSC00288.JPG/960px-Supremo_Tribunal_Federal_building_in_Brasilia_-_DSC00288.JPG",
+        "Sede del Supremo Tribunal Federal, Brasilia",
+        "Daderot, mayo de 2012",
+        "https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_building_in_Brasilia_-_DSC00288.JPG",
+        "CC0 1.0",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ]
+    ],
+    "anclas_rotas": [],
+    "matinal": {
+      "fecha": "2026-12-21",
+      "sha": "a81171c2bed863d75ac0a0baff4db6172471b744",
+      "publica": "No confirmada; comparada edición registrada."
+    },
+    "voz": "Código íntegro assets/lectura-voz.js; sin prueba audible",
+    "visual": "Revisión estática y dos fotos visualizadas individualmente. Sin render integral ni prueba móvil. Foto Macul descartada tras error de carga. Portada usa original de 3,99 MB, miniatura inaccesible.",
+    "limitaciones": [
+      "No se ejecutaron pruebas Node.",
+      "No se confirmó inauguración hospital ni votación Cámara; se presentan como pendientes."
+    ]
+  }
+}
