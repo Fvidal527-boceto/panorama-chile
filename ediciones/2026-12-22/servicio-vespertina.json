@@ -1,0 +1,134 @@
+{
+  "fecha": "2026-12-22",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-22T14:59:48-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "min": 16,
+      "max": 29,
+      "condition": "Cubierto; claros por la tarde",
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "source": "Meteored",
+      "fecha": "2026-12-22",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-22T14:59:48-03:00"
+    },
+    {
+      "city": "Concepción",
+      "min": 14,
+      "max": 22,
+      "condition": "Lluvia débil, parcialmente nuboso",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "source": "Meteored",
+      "fecha": "2026-12-22",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-22T14:59:48-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "min": 13,
+      "max": 25,
+      "condition": "Nubes y claros",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "source": "Meteored",
+      "fecha": "2026-12-22",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-22T14:59:48-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1005.62,
+      "display": "$1.005,62",
+      "vigencia": "2026-12-22",
+      "url": "https://www.bcentral.cl/inicio/-/detalle/publicaciones/estadistica/informe-mensual-de-estadisticas-monetarias-y-financieras-septiembre-2025",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-22T14:59:48-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41606.18,
+      "display": "$41.606,18",
+      "vigencia": "2026-12-22",
+      "url": "https://www.bcentral.cl/inicio/-/detalle/publicaciones/estadistica/informe-mensual-de-estadisticas-monetarias-y-financieras-septiembre-2025",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-22T14:59:48-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1075.64,
+      "display": "$1.075,64",
+      "vigencia": "2026-12-22",
+      "url": "https://www.bcentral.cl/inicio/-/detalle/publicaciones/estadistica/informe-mensual-de-estadisticas-monetarias-y-financieras-septiembre-2025",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "consultado": "2026-12-22T14:59:48-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "consultado": "2026-12-22T14:59:48-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    }
+  ],
+  "intentos": [
+    "DMC portal https://www.meteochile.gob.cl/ bloqueado en comprobación de navegador; meteogramas https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330020 y https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/360019 presentan emisión 17:00 posterior al cierre; no utilizados. No se encontró pronóstico diario DMC verificable para Casablanca.",
+    "Yr tablas Santiago, Concepción y Casablanca inaccesibles: https://www.yr.no/en/forecast/daily-table/2-3871336/Chile/Santiago%20Metropolitan/Santiago ; https://www.yr.no/en/forecast/daily-table/2-3893894/Chile/Biob%C3%ADo/Concepci%C3%B3n ; https://www.yr.no/en/forecast/daily-table/2-3896410/Chile/Valpara%C3%ADso/Casablanca",
+    "Open-Meteo consulta múltiple inaccesible: https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+    "Meteored páginas geográficamente identificadas, fecha 22 dic y extremos diarios; descartados homónimos. Indicadores contrastados Banco Central, Tesorería y SII."
+  ],
+  "control": {
+    "articulos": 11,
+    "palabras_cuerpo": 2332,
+    "fotografias": 3,
+    "imagenes": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Edificio_del_Congreso_Nacional_de_Chile_%28Valpara%C3%ADso%29.jpg",
+        "origen": "https://commons.wikimedia.org/wiki/File:Edificio_del_Congreso_Nacional_de_Chile_(Valpara%C3%ADso).jpg",
+        "licencia": "CC BY-SA 4.0",
+        "autor": "ShootingStarMax · 2 diciembre 2017"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_%28cropped%29.jpg",
+        "origen": "https://commons.wikimedia.org/wiki/File:Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025b_(cropped).jpg",
+        "licencia": "CC0 1.0",
+        "autor": "Partido Popular PP · 14 mayo 2025 · recorte de Commons"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Woolworths_Coolangatta_2019.jpg",
+        "origen": "https://commons.wikimedia.org/wiki/File:Woolworths_Coolangatta_2019.jpg",
+        "licencia": "CC BY-SA 4.0",
+        "autor": "Vakrieger · 17 julio 2019"
+      }
+    ],
+    "matinal": {
+      "fecha": "2026-12-22",
+      "sha": "df0b5497f94c9a23be31ebe52aa556e950d36054",
+      "publica": "no confirmada; comparada en repositorio"
+    },
+    "anclas_rotas": [],
+    "voz": "assets/lectura-voz.js incorporado íntegro",
+    "visual": "Revisión estructural; tres imágenes visualizadas individualmente; dos originales de 5,1 y 3,08 MB por fallo de miniaturas. Render integral y prueba de voz no realizados.",
+    "limitaciones": [
+      "Algunas fuentes primarias no accesibles; se emplea prensa atribuida; informe de comisión mixta pendiente de votación al cierre.",
+      "No se confirmó acceso público a matinal.",
+      "No se ejecutaron pruebas Node ni render móvil/escritorio."
+    ]
+  }
+}
