@@ -1,0 +1,99 @@
+{
+  "fecha": "2026-12-22",
+  "tipo": "matinal",
+  "consulta": "2026-12-22T06:59:00-03:00",
+  "zona_horaria": "America/Santiago",
+  "meteorologia": [
+    {
+      "ciudad": "Santiago",
+      "min": 15,
+      "max": 28,
+      "condicion": "Nubosidad variable",
+      "fuente": "DMC vía La Tendencia",
+      "url": "https://latendencia.cl/pronostico-del-tiempo-para-navidad-temperaturas-ciudad-por-ciudad-y-la-navidad-mas-calurosa-en-santiago/",
+      "contraste": "https://www.megatiempo.cl/pronostico/15786-tiempo-en-santiago-martes-22-diciembre-1ab.html",
+      "intentos": [
+        "DMC Quinta Normal: meteograma de las 04:00, sin resumen diario completo extraído",
+        "Yr bloqueado por robots.txt",
+        "La Tendencia reproduce tabla DMC del 21 dic. para Santiago centro; Megatiempo confirma máxima de 28–29 °C"
+      ],
+      "vigencia": "2026-12-22",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "tipo": "pronóstico",
+      "consulta": "2026-12-22T06:59:00-03:00"
+    },
+    {
+      "ciudad": "Concepción",
+      "min": 13,
+      "max": 20,
+      "condicion": "Nubosidad parcial",
+      "fuente": "DMC vía Diario Concepción",
+      "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/21/pronostico-dmc-previa-navidad-biobio.html",
+      "contraste": "https://weatherchile.app/ciudad/concepcion",
+      "intentos": [
+        "DMC Carriel Sur: resultado directo rotulado 09:00, posterior al cierre; descartado",
+        "Yr bloqueado por robots.txt",
+        "Diario Concepción del 21 dic. reproduce pronóstico DMC; Weather Chile muestra otra actualización de 14–23 °C: modelos/actualizaciones difieren"
+      ],
+      "vigencia": "2026-12-22",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "tipo": "pronóstico",
+      "consulta": "2026-12-22T06:59:00-03:00"
+    },
+    {
+      "ciudad": "Casablanca",
+      "min": 13,
+      "max": 25,
+      "condicion": "Niebla",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "contraste": "https://eltiempoen.net/chile/el-tiempo-en-casablanca",
+      "intentos": [
+        "DMC Casablanca Casas del Bosque: meteograma inaccesible; red de estaciones solo observaciones",
+        "Yr bloqueado por robots.txt",
+        "Meteored ciudad de Valparaíso con fecha 22 dic.; alternativa eltiempoen.net 13–24 °C y nuboso",
+        "Open-Meteo directo multiciudad: inaccesible"
+      ],
+      "vigencia": "2026-12-22",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "tipo": "pronóstico",
+      "consulta": "2026-12-22T06:59:00-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1005.62,
+      "vigencia": "2026-12-22",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio?trk=organization_guest_main-feed-card-text"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41606.18,
+      "vigencia": "2026-12-22",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1075.64,
+      "vigencia": "2026-12-22",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio?trk=organization_guest_main-feed-card-text"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm"
+    }
+  ],
+  "contraste_indicadores": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio",
+  "intento_open_meteo": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.82,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+  "limitaciones": "Pronósticos de fuentes fechadas para el día completo. DMC directo incompleto o posterior al cierre, Yr bloqueado; Open-Meteo directo no accesible. Se priorizaron DMC republicado y Meteored con localidad comprobada; las diferencias entre proveedores no son observaciones."
+}
