@@ -1,0 +1,130 @@
+{
+  "fecha": "2026-12-23",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-23T15:02:19-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "min": 13,
+      "max": 25,
+      "condition": "Cubierto",
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "source": "Meteored",
+      "fecha": "2026-12-23",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-23T15:02:19-03:00"
+    },
+    {
+      "city": "Concepción",
+      "min": 13,
+      "max": 20,
+      "condition": "Lluvia moderada, nubes y claros",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "source": "Meteored",
+      "fecha": "2026-12-23",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-23T15:02:19-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "min": 11,
+      "max": 23,
+      "condition": "Nubes y claros",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "source": "Meteored",
+      "fecha": "2026-12-23",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-23T15:02:19-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1010.87,
+      "display": "$1.010,87",
+      "vigencia": "2026-12-23",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/detalle/contenido-general-tipos-de-cambio-y-paridades",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio",
+      "consultado": "2026-12-23T15:02:19-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41614.21,
+      "display": "$41.614,21",
+      "vigencia": "2026-12-23",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/detalle/contenido-general-tipos-de-cambio-y-paridades",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio",
+      "consultado": "2026-12-23T15:02:19-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1081.49,
+      "display": "$1.081,49",
+      "vigencia": "2026-12-23",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/detalle/contenido-general-tipos-de-cambio-y-paridades",
+      "fuente": "Banco Central",
+      "moneda": "CLP",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio",
+      "consultado": "2026-12-23T15:02:19-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio",
+      "consultado": "2026-12-23T15:02:19-03:00"
+    }
+  ],
+  "intentos": [
+    "DMC https://www.meteochile.gob.cl/ redirige a comprobación de navegador; no entrega pronóstico.",
+    "Yr: https://www.yr.no/en/forecast/daily-table/2-3871336/Chile/Santiago%20Metropolitan/Santiago ; https://www.yr.no/en/forecast/daily-table/2-3893894/Chile/Biob%C3%ADo/Concepci%C3%B3n ; https://www.yr.no/en/forecast/daily-table/2-3896410/Chile/Valpara%C3%ADso/Casablanca: inaccesibles.",
+    "Open-Meteo https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1 inaccesible.",
+    "Meteored: tres pronósticos diarios fechados 23 dic verificados. Banco Central y Tesorería coinciden; UTM informada por Banco Central con fuente SII."
+  ],
+  "control": {
+    "articulos": 12,
+    "palabras_cuerpo": 2387,
+    "fotografias": 2,
+    "imagenes": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Campamento_minero.JPG/960px-Campamento_minero.JPG",
+        "origen": "https://commons.wikimedia.org/wiki/File:Campamento_minero.JPG",
+        "autor": "ErwinWoenckhaus · 12 abril 2014",
+        "licencia": "CC BY-SA 3.0",
+        "alt": "Campamento minero de Los Bronces, Región Metropolitana"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Madrid_-_Hemiciclo_del_Congreso_-_141203_100648.jpg/960px-Madrid_-_Hemiciclo_del_Congreso_-_141203_100648.jpg",
+        "origen": "https://commons.wikimedia.org/wiki/File:Madrid_-_Hemiciclo_del_Congreso_-_141203_100648.jpg",
+        "autor": "Barcex · 3 diciembre 2014",
+        "licencia": "CC BY-SA 3.0",
+        "alt": "Interior del hemiciclo del Congreso de los Diputados, Madrid"
+      }
+    ],
+    "matinal": {
+      "fecha": "2026-12-23",
+      "sha": "a167dad4630265255f020acf5d376ceda77101a6",
+      "publica": "no confirmada; comparada en repositorio"
+    },
+    "anclas_rotas": [],
+    "voz": "assets/lectura-voz.js incorporado íntegro",
+    "visual": "Revisión estructural; dos miniaturas de 960 px visualizadas, tamaño en bytes no verificado; render integral, pruebas Node y prueba audible no realizados.",
+    "limitaciones": [
+      "Algunas fuentes primarias no accesibles; prensa atribuida.",
+      "Corte de referencia al inicio del turno; hora de registro del commit separada.",
+      "No se confirmó acceso público matinal."
+    ]
+  }
+}
