@@ -1,0 +1,119 @@
+{
+  "fecha": "2026-12-23",
+  "tipo": "matinal",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-23T06:57:44-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "min": 14,
+      "max": 24,
+      "condition": "Nubes en aumento",
+      "url": "https://www.megatiempo.cl/pronostico/15812-tiempo-en-santiago-miercoles-23-diciembre-1ab.html",
+      "source": "MegaTiempo",
+      "fecha": "2026-12-23",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-23T06:57:44-03:00",
+      "contraste": "TVN; los modelos no coinciden exactamente."
+    },
+    {
+      "city": "Concepción",
+      "min": 13,
+      "max": 21,
+      "condition": "Claros y chubascos de tarde",
+      "url": "https://weather.metoffice.gov.uk/forecast/63knc6f6q?new-design=false",
+      "source": "Met Office",
+      "fecha": "2026-12-23",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-23T06:57:44-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "min": 12,
+      "max": 26,
+      "condition": "Nubosidad parcial a cubierta",
+      "url": "https://www.tiempo.es/el-tiempo/para-7-dias/chile-casablanca-cl3896410.html",
+      "source": "Tiempo.es",
+      "fecha": "2026-12-23",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-23T06:57:44-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1010.87,
+      "unidad": "CLP",
+      "fecha": "2026-12-23",
+      "source": "Banco Central de Chile",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio?_afrLoop=111185621232398&_afrWindowId=13f70rlthg_158&_afrWindowMode=0",
+      "display": "$1.010,87",
+      "vigencia": "2026-12-23",
+      "fuente": "Banco Central de Chile",
+      "moneda": "CLP",
+      "consultado": "2026-12-23T06:57:44-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41614.21,
+      "unidad": "CLP",
+      "fecha": "2026-12-23",
+      "source": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "display": "$41.614,21",
+      "vigencia": "2026-12-23",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "consultado": "2026-12-23T06:57:44-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1081.49,
+      "unidad": "CLP",
+      "fecha": "2026-12-23",
+      "source": "Banco Central de Chile",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio?_afrLoop=111185621232398&_afrWindowId=13f70rlthg_158&_afrWindowMode=0",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio",
+      "display": "$1.081,49",
+      "vigencia": "2026-12-23",
+      "fuente": "Banco Central de Chile",
+      "moneda": "CLP",
+      "consultado": "2026-12-23T06:57:44-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "unidad": "CLP",
+      "fecha": "2026-12",
+      "source": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "display": "$72.802",
+      "vigencia": "2026-12",
+      "fuente": "SII",
+      "moneda": "CLP",
+      "consultado": "2026-12-23T06:57:44-03:00"
+    }
+  ],
+  "limitaciones": [
+    "Consultas iniciales a DMC/MeteoChile, Yr/MET Norway y Open-Meteo: no fue posible recuperar pronósticos válidos en esta ejecución; se recurrió a las fuentes alternativas consignadas. Los modelos meteorológicos pueden discrepar.",
+    "Los indicadores se consignan para las fechas de vigencia indicadas; la UTM es mensual."
+  ],
+  "intentos": [
+    "Consultas iniciales a DMC/MeteoChile, Yr/MET Norway y Open-Meteo: no fue posible recuperar pronósticos válidos en esta ejecución; se recurrió a las fuentes alternativas consignadas. Los modelos meteorológicos pueden discrepar.",
+    "Los indicadores se consignan para las fechas de vigencia indicadas; la UTM es mensual."
+  ],
+  "control": {
+    "articulos": 12,
+    "fotografias": 2,
+    "anclas_rotas": [],
+    "ids_duplicados": [],
+    "voz": "Script panorama-lectura-voz incorporado",
+    "visual": "Análisis estático HTML, sin anclas rotas ni ID duplicados; render Chromium local no disponible (ejecutable ausente).",
+    "limitaciones": [
+      "No se ha ejecutado prueba de voz ni render visual local; se preservó el CSS incorporado. Fotografías de archivo rotuladas con licencia."
+    ]
+  }
+}
