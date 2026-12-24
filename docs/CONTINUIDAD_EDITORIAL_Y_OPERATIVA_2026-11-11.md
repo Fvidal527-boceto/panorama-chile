@@ -41,3 +41,8 @@ El propietario compartió tres capturas:
 - Conservar el Modelo Edición N.º 1 como respaldo intacto y continuar utilizando el Modelo Edición N.º 2, con sus tres etapas: investigación y edición, diseño y multimedia, publicación.
 
 Este documento registra acuerdos expresados por el propietario y evidencia suministrada; no constituye autorización para cambiar modelos, servicios, horarios o infraestructura, ni para anunciar publicaciones no comprobadas.
+
+
+## Acuerdo posterior de continuidad y evolución editorial — 24 diciembre 2026
+
+Felipe Vidal Rojas aprobó la edición vespertina inaugural de PANORAMA 3.0, su identidad gráfica y periodística, y solicitó formalmente los cambios necesarios para que ambas ediciones futuras se publiquen con ese estándar. La referencia obligatoria de producción es [PANORAMA_3_0_ESTANDAR_EDITORIAL_Y_GRAFICO.md](PANORAMA_3_0_ESTANDAR_EDITORIAL_Y_GRAFICO.md), complementaria a OPERACION.md. En caso de literal histórico 2.3, prevalece esta aprobación posterior exclusivamente para diseño, secciones y voz. Mantener el Modelo de Edición N.º 2 y sus tres etapas, el Modelo N.º 1 intacto, la operación gratuita, los horarios, las tareas habilitadas sin modificación o pausa, GitHub Actions y puente Netlify. No reabrir ni duplicar la edición del 24-12-2026. Se ratifica el suplemento de lunes y la cobertura anterior; se incorporan Chile territorial, Deportes, Sociedad/ciencia/cultura y PANORAMA · En seguimiento (primer foco: crisis ecológica de Santiago de Chile). La selección de nuevos seguimientos permanentes es una decisión compartida con el director y no bloquea el turno en curso. Verificar que las próximas matinal y vespertina reproduzcan el estándar, sin declarar estabilidad autónoma hasta constatar publicaciones reales.
