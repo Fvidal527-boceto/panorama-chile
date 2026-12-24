@@ -1,0 +1,377 @@
+{
+  "fecha": "2026-12-24",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-24T11:42:02-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "min": 11.5,
+      "max": 27.8,
+      "condition": "Niebla en algún período",
+      "source": "Open-Meteo",
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45&longitude=-70.67&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "unit": "°C",
+      "unidad": "°C",
+      "period": "día completo, pronóstico de modelo",
+      "periodo": "día completo, pronóstico de modelo",
+      "consultado": "2026-12-24T11:42:02-03:00",
+      "weather_code": 45,
+      "raw": {
+        "latitude": -33.427067,
+        "longitude": -70.64276,
+        "generationtime_ms": 0.26428699493408203,
+        "utc_offset_seconds": -10800,
+        "timezone": "America/Santiago",
+        "timezone_abbreviation": "GMT-3",
+        "elevation": 540.0,
+        "daily_units": {
+          "time": "iso8601",
+          "weather_code": "wmo code",
+          "temperature_2m_max": "°C",
+          "temperature_2m_min": "°C"
+        },
+        "daily": {
+          "time": [
+            "2026-12-24"
+          ],
+          "weather_code": [
+            45
+          ],
+          "temperature_2m_max": [
+            27.8
+          ],
+          "temperature_2m_min": [
+            11.5
+          ]
+        }
+      }
+    },
+    {
+      "city": "Concepción",
+      "min": 13.1,
+      "max": 20.0,
+      "condition": "Llovizna moderada",
+      "source": "Open-Meteo",
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-36.83&longitude=-73.05&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "unit": "°C",
+      "unidad": "°C",
+      "period": "día completo, pronóstico de modelo",
+      "periodo": "día completo, pronóstico de modelo",
+      "consultado": "2026-12-24T11:42:02-03:00",
+      "weather_code": 53,
+      "raw": {
+        "latitude": -36.871704,
+        "longitude": -73.065796,
+        "generationtime_ms": 0.3339052200317383,
+        "utc_offset_seconds": -10800,
+        "timezone": "America/Santiago",
+        "timezone_abbreviation": "GMT-3",
+        "elevation": 19.0,
+        "location_id": 1,
+        "daily_units": {
+          "time": "iso8601",
+          "weather_code": "wmo code",
+          "temperature_2m_max": "°C",
+          "temperature_2m_min": "°C"
+        },
+        "daily": {
+          "time": [
+            "2026-12-24"
+          ],
+          "weather_code": [
+            53
+          ],
+          "temperature_2m_max": [
+            20.0
+          ],
+          "temperature_2m_min": [
+            13.1
+          ]
+        }
+      }
+    },
+    {
+      "city": "Casablanca",
+      "min": 11.7,
+      "max": 23.5,
+      "condition": "Cubierto",
+      "source": "Open-Meteo",
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.32&longitude=-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "unit": "°C",
+      "unidad": "°C",
+      "period": "día completo, pronóstico de modelo",
+      "periodo": "día completo, pronóstico de modelo",
+      "consultado": "2026-12-24T11:42:02-03:00",
+      "weather_code": 3,
+      "raw": {
+        "latitude": -33.356766,
+        "longitude": -71.44443,
+        "generationtime_ms": 0.21457672119140625,
+        "utc_offset_seconds": -10800,
+        "timezone": "America/Santiago",
+        "timezone_abbreviation": "GMT-3",
+        "elevation": 260.0,
+        "location_id": 2,
+        "daily_units": {
+          "time": "iso8601",
+          "weather_code": "wmo code",
+          "temperature_2m_max": "°C",
+          "temperature_2m_min": "°C"
+        },
+        "daily": {
+          "time": [
+            "2026-12-24"
+          ],
+          "weather_code": [
+            3
+          ],
+          "temperature_2m_max": [
+            23.5
+          ],
+          "temperature_2m_min": [
+            11.7
+          ]
+        }
+      }
+    }
+  ],
+  "meteorologia": [
+    {
+      "city": "Santiago",
+      "min": 11.5,
+      "max": 27.8,
+      "condition": "Niebla en algún período",
+      "source": "Open-Meteo",
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45&longitude=-70.67&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "unit": "°C",
+      "unidad": "°C",
+      "period": "día completo, pronóstico de modelo",
+      "periodo": "día completo, pronóstico de modelo",
+      "consultado": "2026-12-24T11:42:02-03:00",
+      "weather_code": 45,
+      "raw": {
+        "latitude": -33.427067,
+        "longitude": -70.64276,
+        "generationtime_ms": 0.26428699493408203,
+        "utc_offset_seconds": -10800,
+        "timezone": "America/Santiago",
+        "timezone_abbreviation": "GMT-3",
+        "elevation": 540.0,
+        "daily_units": {
+          "time": "iso8601",
+          "weather_code": "wmo code",
+          "temperature_2m_max": "°C",
+          "temperature_2m_min": "°C"
+        },
+        "daily": {
+          "time": [
+            "2026-12-24"
+          ],
+          "weather_code": [
+            45
+          ],
+          "temperature_2m_max": [
+            27.8
+          ],
+          "temperature_2m_min": [
+            11.5
+          ]
+        }
+      }
+    },
+    {
+      "city": "Concepción",
+      "min": 13.1,
+      "max": 20.0,
+      "condition": "Llovizna moderada",
+      "source": "Open-Meteo",
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-36.83&longitude=-73.05&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "unit": "°C",
+      "unidad": "°C",
+      "period": "día completo, pronóstico de modelo",
+      "periodo": "día completo, pronóstico de modelo",
+      "consultado": "2026-12-24T11:42:02-03:00",
+      "weather_code": 53,
+      "raw": {
+        "latitude": -36.871704,
+        "longitude": -73.065796,
+        "generationtime_ms": 0.3339052200317383,
+        "utc_offset_seconds": -10800,
+        "timezone": "America/Santiago",
+        "timezone_abbreviation": "GMT-3",
+        "elevation": 19.0,
+        "location_id": 1,
+        "daily_units": {
+          "time": "iso8601",
+          "weather_code": "wmo code",
+          "temperature_2m_max": "°C",
+          "temperature_2m_min": "°C"
+        },
+        "daily": {
+          "time": [
+            "2026-12-24"
+          ],
+          "weather_code": [
+            53
+          ],
+          "temperature_2m_max": [
+            20.0
+          ],
+          "temperature_2m_min": [
+            13.1
+          ]
+        }
+      }
+    },
+    {
+      "city": "Casablanca",
+      "min": 11.7,
+      "max": 23.5,
+      "condition": "Cubierto",
+      "source": "Open-Meteo",
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.32&longitude=-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "unit": "°C",
+      "unidad": "°C",
+      "period": "día completo, pronóstico de modelo",
+      "periodo": "día completo, pronóstico de modelo",
+      "consultado": "2026-12-24T11:42:02-03:00",
+      "weather_code": 3,
+      "raw": {
+        "latitude": -33.356766,
+        "longitude": -71.44443,
+        "generationtime_ms": 0.21457672119140625,
+        "utc_offset_seconds": -10800,
+        "timezone": "America/Santiago",
+        "timezone_abbreviation": "GMT-3",
+        "elevation": 260.0,
+        "location_id": 2,
+        "daily_units": {
+          "time": "iso8601",
+          "weather_code": "wmo code",
+          "temperature_2m_max": "°C",
+          "temperature_2m_min": "°C"
+        },
+        "daily": {
+          "time": [
+            "2026-12-24"
+          ],
+          "weather_code": [
+            3
+          ],
+          "temperature_2m_max": [
+            23.5
+          ],
+          "temperature_2m_min": [
+            11.7
+          ]
+        }
+      }
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1017.05,
+      "display": "$1.017,05",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/convertidor-calculadora",
+      "unidad": "CLP",
+      "moneda": "CLP",
+      "consultado": "2026-12-24T11:42:02-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41622.24,
+      "display": "$41.622,24",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "unidad": "CLP",
+      "moneda": "CLP",
+      "consultado": "2026-12-24T11:42:02-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1085.55,
+      "display": "$1.085,55",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/convertidor-calculadora",
+      "unidad": "CLP",
+      "moneda": "CLP",
+      "consultado": "2026-12-24T11:42:02-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "fecha": "2026-12",
+      "vigencia": "2026-12",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "unidad": "CLP",
+      "moneda": "CLP",
+      "consultado": "2026-12-24T11:42:02-03:00"
+    }
+  ],
+  "fuente_meteorologica": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+  "intentos": [
+    {
+      "fuente": "DMC",
+      "url": "https://www.meteochile.gob.cl/PortalDMC-web/index.xhtml",
+      "resultado": "Consulta directa y contraste con pronóstico de DMC difundido por Megatiempo para Concepción; se priorizó una serie homogénea para tres ciudades."
+    },
+    {
+      "fuente": "Yr/MET Norway",
+      "url": "https://www.yr.no/en",
+      "resultado": "Consulta de portal; sin serie diaria validada para las tres ciudades."
+    },
+    {
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "respuesta JSON HTTP satisfactoria; fecha y zona horaria verificadas, mínimos/máximos y códigos WMO diarios de tres ciudades."
+    }
+  ],
+  "limitaciones": [
+    "Códigos WMO diarios de modelo no equivalen a observaciones de tiempo real.",
+    "Edición vespertina adelantada por solicitud del propietario; cierre local real.",
+    "Lectura por voz configurable para todas las noticias; no se comprobó reproducción audible; inspección estructural realizada, revisión visual local pendiente."
+  ],
+  "control": {
+    "articulos": 13,
+    "fotografias": 4,
+    "anclas_rotas": [],
+    "ids_duplicados": [],
+    "voz": "panorama-lectura-voz 3.0; selección de voz, velocidad y cola completa desde el clic",
+    "visual": "Comprobación estructural",
+    "palabras": 2317,
+    "bytes_html": 71068
+  }
+}
