@@ -1,0 +1,199 @@
+{
+  "fecha": "2026-12-24",
+  "tipo": "matinal",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-24T07:01:02-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "min": 13,
+      "max": 27,
+      "condition": "Intervalos de sol y nubes",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/cl/santiago/60449/weather-forecast/60449",
+      "period": "pronóstico día y noche; baja nocturna",
+      "nota": "80°F / 55°F convertidos y redondeados a °C. TVN prevé 26–27 °C.",
+      "contraste": "https://www.tvn.cl/actualidad-y-tendencias/tvtiempo/pronostico-del-tiempo-jueves-24-de-diciembre-de-2026-tv-tiempo",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "unidad": "°C",
+      "consultado": "2026-12-24T07:01:02-03:00",
+      "fuente": "AccuWeather",
+      "periodo": "pronóstico día y noche; baja nocturna"
+    },
+    {
+      "city": "Concepción",
+      "min": 12,
+      "max": 18,
+      "condition": "Nublado al inicio, luego claros",
+      "source": "DMC vía Megatiempo",
+      "url": "https://www.megatiempo.cl/pronostico/15815-va-a-llover-en-concepcion-en-navidad-1ab.html",
+      "period": "día completo",
+      "nota": "Pronóstico publicado 23 dic. para el 24.",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "unidad": "°C",
+      "consultado": "2026-12-24T07:01:02-03:00",
+      "fuente": "DMC vía Megatiempo",
+      "periodo": "día completo"
+    },
+    {
+      "city": "Casablanca",
+      "min": 11,
+      "max": 27,
+      "condition": "Parcialmente nublado",
+      "source": "Tiempo.es",
+      "url": "https://www.tiempo.es/el-tiempo/para-7-dias/chile-casablanca-cl3896410.html",
+      "period": "día y noche 23:00–05:00",
+      "nota": "Mínima nocturna del proveedor; AccuWeather también prevé 11/26 °C.",
+      "contraste": "https://www.accuweather.com/en/cl/casablanca/61301/10-day-weather-forecast/61301",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "unidad": "°C",
+      "consultado": "2026-12-24T07:01:02-03:00",
+      "fuente": "Tiempo.es",
+      "periodo": "día y noche 23:00–05:00"
+    }
+  ],
+  "meteorologia": [
+    {
+      "city": "Santiago",
+      "min": 13,
+      "max": 27,
+      "condition": "Intervalos de sol y nubes",
+      "source": "AccuWeather",
+      "url": "https://www.accuweather.com/en/cl/santiago/60449/weather-forecast/60449",
+      "period": "pronóstico día y noche; baja nocturna",
+      "nota": "80°F / 55°F convertidos y redondeados a °C. TVN prevé 26–27 °C.",
+      "contraste": "https://www.tvn.cl/actualidad-y-tendencias/tvtiempo/pronostico-del-tiempo-jueves-24-de-diciembre-de-2026-tv-tiempo",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "unidad": "°C",
+      "consultado": "2026-12-24T07:01:02-03:00",
+      "fuente": "AccuWeather",
+      "periodo": "pronóstico día y noche; baja nocturna"
+    },
+    {
+      "city": "Concepción",
+      "min": 12,
+      "max": 18,
+      "condition": "Nublado al inicio, luego claros",
+      "source": "DMC vía Megatiempo",
+      "url": "https://www.megatiempo.cl/pronostico/15815-va-a-llover-en-concepcion-en-navidad-1ab.html",
+      "period": "día completo",
+      "nota": "Pronóstico publicado 23 dic. para el 24.",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "unidad": "°C",
+      "consultado": "2026-12-24T07:01:02-03:00",
+      "fuente": "DMC vía Megatiempo",
+      "periodo": "día completo"
+    },
+    {
+      "city": "Casablanca",
+      "min": 11,
+      "max": 27,
+      "condition": "Parcialmente nublado",
+      "source": "Tiempo.es",
+      "url": "https://www.tiempo.es/el-tiempo/para-7-dias/chile-casablanca-cl3896410.html",
+      "period": "día y noche 23:00–05:00",
+      "nota": "Mínima nocturna del proveedor; AccuWeather también prevé 11/26 °C.",
+      "contraste": "https://www.accuweather.com/en/cl/casablanca/61301/10-day-weather-forecast/61301",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "unidad": "°C",
+      "consultado": "2026-12-24T07:01:02-03:00",
+      "fuente": "Tiempo.es",
+      "periodo": "día y noche 23:00–05:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1017.05,
+      "display": "$1.017,05",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio/-/details/home-nuevo-bienvenido",
+      "unidad": "CLP",
+      "moneda": "CLP",
+      "consultado": "2026-12-24T07:01:02-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41622.24,
+      "display": "$41.622,24",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "unidad": "CLP",
+      "moneda": "CLP",
+      "consultado": "2026-12-24T07:01:02-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1085.55,
+      "display": "$1.085,55",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio/-/details/home-nuevo-bienvenido",
+      "unidad": "CLP",
+      "moneda": "CLP",
+      "consultado": "2026-12-24T07:01:02-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "fecha": "2026-12",
+      "vigencia": "2026-12",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "unidad": "CLP",
+      "moneda": "CLP",
+      "consultado": "2026-12-24T07:01:02-03:00"
+    }
+  ],
+  "contraste_indicadores": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio",
+  "intentos": [
+    {
+      "fuente": "DMC",
+      "url": "https://www.meteochile.gob.cl/PortalDMC-web/index.xhtml",
+      "resultado": "portal carga componentes; extracción directa sin tabla; se recuperó pronóstico DMC para Concepción vía Megatiempo"
+    },
+    {
+      "fuente": "Yr/MET Norway",
+      "url": "https://www.yr.no/",
+      "resultado": "bloqueado por robots.txt en búsqueda"
+    },
+    {
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "URL no accesible"
+    },
+    {
+      "fuente": "Alternativas",
+      "resultado": "AccuWeather y TVN Santiago; Megatiempo/DMC Concepción; Tiempo.es y AccuWeather Casablanca"
+    }
+  ],
+  "limitaciones": [
+    "Temperaturas bajas nocturnas según proveedor para Santiago y Casablanca, no mínima observada de la mañana.",
+    "No se realizó render visual local ni prueba audible; fotos de archivo comprobadas por origen y vista previa; peso exacto de miniaturas no comprobado."
+  ],
+  "control": {
+    "articulos": 11,
+    "fotografias": 2,
+    "anclas_rotas": [],
+    "ids_duplicados": [],
+    "voz": "assets/lectura-voz.js íntegro",
+    "visual": "Comprobación estructural; render no realizado",
+    "palabras": 2777
+  }
+}
