@@ -1,0 +1,195 @@
+{
+  "fecha": "2026-12-25",
+  "tipo": "matinal",
+  "consulta": "2026-12-25T07:02:57-03:00",
+  "zona_horaria": "America/Santiago",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "ciudad": "Santiago",
+      "min": 13,
+      "max": 24,
+      "condition": "Nubes y claros",
+      "condicion": "Nubes y claros",
+      "source": "Meteored",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "contraste": "https://www.24horas.cl/el-tiempo/navidad-pronostico-tiempo-24-25-diciembre",
+      "fecha": "2026-12-25",
+      "vigencia": "2026-12-25",
+      "period": "día completo",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-25T07:02:57-03:00",
+      "intentos": [
+        "DMC portal: componente de carga sin datos; DMC republicada por 24 Horas sin mínimas",
+        "Yr/MET Norway: bloqueo robots.txt",
+        "Open-Meteo Free API multiciudad: URL inaccesible",
+        "Meteored: datos diarios completos; contrastes independientes consignados"
+      ]
+    },
+    {
+      "city": "Concepción",
+      "ciudad": "Concepción",
+      "min": 14,
+      "max": 19,
+      "condition": "Lluvia moderada",
+      "condicion": "Lluvia moderada",
+      "source": "Meteored",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "contraste": "https://www.weather2travel.com/chile/concepcion/forecast/",
+      "fecha": "2026-12-25",
+      "vigencia": "2026-12-25",
+      "period": "día completo",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-25T07:02:57-03:00",
+      "intentos": [
+        "DMC portal: componente de carga sin datos; DMC republicada por 24 Horas sin mínimas",
+        "Yr/MET Norway: bloqueo robots.txt",
+        "Open-Meteo Free API multiciudad: URL inaccesible",
+        "Meteored: datos diarios completos; contrastes independientes consignados"
+      ]
+    },
+    {
+      "city": "Casablanca",
+      "ciudad": "Casablanca",
+      "min": 11,
+      "max": 22,
+      "condition": "Soleado",
+      "condicion": "Soleado",
+      "source": "Meteored",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "contraste": "https://eltiempoen.net/chile/el-tiempo-en-casablanca",
+      "fecha": "2026-12-25",
+      "vigencia": "2026-12-25",
+      "period": "día completo",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-25T07:02:57-03:00",
+      "intentos": [
+        "DMC portal: componente de carga sin datos; DMC republicada por 24 Horas sin mínimas",
+        "Yr/MET Norway: bloqueo robots.txt",
+        "Open-Meteo Free API multiciudad: URL inaccesible",
+        "Meteored: datos diarios completos; contrastes independientes consignados"
+      ]
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1017.05,
+      "display": "$1.017,05",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/asset_publisher/Exzd7l9NC3Y6/content/dolar-observado",
+      "unidad": "CLP",
+      "consultado": "2026-12-25T07:02:57-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41630.28,
+      "display": "$41.630,28",
+      "fecha": "2026-12-25",
+      "vigencia": "2026-12-25",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "unidad": "CLP",
+      "consultado": "2026-12-25T07:02:57-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1085.55,
+      "display": "$1.085,55",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/asset_publisher/Exzd7l9NC3Y6/content/dolar-observado",
+      "unidad": "CLP",
+      "consultado": "2026-12-25T07:02:57-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "fecha": "2026-12",
+      "vigencia": "2026-12",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "unidad": "CLP",
+      "consultado": "2026-12-25T07:02:57-03:00"
+    }
+  ],
+  "intentos": [
+    "DMC portal: componente de carga sin datos; DMC republicada por 24 Horas sin mínimas",
+    "Yr/MET Norway: bloqueo robots.txt",
+    "Open-Meteo Free API multiciudad: URL inaccesible",
+    "Meteored: datos diarios completos; contrastes independientes consignados"
+  ],
+  "intento_open_meteo": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+  "limitaciones": [
+    "Diferencias entre modelos meteorológicos; se utiliza Meteored de forma homogénea. No se recuperó resolución íntegra del TC; se atribuye la información a 24 Horas. No se realizó render integral ni prueba audible."
+  ],
+  "control": {
+    "diseno": "PANORAMA 3.0",
+    "articulos": 14,
+    "palabras": 2713,
+    "fotografias": 4,
+    "imagenes": [
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Canal_R%C3%ADo_Mapocho_A74200420240928.jpg/960px-Canal_R%C3%ADo_Mapocho_A74200420240928.jpg",
+        "Canal del río Mapocho",
+        "Rjcastillo · 28 septiembre 2024",
+        "https://commons.wikimedia.org/wiki/File:Canal_R%C3%ADo_Mapocho_A74200420240928.jpg",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Tocopilla.jpg/960px-Tocopilla.jpg",
+        "Vista urbana de Tocopilla",
+        "Juan Villalobos · 22 abril 2023",
+        "https://commons.wikimedia.org/wiki/File:Tocopilla.jpg",
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/UN_HQ_NYC.jpg/960px-UN_HQ_NYC.jpg",
+        "Sede de Naciones Unidas, Nueva York",
+        "LPulecio-WMF · 20 septiembre 2024",
+        "https://commons.wikimedia.org/wiki/File:UN_HQ_NYC.jpg",
+        "CC BY 4.0",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Est%C3%A1dio_Monumental_-_Colo_Colo_-_Santiago_-_Chile_-_panoramio.jpg/960px-Est%C3%A1dio_Monumental_-_Colo_Colo_-_Santiago_-_Chile_-_panoramio.jpg",
+        "Estadio Monumental de Colo Colo",
+        "Paulo JC Nogueira · 4 diciembre 2012",
+        "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Monumental_-_Colo_Colo_-_Santiago_-_Chile_-_panoramio.jpg",
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ]
+    ],
+    "secciones": [
+      "PANORAMA · En seguimiento",
+      "Chile",
+      "Chile territorial",
+      "América Latina",
+      "Estados Unidos",
+      "Europa",
+      "Mundo",
+      "Sociedad, ciencia y cultura",
+      "Deportes"
+    ],
+    "anclas_rotas": [],
+    "ids_duplicados": [],
+    "voz": "Panel y script canónicos, controles en todos los artículos",
+    "visual": "Control estático, fotos comprobadas individualmente; render pendiente"
+  }
+}
