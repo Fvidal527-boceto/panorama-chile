@@ -1,0 +1,204 @@
+{
+  "fecha": "2026-12-25",
+  "tipo": "vespertina",
+  "consulta": "2026-12-25T14:58:40-03:00",
+  "consultado_at": "2026-12-25T14:58:40-03:00",
+  "zona_horaria": "America/Santiago",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "ciudad": "Santiago",
+      "min": 13,
+      "max": 24,
+      "condition": "Nubes y claros",
+      "condicion": "Nubes y claros",
+      "source": "Meteored",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "contraste": null,
+      "fecha": "2026-12-25",
+      "vigencia": "2026-12-25",
+      "period": "día completo",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-25T14:58:40-03:00",
+      "intentos": [
+        "DMC/MeteoChile: portal dinámico sin recuperación de valores completos",
+        "Yr/MET Norway: rutas de las tres ciudades no accesibles",
+        "Open-Meteo Free API multiciudad: URL inaccesible",
+        "Alternativas Meteored, VLN Radio y meteoblue: pronóstico diario fechado; fuentes utilizadas indicadas por ciudad"
+      ],
+      "detalle": "Fuente consultada 13:50"
+    },
+    {
+      "city": "Concepción",
+      "ciudad": "Concepción",
+      "min": 14,
+      "max": 18,
+      "condition": "Nublado, lluvia intermitente",
+      "condicion": "Nublado, lluvia intermitente",
+      "source": "VLN Radio",
+      "fuente": "VLN Radio",
+      "url": "https://www.vlnradio.cl/noticias/nacional/region-del-biobio/2026/12/24/asi-estara-el-viernes-25-de-diciembre-en-concepcion/",
+      "contraste": "meteoblue: 15/20 °C, diferencia entre pronósticos",
+      "fecha": "2026-12-25",
+      "vigencia": "2026-12-25",
+      "period": "día completo",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-25T14:58:40-03:00",
+      "intentos": [
+        "DMC/MeteoChile: portal dinámico sin recuperación de valores completos",
+        "Yr/MET Norway: rutas de las tres ciudades no accesibles",
+        "Open-Meteo Free API multiciudad: URL inaccesible",
+        "Alternativas Meteored, VLN Radio y meteoblue: pronóstico diario fechado; fuentes utilizadas indicadas por ciudad"
+      ],
+      "detalle": "Publicación 24-12 a las 23:03 para el viernes 25"
+    },
+    {
+      "city": "Casablanca",
+      "ciudad": "Casablanca",
+      "min": 11,
+      "max": 23,
+      "condition": "Soleado",
+      "condicion": "Soleado",
+      "source": "Meteored",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "contraste": null,
+      "fecha": "2026-12-25",
+      "vigencia": "2026-12-25",
+      "period": "día completo",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-25T14:58:40-03:00",
+      "intentos": [
+        "DMC/MeteoChile: portal dinámico sin recuperación de valores completos",
+        "Yr/MET Norway: rutas de las tres ciudades no accesibles",
+        "Open-Meteo Free API multiciudad: URL inaccesible",
+        "Alternativas Meteored, VLN Radio y meteoblue: pronóstico diario fechado; fuentes utilizadas indicadas por ciudad"
+      ],
+      "detalle": "Fuente consultada 13:16"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1017.05,
+      "display": "$1.017,05",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/asset_publisher/Exzd7l9NC3Y6/content/dolar-observado",
+      "unidad": "CLP",
+      "consultado": "2026-12-25T14:58:40-03:00",
+      "nota": "Último día hábil con cotización oficial, 24/12; feriado el día 25"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41630.28,
+      "display": "$41.630,28",
+      "fecha": "2026-12-25",
+      "vigencia": "2026-12-25",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "unidad": "CLP",
+      "consultado": "2026-12-25T14:58:40-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1085.55,
+      "display": "$1.085,55",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/asset_publisher/Exzd7l9NC3Y6/content/dolar-observado",
+      "unidad": "CLP",
+      "consultado": "2026-12-25T14:58:40-03:00",
+      "nota": "Último día hábil con cotización oficial, 24/12; feriado el día 25"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "fecha": "2026-12",
+      "vigencia": "2026-12",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "unidad": "CLP",
+      "consultado": "2026-12-25T14:58:40-03:00"
+    }
+  ],
+  "intentos": [
+    "DMC/MeteoChile: portal dinámico sin recuperación de valores completos",
+    "Yr/MET Norway: rutas de las tres ciudades no accesibles",
+    "Open-Meteo Free API multiciudad: URL inaccesible",
+    "Alternativas Meteored, VLN Radio y meteoblue: pronóstico diario fechado; fuentes utilizadas indicadas por ciudad"
+  ],
+  "intento_open_meteo": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+  "limitaciones": [
+    "Pronósticos del día, no observaciones continuas; discrepancia de los modelos en Concepción.",
+    "Algunas notas nacionales y de México utilizan prensa secundaria que atribuye a instituciones; no se recuperaron todos los documentos originales.",
+    "Render integral y prueba audible pendientes; controles estáticos de HTML, CSS y lector por voz revisados."
+  ],
+  "control": {
+    "diseno": "PANORAMA 3.0",
+    "articulos": 12,
+    "fotografias": 4,
+    "imagenes": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Canal_San_Carlos%2C_Santiago_20250602_01.jpg/960px-Canal_San_Carlos%2C_Santiago_20250602_01.jpg",
+        "descripcion": "Canal San Carlos, Santiago",
+        "autor": "Carlos Figueroa Rojas",
+        "fecha": "2025-06-02",
+        "origen": "https://commons.wikimedia.org/wiki/File:Canal_San_Carlos,_Santiago_20250602_01.jpg",
+        "licencia": "CC BY-SA 4.0",
+        "archivo": true
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Parque_Renato_Poblete.JPG/960px-Parque_Renato_Poblete.JPG",
+        "descripcion": "Parque de la Familia, Santiago",
+        "autor": "Jctorresd1",
+        "fecha": "2014-10-24",
+        "origen": "https://commons.wikimedia.org/wiki/File:Parque_Renato_Poblete.JPG",
+        "licencia": "CC BY-SA 4.0",
+        "archivo": true
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Tocopilla.jpg/960px-Tocopilla.jpg",
+        "descripcion": "Tocopilla, Antofagasta",
+        "autor": "Juan Villalobos",
+        "fecha": "2023-04-22",
+        "origen": "https://commons.wikimedia.org/wiki/File:Tocopilla.jpg",
+        "licencia": "CC BY-SA 4.0",
+        "archivo": true
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Estadio_Ester_Roa_-_Concepci%C3%B3n%2C_Chile.jpg/960px-Estadio_Ester_Roa_-_Concepci%C3%B3n%2C_Chile.jpg",
+        "descripcion": "Estadio Ester Roa, Concepción",
+        "autor": "Guti (danigutib)",
+        "fecha": "2016-05-25",
+        "origen": "https://commons.wikimedia.org/wiki/File:Estadio_Ester_Roa_-_Concepci%C3%B3n,_Chile.jpg",
+        "licencia": "CC BY 2.0",
+        "archivo": true
+      }
+    ],
+    "secciones": [
+      "PANORAMA · En seguimiento",
+      "Chile",
+      "Chile territorial",
+      "América Latina",
+      "Estados Unidos",
+      "Europa",
+      "Mundo",
+      "Sociedad, ciencia y cultura",
+      "Deportes"
+    ],
+    "voz": "Panel y script idénticos a referencia aprobada; botones por artículo",
+    "visual": "Control estático, sin prueba de render integral"
+  }
+}
