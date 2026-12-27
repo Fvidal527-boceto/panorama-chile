@@ -1,0 +1,190 @@
+{
+  "fecha": "2026-12-27",
+  "tipo": "matinal",
+  "consulta": "2026-12-27T06:57:08-03:00",
+  "zona_horaria": "America/Santiago",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "ciudad": "Santiago",
+      "min": 15,
+      "max": 33,
+      "condition": "Despejado",
+      "condicion": "Despejado",
+      "source": "DMC vía Weather Chile",
+      "fuente": "DMC vía Weather Chile",
+      "url": "https://weatherchile.app/ciudad/stgoc",
+      "contraste": null,
+      "nota": "DMC emitido 26 dic 17:03, para el 27",
+      "fecha": "2026-12-27",
+      "vigencia": "2026-12-27",
+      "period": "día completo",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-27T06:57:08-03:00",
+      "intentos": [
+        "DMC directo: portal sin tabla extraíble",
+        "Yr: portal no accesible",
+        "Open-Meteo Free API multiciudad: URL no accesible",
+        "DMC reproducida en fuentes locales; contraste alternativo"
+      ]
+    },
+    {
+      "city": "Concepción",
+      "ciudad": "Concepción",
+      "min": 13,
+      "max": 24,
+      "condition": "Despejado",
+      "condicion": "Despejado",
+      "source": "DMC vía Diario Concepción",
+      "fuente": "DMC vía Diario Concepción",
+      "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/clima-fin-de-semana-concepcion-biobio-dmc-senapred.html",
+      "contraste": "https://www.vlnradio.cl/noticias/nacional/region-del-biobio/2026/12/26/asi-estara-el-domingo-27-de-diciembre-en-concepcion/",
+      "nota": "Alternativa VLN 14/23",
+      "fecha": "2026-12-27",
+      "vigencia": "2026-12-27",
+      "period": "día completo",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-27T06:57:08-03:00",
+      "intentos": [
+        "DMC directo: portal sin tabla extraíble",
+        "Yr: portal no accesible",
+        "Open-Meteo Free API multiciudad: URL no accesible",
+        "DMC reproducida en fuentes locales; contraste alternativo"
+      ]
+    },
+    {
+      "city": "Casablanca",
+      "ciudad": "Casablanca",
+      "min": 9,
+      "max": 31,
+      "condition": "Despejado",
+      "condicion": "Despejado",
+      "source": "DMC vía Weather Chile",
+      "fuente": "DMC vía Weather Chile",
+      "url": "https://weatherchile.app/ciudad/casablanca",
+      "contraste": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "nota": "DMC emitido 26 dic 17:05; Meteored 13/27",
+      "fecha": "2026-12-27",
+      "vigencia": "2026-12-27",
+      "period": "día completo",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-27T06:57:08-03:00",
+      "intentos": [
+        "DMC directo: portal sin tabla extraíble",
+        "Yr: portal no accesible",
+        "Open-Meteo Free API multiciudad: URL no accesible",
+        "DMC reproducida en fuentes locales; contraste alternativo"
+      ]
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1017.05,
+      "display": "$1.017,05",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/detalle/contenido-general-tipos-de-cambio-y-paridades",
+      "unidad": "CLP",
+      "consultado": "2026-12-27T06:57:08-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41646.35,
+      "display": "$41.646,35",
+      "fecha": "2026-12-27",
+      "vigencia": "2026-12-27",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "unidad": "CLP",
+      "consultado": "2026-12-27T06:57:08-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1085.55,
+      "display": "$1.085,55",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/detalle/contenido-general-tipos-de-cambio-y-paridades",
+      "unidad": "CLP",
+      "consultado": "2026-12-27T06:57:08-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "fecha": "2026-12",
+      "vigencia": "2026-12",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "unidad": "CLP",
+      "consultado": "2026-12-27T06:57:08-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    }
+  ],
+  "intentos": [
+    "DMC directo: portal sin tabla extraíble",
+    "Yr: portal no accesible",
+    "Open-Meteo Free API multiciudad: URL no accesible",
+    "DMC reproducida en fuentes locales; contraste alternativo"
+  ],
+  "intento_open_meteo": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+  "limitaciones": [
+    "DMC directa sin tabla extraíble; Yr y Open-Meteo inaccesibles. Datos DMC reproducidos por fuentes locales fechadas. Discrepancias con alternativas consignadas.",
+    "Dos fotografías de archivo con licencia verificadas; otras candidatas no accesibles y omitidas.",
+    "No se ejecutó render de página ni prueba audible. Algunas notas dependen de una única fuente periodística, con atribución."
+  ],
+  "control": {
+    "diseno": "PANORAMA 3.0",
+    "articulos": 13,
+    "palabras": 3370,
+    "fotografias": 2,
+    "imagenes": [
+      {
+        "key": "mapocho",
+        "autor": "Dario Alpern",
+        "origen": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Mapocho_desde_el_puente_de_la_calle_Pedro_de_Valdivia.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/R%C3%ADo_Mapocho_desde_el_puente_de_la_calle_Pedro_de_Valdivia.jpg/960px-R%C3%ADo_Mapocho_desde_el_puente_de_la_calle_Pedro_de_Valdivia.jpg",
+        "licencia": "CC BY-SA 3.0",
+        "lic": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "caption": "Río Mapocho desde Pedro de Valdivia · 26 julio 2011 · Archivo; no muestra la emergencia actual"
+      },
+      {
+        "key": "saopaulo",
+        "autor": "Diego Torres Silvestre",
+        "origen": "https://commons.wikimedia.org/wiki/File:Sao_Paulo_Skyline_(15857285).jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Sao_Paulo_Skyline_%2815857285%29.jpg",
+        "licencia": "CC BY 2.0",
+        "lic": "https://creativecommons.org/licenses/by/2.0/",
+        "caption": "São Paulo desde Ibirapuera · 26 mayo 2005 · Archivo; no corresponde al episodio de calor"
+      }
+    ],
+    "anclas_rotas": [],
+    "ids_duplicados": [],
+    "voz": "13/13 botones; script canónico y panel inline",
+    "visual": "Control estático; render integral pendiente",
+    "secciones": [
+      "seguimiento",
+      "chile",
+      "regiones",
+      "latam",
+      "eeuu",
+      "europa",
+      "mundo",
+      "sociedad",
+      "deportes"
+    ]
+  }
+}
