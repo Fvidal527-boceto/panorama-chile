@@ -1,0 +1,197 @@
+{
+  "fecha": "2026-12-26",
+  "tipo": "vespertina",
+  "consulta": "2026-12-27T00:12:59.242-03:00",
+  "zona_horaria": "America/Santiago",
+  "recuperacion_tardia": true,
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "min": 10,
+      "max": 32,
+      "condition": "Despejado",
+      "source": "Megatiempo",
+      "url": "https://www.megatiempo.cl/pronostico/15859-tiempo-santiago-dic-2026-1ab.html",
+      "nota": "Mínima observada de madrugada; máxima pronosticada 11:39 del 26. TVN corrobora máxima 32.",
+      "contraste": "https://www.tvn.cl/actualidad-y-tendencias/tvtiempo/pronostico-del-tiempo-sabado-26-de-diciembre-de-2026-tv-tiempo-",
+      "ciudad": "Santiago",
+      "condicion": "Despejado",
+      "fuente": "Megatiempo",
+      "fecha": "2026-12-26",
+      "vigencia": "2026-12-26",
+      "periodo": "día 26 de diciembre (consulta retrospectiva)",
+      "unidad": "°C",
+      "consultado": "2026-12-27T00:12:59.242-03:00",
+      "intentos": [
+        "DMC directo: portal carga componente sin tabla histórica",
+        "Yr: URL no accesible",
+        "Open-Meteo API para fecha 26: URL no accesible",
+        "Fuente alternativa fechada y contrastada"
+      ]
+    },
+    {
+      "city": "Concepción",
+      "min": 12,
+      "max": 23,
+      "condition": "Despejado",
+      "source": "DMC vía Diario Concepción",
+      "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/clima-fin-de-semana-concepcion-biobio-dmc-senapred.html",
+      "nota": "Pronóstico publicado 25 dic para día 26; no dato observado.",
+      "ciudad": "Concepción",
+      "condicion": "Despejado",
+      "fuente": "DMC vía Diario Concepción",
+      "fecha": "2026-12-26",
+      "vigencia": "2026-12-26",
+      "periodo": "día 26 de diciembre (consulta retrospectiva)",
+      "unidad": "°C",
+      "consultado": "2026-12-27T00:12:59.242-03:00",
+      "intentos": [
+        "DMC directo: portal carga componente sin tabla histórica",
+        "Yr: URL no accesible",
+        "Open-Meteo API para fecha 26: URL no accesible",
+        "Fuente alternativa fechada y contrastada"
+      ]
+    },
+    {
+      "city": "Casablanca",
+      "min": null,
+      "max": 33,
+      "condition": "Despejado",
+      "source": "DMC vía Weather Chile",
+      "url": "https://weatherchile.app/ciudad/casablanca",
+      "nota": "Pronóstico DMC redactado 26 dic 05:29; mínima no corroborada para sábado.",
+      "ciudad": "Casablanca",
+      "condicion": "Despejado",
+      "fuente": "DMC vía Weather Chile",
+      "fecha": "2026-12-26",
+      "vigencia": "2026-12-26",
+      "periodo": "día 26 de diciembre (consulta retrospectiva)",
+      "unidad": "°C",
+      "consultado": "2026-12-27T00:12:59.242-03:00",
+      "intentos": [
+        "DMC directo: portal carga componente sin tabla histórica",
+        "Yr: URL no accesible",
+        "Open-Meteo API para fecha 26: URL no accesible",
+        "Fuente alternativa fechada y contrastada"
+      ]
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1017.05,
+      "display": "$1.017,05",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "source": "SII · Banco Central",
+      "fuente": "SII · Banco Central",
+      "url": "https://www.sii.cl/valores_y_fechas/dolar/dolar2026.htm",
+      "unidad": "CLP",
+      "consultado": "2026-12-27T00:12:59.242-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41638.31,
+      "display": "$41.638,31",
+      "fecha": "2026-12-26",
+      "vigencia": "2026-12-26",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "unidad": "CLP",
+      "consultado": "2026-12-27T00:12:59.242-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1085.55,
+      "display": "$1.085,55",
+      "fecha": "2026-12-24",
+      "vigencia": "2026-12-24",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/es/web/banco-central/inicio/-/detalle/contenido-general-tipos-de-cambio-y-paridades",
+      "unidad": "CLP",
+      "consultado": "2026-12-27T00:12:59.242-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "fecha": "2026-12",
+      "vigencia": "2026-12",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "unidad": "CLP",
+      "consultado": "2026-12-27T00:12:59.242-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    }
+  ],
+  "intento_open_meteo": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&start_date=2026-12-26&end_date=2026-12-26",
+  "limitaciones": [
+    "Reconstrucción retrospectiva. Incluye actualización posterior al horario habitual del 26, identificada como tal.",
+    "Casablanca: mínima no corroborada en fuente fechada; no se inventó. DMC directo, Yr y Open-Meteo sin tabla histórica accesible.",
+    "Fotografías individuales cargadas y visualizadas vía fuente; render integral y reproducción audible no realizados."
+  ],
+  "control": {
+    "diseno": "PANORAMA 3.0",
+    "articulos": 13,
+    "fotografias": 3,
+    "imagenes": [
+      {
+        "key": "mapocho",
+        "alt": "Río Mapocho y puente de la calle Patronato en Santiago",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2017_Santiago_de_Chile_-_Puente_sobre_el_r%C3%ADo_Mapocho_desde_la_calle_Patronato.jpg/960px-2017_Santiago_de_Chile_-_Puente_sobre_el_r%C3%ADo_Mapocho_desde_la_calle_Patronato.jpg",
+        "origen": "https://commons.wikimedia.org/wiki/File:2017_Santiago_de_Chile_-_Puente_sobre_el_r%C3%ADo_Mapocho_desde_la_calle_Patronato.jpg",
+        "autor": "Felipe Restrepo Acosta",
+        "fecha": "5 julio 2017",
+        "licencia": "CC BY-SA 4.0",
+        "lic": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "carga": "Visualizada individualmente en fuente, no en edición final",
+        "repeticion": false
+      },
+      {
+        "key": "antofagasta",
+        "alt": "Monumento Natural La Portada de Antofagasta al atardecer",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Monumento_Natural_La_Portada_Antofagasta.jpg/960px-Monumento_Natural_La_Portada_Antofagasta.jpg",
+        "origen": "https://commons.wikimedia.org/wiki/File:Monumento_Natural_La_Portada_Antofagasta.jpg",
+        "autor": "Nicolás Valdés",
+        "fecha": "1 julio 2018",
+        "licencia": "CC BY-SA 4.0",
+        "lic": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "carga": "Visualizada individualmente en fuente, no en edición final",
+        "repeticion": false
+      },
+      {
+        "key": "rio",
+        "alt": "Playa de Ipanema en Río de Janeiro en día soleado",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Sunny_day_at_Ipanema_beach.jpg/960px-Sunny_day_at_Ipanema_beach.jpg",
+        "origen": "https://commons.wikimedia.org/wiki/File:Sunny_day_at_Ipanema_beach.jpg",
+        "autor": "Jorge Andrade",
+        "fecha": "8 octubre 2011",
+        "licencia": "CC BY 2.0",
+        "lic": "https://creativecommons.org/licenses/by/2.0/",
+        "carga": "Visualizada individualmente en fuente, no en edición final",
+        "repeticion": false
+      }
+    ],
+    "anclas_rotas": [],
+    "ids_duplicados": [],
+    "voz": "13/13 botones; panel y script canónicos inline",
+    "visual": "Control estático; inspección visual integral pendiente",
+    "secciones": [
+      "seguimiento",
+      "chile",
+      "regiones",
+      "latam",
+      "eeuu",
+      "europa",
+      "mundo",
+      "sociedad",
+      "deportes"
+    ]
+  }
+}
