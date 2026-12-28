@@ -1,0 +1,188 @@
+{
+  "fecha": "2026-12-28",
+  "tipo": "matinal",
+  "consulta": "2026-12-28T07:04:23-03:00",
+  "zona_horaria": "America/Santiago",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "ciudad": "Santiago",
+      "min": 14,
+      "max": 33,
+      "condition": "Despejado",
+      "condicion": "Despejado",
+      "source": "DMC vía Weather Chile",
+      "fuente": "DMC vía Weather Chile",
+      "url": "https://weatherchile.app/ciudad/stgoc",
+      "contraste": "TVN confirma 33°",
+      "fecha": "2026-12-28",
+      "vigencia": "2026-12-28",
+      "period": "día completo",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-28T07:04:23-03:00",
+      "intentos": [
+        "DMC portal: componente sin tabla utilizable; Santiago vía Weather Chile con emisión DMC fechada",
+        "Yr/MET Norway: robots.txt",
+        "Open-Meteo Free API multiciudad: URL inaccesible",
+        "Concepción y Casablanca: alternativas fechadas, contraste de modelos"
+      ]
+    },
+    {
+      "city": "Concepción",
+      "ciudad": "Concepción",
+      "min": 15,
+      "max": 26,
+      "condition": "Nubes dispersas",
+      "condicion": "Nubes dispersas",
+      "source": "Weather2Travel",
+      "fuente": "Weather2Travel",
+      "url": "https://www.weather2travel.com/chile/concepcion/forecast/",
+      "contraste": "Time and Date: 12/25 °C aprox.",
+      "fecha": "2026-12-28",
+      "vigencia": "2026-12-28",
+      "period": "día completo",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-28T07:04:23-03:00",
+      "intentos": [
+        "DMC portal: componente sin tabla utilizable; Santiago vía Weather Chile con emisión DMC fechada",
+        "Yr/MET Norway: robots.txt",
+        "Open-Meteo Free API multiciudad: URL inaccesible",
+        "Concepción y Casablanca: alternativas fechadas, contraste de modelos"
+      ]
+    },
+    {
+      "city": "Casablanca",
+      "ciudad": "Casablanca",
+      "min": 12,
+      "max": 29,
+      "condition": "Nubes y claros",
+      "condicion": "Nubes y claros",
+      "source": "Meteored",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "contraste": "Eltiempoen.net: 13/28 °C",
+      "fecha": "2026-12-28",
+      "vigencia": "2026-12-28",
+      "period": "día completo",
+      "periodo": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-28T07:04:23-03:00",
+      "intentos": [
+        "DMC portal: componente sin tabla utilizable; Santiago vía Weather Chile con emisión DMC fechada",
+        "Yr/MET Norway: robots.txt",
+        "Open-Meteo Free API multiciudad: URL inaccesible",
+        "Concepción y Casablanca: alternativas fechadas, contraste de modelos"
+      ]
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1015.18,
+      "display": "$1.015,18",
+      "fecha": "2026-12-28",
+      "vigencia": "2026-12-28",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/Series/MOV_BD_TC1",
+      "unidad": "CLP",
+      "consultado": "2026-12-28T07:04:23-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41654.38,
+      "display": "$41.654,38",
+      "fecha": "2026-12-28",
+      "vigencia": "2026-12-28",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "unidad": "CLP",
+      "consultado": "2026-12-28T07:04:23-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1087.15,
+      "display": "$1.087,15",
+      "fecha": "2026-12-28",
+      "vigencia": "2026-12-28",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/Series/MOV_ID_TC2",
+      "unidad": "CLP",
+      "consultado": "2026-12-28T07:04:23-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "fecha": "2026-12",
+      "vigencia": "2026-12",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "unidad": "CLP",
+      "consultado": "2026-12-28T07:04:23-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    }
+  ],
+  "intentos": [
+    "DMC portal: componente sin tabla utilizable; Santiago vía Weather Chile con emisión DMC fechada",
+    "Yr/MET Norway: robots.txt",
+    "Open-Meteo Free API multiciudad: URL inaccesible",
+    "Concepción y Casablanca: alternativas fechadas, contraste de modelos"
+  ],
+  "intento_open_meteo": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+  "limitaciones": [
+    "Yr y Open-Meteo inaccesibles; alternativas fechadas.",
+    "Render integral y prueba audible no realizados; algunas noticias de fuente única atribuida.",
+    "Suplemento diferenciado con componentes del estándar 3.0."
+  ],
+  "control": {
+    "diseno": "PANORAMA 3.0",
+    "articulos": 15,
+    "palabras": 3162,
+    "fotografias": 2,
+    "imagenes": [
+      {
+        "key": "cuba",
+        "autor": "Doooda",
+        "origen": "https://commons.wikimedia.org/wiki/File:Havana_Skyline.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Havana_Skyline.jpg",
+        "licencia": "CC BY-SA 3.0",
+        "lic": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "caption": "La Habana · 20 marzo 2010 · Archivo; no muestra el ataque de hoy"
+      },
+      {
+        "key": "valpo",
+        "autor": "Leonardo Alcaino",
+        "origen": "https://commons.wikimedia.org/wiki/File:13858022574_-_Flickr_-_l.alcaino.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/13858022574_-_Flickr_-_l.alcaino.jpg",
+        "licencia": "CC BY 2.0",
+        "lic": "https://creativecommons.org/licenses/by/2.0/",
+        "caption": "Bahía de Valparaíso · 8 abril 2014 · Archivo"
+      }
+    ],
+    "anclas_rotas": [],
+    "ids_duplicados": [],
+    "voz": "15/15 botones; CSS y JS canónicos inline",
+    "visual": "Control estático; render pendiente",
+    "secciones": [
+      "seguimiento",
+      "chile",
+      "regiones",
+      "latam",
+      "eeuu",
+      "europa",
+      "mundo",
+      "sociedad",
+      "deportes",
+      "suplemento"
+    ]
+  }
+}
