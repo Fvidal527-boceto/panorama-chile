@@ -1,0 +1,134 @@
+{
+  "fecha": "2026-12-29",
+  "tipo": "matinal",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-29T06:57:14-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "min": 14,
+      "max": 32,
+      "condition": "Nubosidad parcial",
+      "source": "Megatiempo",
+      "url": "https://www.megatiempo.cl/pronostico/15886-tiempo-en-santiago-martes-29-diciembre-1ab.html",
+      "contraste": "https://www.tvn.cl/actualidad-y-tendencias/tvtiempo/pronostico-del-tiempo-martes-29-de-diciembre-de-2026-tv-tiempo",
+      "fecha": "2026-12-29",
+      "vigencia": "2026-12-29",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-29T06:57:14-03:00",
+      "fuente": "Megatiempo"
+    },
+    {
+      "city": "Concepción",
+      "min": 13,
+      "max": 23,
+      "condition": "Parcialmente nublado",
+      "source": "Weather Atlas",
+      "url": "https://www.weather-atlas.com/es/chile/concepcion-el-tiempo-para-manana",
+      "fecha": "2026-12-29",
+      "vigencia": "2026-12-29",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-29T06:57:14-03:00",
+      "fuente": "Weather Atlas"
+    },
+    {
+      "city": "Casablanca",
+      "min": 15,
+      "max": 26,
+      "condition": "Nuboso",
+      "source": "Eltiempoen.net (multimodelo)",
+      "url": "https://eltiempoen.net/chile/el-tiempo-en-casablanca",
+      "contraste": "https://www.weather-atlas.com/es/chile/casablanca-pronostico-del-tiempo-extendido",
+      "fecha": "2026-12-29",
+      "vigencia": "2026-12-29",
+      "period": "día completo",
+      "unidad": "°C",
+      "consultado": "2026-12-29T06:57:14-03:00",
+      "fuente": "Eltiempoen.net (multimodelo)"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1019.27,
+      "display": "$1.019,27",
+      "fecha": "2026-12-29",
+      "vigencia": "2026-12-29",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio/-/detalle/distribucion-de-circulares-cartas-circulares-y-transcripciones-oficiales-6",
+      "unidad": "CLP",
+      "consultado": "2026-12-29T06:57:14-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41662.42,
+      "display": "$41.662,42",
+      "fecha": "2026-12-29",
+      "vigencia": "2026-12-29",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "unidad": "CLP",
+      "consultado": "2026-12-29T06:57:14-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1087.22,
+      "display": "$1.087,22",
+      "fecha": "2026-12-29",
+      "vigencia": "2026-12-29",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio/-/detalle/distribucion-de-circulares-cartas-circulares-y-transcripciones-oficiales-6",
+      "unidad": "CLP",
+      "consultado": "2026-12-29T06:57:14-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "fecha": "2026-12",
+      "vigencia": "2026-12",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "unidad": "CLP",
+      "consultado": "2026-12-29T06:57:14-03:00"
+    }
+  ],
+  "intentos": [
+    {
+      "fuente": "DMC",
+      "url": "https://www.meteochile.gob.cl/",
+      "resultado": "Comprobación de navegador; sin datos utilizables."
+    },
+    {
+      "fuente": "Yr",
+      "url": "https://www.yr.no/",
+      "resultado": "Bloqueo robots.txt."
+    },
+    {
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "URL no accesible; se consultaron alternativas independientes."
+    }
+  ],
+  "contraste_indicadores": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio",
+  "limitaciones": [
+    "Pronósticos de proveedores alternativos; diferencias entre modelos, especialmente Casablanca y Santiago.",
+    "No se pudo efectuar inspección visual integral de la página ni prueba audible. Dos fotografías verificadas individualmente y acreditadas."
+  ],
+  "control": {
+    "diseno": "3.0",
+    "articulos": 12,
+    "palabras": 3380,
+    "fotografias": 2,
+    "anclas_rotas": [],
+    "ids_duplicados": [],
+    "voz": "CSS y JS oficiales incorporados inline; panel canónico, botón por artículo",
+    "visual": "Control estructural; no render integral"
+  }
+}
