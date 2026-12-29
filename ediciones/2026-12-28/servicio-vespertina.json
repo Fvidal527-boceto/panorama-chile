@@ -1,0 +1,173 @@
+{
+  "fecha": "2026-12-28",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-28T15:05:00-03:00",
+  "recuperacion": {
+    "fecha": "2026-12-29T09:55:55-03:00",
+    "modalidad": "Recuperación tardía",
+    "origen": "Borrador íntegro recuperado de objeto Git; no se modificó cierre informativo."
+  },
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "ciudad": "Santiago",
+      "min": 13,
+      "max": 33,
+      "condition": "Despejado",
+      "condicion": "Despejado",
+      "source": "Mega · Jaime Leyton",
+      "fuente": "Mega · Jaime Leyton",
+      "url": "https://www.mega.cl/programas/mucho-gusto/mejores-momentos/224144-calor-intenso-santiago-ano-nuevo-pronostico-jaime-leyton.html",
+      "nota": "Pronóstico consignado en el HTML original.",
+      "fecha": "2026-12-28",
+      "vigencia": "2026-12-28",
+      "period": "día completo, pronóstico",
+      "periodo": "día completo, pronóstico",
+      "unidad": "°C",
+      "consultado": "2026-12-28T15:05:00-03:00"
+    },
+    {
+      "city": "Concepción",
+      "ciudad": "Concepción",
+      "min": 14,
+      "max": 23,
+      "condition": "Despejado",
+      "condicion": "Despejado",
+      "source": "DMC vía Diario Concepción",
+      "fuente": "DMC vía Diario Concepción",
+      "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/clima-fin-de-semana-concepcion-biobio-dmc-senapred.html",
+      "nota": "Difundido el 25 para el 28.",
+      "fecha": "2026-12-28",
+      "vigencia": "2026-12-28",
+      "period": "día completo, pronóstico",
+      "periodo": "día completo, pronóstico",
+      "unidad": "°C",
+      "consultado": "2026-12-28T15:05:00-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "ciudad": "Casablanca",
+      "min": 12,
+      "max": 29,
+      "condition": "Nubes y claros",
+      "condicion": "Nubes y claros",
+      "source": "Meteored",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "nota": "Pronóstico del 27 para el 28.",
+      "fecha": "2026-12-28",
+      "vigencia": "2026-12-28",
+      "period": "día completo, pronóstico",
+      "periodo": "día completo, pronóstico",
+      "unidad": "°C",
+      "consultado": "2026-12-28T15:05:00-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1015.18,
+      "display": "$1.015,18",
+      "fecha": "2026-12-28",
+      "vigencia": "2026-12-28",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "unidad": "CLP",
+      "consultado": "2026-12-28T15:05:00-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41654.38,
+      "display": "$41.654,38",
+      "fecha": "2026-12-28",
+      "vigencia": "2026-12-28",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "unidad": "CLP",
+      "consultado": "2026-12-28T15:05:00-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1087.15,
+      "display": "$1.087,15",
+      "fecha": "2026-12-28",
+      "vigencia": "2026-12-28",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "unidad": "CLP",
+      "consultado": "2026-12-28T15:05:00-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "fecha": "2026-12",
+      "vigencia": "2026-12",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "unidad": "CLP",
+      "consultado": "2026-12-28T15:05:00-03:00"
+    }
+  ],
+  "intentos": [
+    {
+      "fuente": "DMC vía Diario Concepción",
+      "url": "https://www.diarioconcepcion.cl/ciudad/2026/12/25/clima-fin-de-semana-concepcion-biobio-dmc-senapred.html",
+      "resultado": "Pronóstico difundido el 25 para el 28."
+    },
+    {
+      "fuente": "Mega",
+      "url": "https://www.mega.cl/programas/mucho-gusto/mejores-momentos/224144-calor-intenso-santiago-ano-nuevo-pronostico-jaime-leyton.html",
+      "resultado": "Pronóstico consignado en la edición original."
+    },
+    {
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "resultado": "Pronóstico del 27 para el 28."
+    }
+  ],
+  "limitaciones": [
+    "Registro reconstruido a partir de los datos, fuentes y cierre del HTML íntegro del 28; no se volvieron a consultar pronósticos históricos ni se dispone de una bitácora completa de los intentos del turno original.",
+    "Control estructural y créditos; render integral y prueba audible no efectuados antes de publicar."
+  ],
+  "control": {
+    "diseno": "PANORAMA 3.0",
+    "articulos": 12,
+    "fotografias": 3,
+    "imagenes": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/United_Nations_Secretariat_Building%2C_Manhattan%2C_New_York_%282480503715%29.jpg/960px-United_Nations_Secretariat_Building%2C_Manhattan%2C_New_York_%282480503715%29.jpg",
+        "alt": "Sede de Naciones Unidas en Nueva York",
+        "credito": "Sede de Naciones Unidas en Nueva York · Archivo, no imagen del hecho · Ken Lund · 3 abril 1996 · recorte de visualización · Wikimedia Commons · CC BY-SA 2.0",
+        "origen": "https://commons.wikimedia.org/wiki/File:United_Nations_Secretariat_Building,_Manhattan,_New_York_(2480503715).jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "archivo": true
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Palaciotribunales.jpg/960px-Palaciotribunales.jpg",
+        "alt": "Palacio de los Tribunales de Justicia de Santiago",
+        "credito": "Palacio de los Tribunales de Justicia de Santiago · Archivo, no imagen del hecho · Alstradiaan · abril 2005 · recorte de visualización · Wikimedia Commons · CC BY-SA 3.0",
+        "origen": "https://commons.wikimedia.org/wiki/File:Palaciotribunales.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "archivo": true
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Asunci%C3%B3n%27s_Bay.jpg",
+        "alt": "Bahía de Asunción y río Paraguay",
+        "credito": "Bahía de Asunción y río Paraguay · Archivo, no imagen del hecho · Arthuro SantaCruz · 15 agosto 2011 · recorte de visualización · Wikimedia Commons · CC0 1.0",
+        "origen": "https://commons.wikimedia.org/wiki/File:Asunci%C3%B3n%27s_Bay.jpg",
+        "licencia": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "archivo": true
+      }
+    ],
+    "anclas_rotas": [],
+    "ids_duplicados": [],
+    "voz": "12/12 botones de noticia, panel y script canónico",
+    "visual": "Control estructural."
+  }
+}

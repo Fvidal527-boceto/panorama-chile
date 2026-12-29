@@ -1,0 +1,177 @@
+{
+  "fecha": "2026-12-29",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-29T09:49:50-03:00",
+  "recuperacion": {
+    "fecha": "2026-12-29T09:55:55-03:00",
+    "modalidad": "Edición adelantada",
+    "origen": "Borrador íntegro recuperado de objeto Git; no se modificó cierre informativo."
+  },
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "ciudad": "Santiago",
+      "min": 14,
+      "max": 32,
+      "condition": "Nubosidad parcial",
+      "condicion": "Nubosidad parcial",
+      "source": "Megatiempo · Jaime Leyton",
+      "fuente": "Megatiempo · Jaime Leyton",
+      "url": "https://www.megatiempo.cl/pronostico/15886-tiempo-en-santiago-martes-29-diciembre-1ab.html",
+      "nota": "Pronóstico del 28 a las 16:48 para el 29.",
+      "fecha": "2026-12-29",
+      "vigencia": "2026-12-29",
+      "period": "día completo, pronóstico",
+      "periodo": "día completo, pronóstico",
+      "unidad": "°C",
+      "consultado": "2026-12-29T09:49:50-03:00"
+    },
+    {
+      "city": "Concepción",
+      "ciudad": "Concepción",
+      "min": 13,
+      "max": 23,
+      "condition": "Parcialmente nublado",
+      "condicion": "Parcialmente nublado",
+      "source": "Weather Atlas",
+      "fuente": "Weather Atlas",
+      "url": "https://www.weather-atlas.com/es/chile/concepcion-el-tiempo-para-manana",
+      "nota": "Contraste: DMC vía Diario Concepción del 25 pronosticaba 13/22 despejado.",
+      "fecha": "2026-12-29",
+      "vigencia": "2026-12-29",
+      "period": "día completo, pronóstico",
+      "periodo": "día completo, pronóstico",
+      "unidad": "°C",
+      "consultado": "2026-12-29T09:49:50-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "ciudad": "Casablanca",
+      "min": 15,
+      "max": 28,
+      "condition": "Nubes y claros",
+      "condicion": "Nubes y claros",
+      "source": "Meteored",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.com.bo/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "nota": "Contraste: Eltiempoen.net 15/26 nuboso.",
+      "fecha": "2026-12-29",
+      "vigencia": "2026-12-29",
+      "period": "día completo, pronóstico",
+      "periodo": "día completo, pronóstico",
+      "unidad": "°C",
+      "consultado": "2026-12-29T09:49:50-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1019.27,
+      "display": "$1.019,27",
+      "fecha": "2026-12-29",
+      "vigencia": "2026-12-29",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio/-/detalle/distribucion-de-circulares-cartas-circulares-y-transcripciones-oficiales-6",
+      "unidad": "CLP",
+      "consultado": "2026-12-29T09:49:50-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41662.42,
+      "display": "$41.662,42",
+      "fecha": "2026-12-29",
+      "vigencia": "2026-12-29",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio/-/detalle/distribucion-de-circulares-cartas-circulares-y-transcripciones-oficiales-6",
+      "unidad": "CLP",
+      "consultado": "2026-12-29T09:49:50-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1087.22,
+      "display": "$1.087,22",
+      "fecha": "2026-12-29",
+      "vigencia": "2026-12-29",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio/-/detalle/distribucion-de-circulares-cartas-circulares-y-transcripciones-oficiales-6",
+      "unidad": "CLP",
+      "consultado": "2026-12-29T09:49:50-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "fecha": "2026-12",
+      "vigencia": "2026-12",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "unidad": "CLP",
+      "consultado": "2026-12-29T09:49:50-03:00"
+    }
+  ],
+  "intentos": [
+    {
+      "fuente": "DMC",
+      "url": "https://www.meteochile.gob.cl/",
+      "resultado": "Componente sin tabla visible."
+    },
+    {
+      "fuente": "Yr",
+      "url": "https://www.yr.no/",
+      "resultado": "Bloqueo robots.txt."
+    },
+    {
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "URL no accesible; se consultaron alternativas independientes."
+    }
+  ],
+  "limitaciones": [
+    "Edición adelantada a las 09:49; no simula disponibilidad vespertina habitual.",
+    "Matinal registrada en GitHub, cierre 06:57; acceso público no confirmado al cierre original.",
+    "DMC directo sin tabla; Yr bloqueado por robots; API Open-Meteo directa no accesible. Tres pronósticos alternativos vigentes.",
+    "Revisión estructural y fotografías visualizadas individualmente en la producción original; no se realizó render integral ni prueba audible.",
+    "La noticia de Brisas del Sol atribuye el fallo al medio regional; expediente oficial consultado no muestra sentencia.",
+    "Sección cultural incluye agenda vigente, no una inauguración de hoy."
+  ],
+  "control": {
+    "diseno": "PANORAMA 3.0",
+    "articulos": 13,
+    "fotografias": 3,
+    "imagenes": [
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Mapocho_river_en_Santiago.jpg/960px-Mapocho_river_en_Santiago.jpg",
+        "alt": "Río Mapocho en Santiago",
+        "credito": "Río Mapocho en Santiago · Archivo, no muestra los hechos actuales · Basilicofresco · 17 mayo 2025 · Wikimedia Commons · CC BY-SA 4.0. Recorte de visualización.",
+        "origen": "https://commons.wikimedia.org/wiki/File:Mapocho_river_en_Santiago.jpg",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "archivo": true
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Evening_in_Havana1.jpg/960px-Evening_in_Havana1.jpg",
+        "alt": "Vista de La Habana desde el Malecón",
+        "credito": "Vista de La Habana desde el Malecón · Archivo, no muestra los hechos actuales · kuhnmi · 25 abril 2018 · Wikimedia Commons · CC BY 2.0. Recorte de visualización.",
+        "origen": "https://commons.wikimedia.org/wiki/File:Evening_in_Havana1.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0/",
+        "archivo": true
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Pinacoteca_UdeC.jpg/330px-Pinacoteca_UdeC.jpg",
+        "alt": "Frontis de la Casa del Arte de la Universidad de Concepción",
+        "credito": "Frontis de la Casa del Arte de la Universidad de Concepción · Archivo, no muestra los hechos actuales · Tomás Jorquera · 7 abril 2006 · Wikimedia Commons · CC BY 2.0. Recorte de visualización.",
+        "origen": "https://commons.wikimedia.org/wiki/File:Pinacoteca_UdeC.jpg",
+        "licencia": "https://creativecommons.org/licenses/by/2.0/",
+        "archivo": true
+      }
+    ],
+    "anclas_rotas": [],
+    "ids_duplicados": [],
+    "voz": "13/13 botones de noticia, panel y script canónico",
+    "visual": "Control estructural."
+  }
+}
