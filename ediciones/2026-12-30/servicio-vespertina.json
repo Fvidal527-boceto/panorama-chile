@@ -1,0 +1,268 @@
+{
+  "fecha": "2026-12-30",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-30T14:57:03-03:00",
+  "recuperacion": {
+    "fecha": "2026-12-30T16:59:45-03:00",
+    "modalidad": "Recuperación tardía",
+    "origen": "HTML íntegro recuperado del objeto Git c64f4be74dabe42ce8ff298368575ea09d1b5d71; solo se añadió identificación de recuperación tardía, sin modificar el cierre informativo."
+  },
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "ciudad": "Santiago",
+      "min": 15,
+      "max": 34,
+      "condition": "Despejado",
+      "condicion": "Despejado",
+      "source": "Megatiempo · Jaime Leyton",
+      "fuente": "Megatiempo · Jaime Leyton",
+      "url": "https://www.megatiempo.cl/pronostico/15904-tiempo-en-santiago-miercoles-30-diciembre-1ab.html",
+      "nota": "Emitido 29 dic 14:30; contraste TVN 33–34°C.",
+      "fecha": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "period": "día completo, pronóstico",
+      "periodo": "día completo, pronóstico",
+      "unidad": "°C",
+      "consultado": "2026-12-30T14:57:03-03:00",
+      "intentos": [
+        {
+          "fuente": "DMC",
+          "url": "https://www.meteochile.gob.cl/",
+          "resultado": "Comprobación de navegador, sin tabla accesible"
+        },
+        {
+          "fuente": "Yr",
+          "url": "https://www.yr.no/",
+          "resultado": "Bloqueo robots.txt"
+        },
+        {
+          "fuente": "Open-Meteo Free API",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+          "resultado": "URL no accesible mediante consulta web; se consultaron alternativas independientes"
+        },
+        {
+          "fuente": "Megatiempo · Jaime Leyton",
+          "url": "https://www.megatiempo.cl/pronostico/15904-tiempo-en-santiago-miercoles-30-diciembre-1ab.html",
+          "resultado": "Pronóstico vigente para el 30 de diciembre"
+        }
+      ]
+    },
+    {
+      "city": "Concepción",
+      "ciudad": "Concepción",
+      "min": 13,
+      "max": 26,
+      "condition": "Despejado",
+      "condicion": "Despejado",
+      "source": "Weather2Travel / meteoblue",
+      "fuente": "Weather2Travel / meteoblue",
+      "url": "https://www.weather2travel.com/chile/concepcion/forecast/",
+      "nota": "Actualizado 29 dic 04:00 GMT, vigencia 30; contraste Timeanddate 80/52°F.",
+      "fecha": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "period": "día completo, pronóstico",
+      "periodo": "día completo, pronóstico",
+      "unidad": "°C",
+      "consultado": "2026-12-30T14:57:03-03:00",
+      "intentos": [
+        {
+          "fuente": "DMC",
+          "url": "https://www.meteochile.gob.cl/",
+          "resultado": "Comprobación de navegador, sin tabla accesible"
+        },
+        {
+          "fuente": "Yr",
+          "url": "https://www.yr.no/",
+          "resultado": "Bloqueo robots.txt"
+        },
+        {
+          "fuente": "Open-Meteo Free API",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+          "resultado": "URL no accesible mediante consulta web; se consultaron alternativas independientes"
+        },
+        {
+          "fuente": "Weather2Travel / meteoblue",
+          "url": "https://www.weather2travel.com/chile/concepcion/forecast/",
+          "resultado": "Pronóstico vigente para el 30 de diciembre"
+        }
+      ]
+    },
+    {
+      "city": "Casablanca",
+      "ciudad": "Casablanca",
+      "min": 15,
+      "max": 29,
+      "condition": "Soleado",
+      "condicion": "Soleado",
+      "source": "Meteored",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "nota": "Pronóstico del 27 con vigencia explícita 30; Eltiempoen.net del 29 estima 14/29.",
+      "fecha": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "period": "día completo, pronóstico",
+      "periodo": "día completo, pronóstico",
+      "unidad": "°C",
+      "consultado": "2026-12-30T14:57:03-03:00",
+      "intentos": [
+        {
+          "fuente": "DMC",
+          "url": "https://www.meteochile.gob.cl/",
+          "resultado": "Comprobación de navegador, sin tabla accesible"
+        },
+        {
+          "fuente": "Yr",
+          "url": "https://www.yr.no/",
+          "resultado": "Bloqueo robots.txt"
+        },
+        {
+          "fuente": "Open-Meteo Free API",
+          "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+          "resultado": "URL no accesible mediante consulta web; se consultaron alternativas independientes"
+        },
+        {
+          "fuente": "Meteored",
+          "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+          "resultado": "Pronóstico vigente para el 30 de diciembre"
+        }
+      ]
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1021.95,
+      "display": "$1.021,95",
+      "fecha": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "unidad": "CLP",
+      "consultado": "2026-12-30T14:57:03-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41670.46,
+      "display": "$41.670,46",
+      "fecha": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "unidad": "CLP",
+      "consultado": "2026-12-30T14:57:03-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1086.83,
+      "display": "$1.086,83",
+      "fecha": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "unidad": "CLP",
+      "consultado": "2026-12-30T14:57:03-03:00",
+      "contraste": "https://www.tesoreria.cl/ValorCambio/ValorMonedaCambio"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "fecha": "2026-12",
+      "vigencia": "2026-12",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "unidad": "CLP",
+      "consultado": "2026-12-30T14:57:03-03:00"
+    }
+  ],
+  "intentos": [
+    {
+      "fuente": "DMC",
+      "url": "https://www.meteochile.gob.cl/",
+      "resultado": "Comprobación de navegador, sin tabla accesible"
+    },
+    {
+      "fuente": "Yr",
+      "url": "https://www.yr.no/",
+      "resultado": "Bloqueo robots.txt"
+    },
+    {
+      "fuente": "Open-Meteo Free API",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "URL no accesible mediante consulta web; se consultaron alternativas independientes"
+    }
+  ],
+  "limitaciones": [
+    "Matinal del 30 verificada en repositorio; consulta pública directa no accesible al cierre original.",
+    "Fuentes meteorológicas alternativas con fecha explícita. DMC, Yr y API Open-Meteo no accesibles.",
+    "Fotografías individuales visualizadas; comprobación estructural de HTML; render integral y reproducción audible no comprobados.",
+    "Canje atribuido al Ministerio de Defensa ruso; no corroborado con fuente ucraniana directa.",
+    "Veredicto Kimün contrastado en dos medios; sentencia íntegra aún no consultada."
+  ],
+  "control": {
+    "diseno": "PANORAMA 3.0",
+    "articulos": 12,
+    "fotografias": 3,
+    "imagenes": [
+      {
+        "alt": "Puente sobre el Mapocho desde Patronato",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2017_Santiago_de_Chile_-_Puente_sobre_el_r%C3%ADo_Mapocho_desde_la_calle_Patronato.jpg/960px-2017_Santiago_de_Chile_-_Puente_sobre_el_r%C3%ADo_Mapocho_desde_la_calle_Patronato.jpg",
+        "origen": "https://commons.wikimedia.org/wiki/File:2017_Santiago_de_Chile_-_Puente_sobre_el_r%C3%ADo_Mapocho_desde_la_calle_Patronato.jpg",
+        "autor": "Felipe Restrepo Acosta",
+        "fecha": "5 julio 2017",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credito": "Puente sobre el Mapocho desde Patronato · Archivo · Felipe Restrepo Acosta · 5 julio 2017 · Wikimedia Commons · CC BY-SA 4.0",
+        "archivo": true,
+        "carga": "Visualizada individualmente"
+      },
+      {
+        "alt": "Costanera de Puerto Montt",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Costanera_de_Puerto_Montt.jpg/960px-Costanera_de_Puerto_Montt.jpg",
+        "origen": "https://commons.wikimedia.org/wiki/File:Costanera_de_Puerto_Montt.jpg",
+        "autor": "Manxuc",
+        "fecha": "15 febrero 2016",
+        "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credito": "Costanera de Puerto Montt · Archivo · Manxuc · 15 febrero 2016 · Wikimedia Commons · CC BY-SA 4.0",
+        "archivo": true,
+        "carga": "Visualizada individualmente"
+      },
+      {
+        "alt": "Vista aérea del Pentágono",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/The_Pentagon.JPG/960px-The_Pentagon.JPG",
+        "origen": "https://commons.wikimedia.org/wiki/File:The_Pentagon.JPG",
+        "autor": "Jonas Laurince",
+        "fecha": "9 junio 2010",
+        "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "credito": "Vista aérea del Pentágono · Archivo · Jonas Laurince · 9 junio 2010 · Wikimedia Commons · CC BY-SA 3.0",
+        "archivo": true,
+        "carga": "Visualizada individualmente"
+      }
+    ],
+    "anclas_rotas": [],
+    "ids_duplicados": [],
+    "voz": "12/12 botones y panel/script canónicos; no comprobación audible",
+    "visual": "Estructural; render integral pendiente",
+    "secciones": [
+      "portada",
+      "seguimiento",
+      "chile",
+      "regiones",
+      "latam",
+      "eeuu",
+      "europa",
+      "mundo",
+      "sociedad",
+      "deportes",
+      "editorial",
+      "manana"
+    ]
+  }
+}
