@@ -1,0 +1,155 @@
+{
+  "fecha": "2026-12-31",
+  "tipo": "matinal",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2026-12-31T06:58:42-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "ciudad": "Santiago",
+      "min": 16,
+      "max": 36,
+      "condition": "Despejado; calor extremo",
+      "condicion": "Despejado; calor extremo",
+      "source": "DMC vía Weather Chile",
+      "fuente": "DMC vía Weather Chile",
+      "url": "https://weatherchile.app/ciudad/stgoc",
+      "contraste": "https://www.megatiempo.cl/pronostico/15927-tiempo-en-santiago-jueves-31-diciembre-1ab.html",
+      "fecha": "2026-12-31",
+      "vigencia": "2026-12-31",
+      "period": "día completo, pronóstico",
+      "periodo": "día completo, pronóstico",
+      "unidad": "°C",
+      "consultado": "2026-12-31T06:58:42-03:00",
+      "emision": "2026-12-30T17:02:00-03:00"
+    },
+    {
+      "city": "Concepción",
+      "ciudad": "Concepción",
+      "min": 13,
+      "max": 25,
+      "condition": "Despejado",
+      "condicion": "Despejado",
+      "source": "DMC vía Weather Chile",
+      "fuente": "DMC vía Weather Chile",
+      "url": "https://weatherchile.app/ciudad/concepcion",
+      "contraste": null,
+      "fecha": "2026-12-31",
+      "vigencia": "2026-12-31",
+      "period": "día completo, pronóstico",
+      "periodo": "día completo, pronóstico",
+      "unidad": "°C",
+      "consultado": "2026-12-31T06:58:42-03:00",
+      "emision": "2026-12-30T16:44:00-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "ciudad": "Casablanca",
+      "min": 10,
+      "max": 32,
+      "condition": "Despejado; nubes desde la tarde",
+      "condicion": "Despejado; nubes desde la tarde",
+      "source": "DMC vía Weather Chile",
+      "fuente": "DMC vía Weather Chile",
+      "url": "https://weatherchile.app/ciudad/casablanca",
+      "contraste": "https://eltiempoen.net/chile/el-tiempo-en-casablanca",
+      "fecha": "2026-12-31",
+      "vigencia": "2026-12-31",
+      "period": "día completo, pronóstico",
+      "periodo": "día completo, pronóstico",
+      "unidad": "°C",
+      "consultado": "2026-12-31T06:58:42-03:00",
+      "emision": "2026-12-30T16:59:00-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1021.95,
+      "display": "$1.021,95",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fecha": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "unidad": "CLP",
+      "consultado": "2026-12-31T06:58:42-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41678.5,
+      "display": "$41.678,50",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm",
+      "fecha": "2026-12-31",
+      "vigencia": "2026-12-31",
+      "unidad": "CLP",
+      "consultado": "2026-12-31T06:58:42-03:00",
+      "reverificado": "2026-12-31T10:02:30-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1086.83,
+      "display": "$1.086,83",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fecha": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "unidad": "CLP",
+      "consultado": "2026-12-31T06:58:42-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 72802,
+      "display": "$72.802",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "fecha": "2026-12",
+      "vigencia": "2026-12",
+      "unidad": "CLP",
+      "consultado": "2026-12-31T06:58:42-03:00",
+      "reverificado": "2026-12-31T10:02:30-03:00"
+    }
+  ],
+  "intentos": [
+    {
+      "fuente": "DMC",
+      "url": "https://www.meteochile.gob.cl/",
+      "resultado": "Consulta directa mostró observaciones; pronóstico diario recuperado vía Weather Chile."
+    },
+    {
+      "fuente": "Yr",
+      "url": "https://www.yr.no/",
+      "resultado": "Acceso no disponible en consulta matinal; se recuperaron alternativas."
+    },
+    {
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "Acceso no disponible en consulta matinal; se recuperaron alternativas."
+    }
+  ],
+  "limitaciones": [
+    "Casablanca: tarjeta DMC para jueves 31; modelos alternativos discrepan (Eltiempoen.net 15/29; Weather Atlas 14/28).",
+    "Dólar y euro: último dato oficial registrado 30 de diciembre; UF y UTM cotejadas en SII durante recuperación.",
+    "No se realizó render integral ni prueba audible en esta recuperación."
+  ],
+  "control": {
+    "diseno": "3.0",
+    "articulos": 12,
+    "palabras": 2993,
+    "fotografias": 2,
+    "anclas_rotas": [],
+    "ids_duplicados": [],
+    "voz": "Panel y botones por artículo; control estructural",
+    "visual": "Control estructural; render pendiente",
+    "medios": [
+      "Santiago y la cordillera, 6 de septiembre de 2015. Archivo: no corresponde al episodio de calor actual. · Pablo García Saldaña · Wikimedia Commons · CC0 1.0 · versión reducida.",
+      "Puerto y bahía de Valparaíso, 24 de marzo de 2007. Fotografía de archivo. · Colin W · Wikimedia Commons · CC BY-SA 3.0 · versión reducida."
+    ],
+    "blob_recuperado": "2f15dbe5654cfc4e0c213d3c14758d1f29c508df"
+  },
+  "recuperacion": "2026-12-31T10:02:30-03:00"
+}
