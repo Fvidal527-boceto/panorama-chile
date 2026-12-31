@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T10:02:30-03:00",
+  "updated_at": "2026-12-31T15:04:00-03:00",
   "latest": {
     "matinal": {
       "fecha": "2026-12-31",
@@ -9,13 +9,19 @@
       "titulo": "Matinal · 31 de diciembre de 2026"
     },
     "vespertina": {
-      "fecha": "2026-12-30",
+      "fecha": "2026-12-31",
       "tipo": "vespertina",
-      "url": "ediciones/2026-12-30/vespertina.html",
-      "titulo": "Vespertina · 30 de diciembre de 2026"
+      "url": "ediciones/2026-12-31/vespertina.html",
+      "titulo": "Vespertina · 31 de diciembre de 2026"
     }
   },
   "archivo": [
+    {
+      "fecha": "2026-12-31",
+      "tipo": "vespertina",
+      "url": "ediciones/2026-12-31/vespertina.html",
+      "titulo": "Vespertina · 31 de diciembre de 2026"
+    },
     {
       "fecha": "2026-12-31",
       "tipo": "matinal",

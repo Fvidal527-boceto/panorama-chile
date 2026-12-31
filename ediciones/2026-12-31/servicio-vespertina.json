@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-31",
+  "tipo": "vespertina",
+  "consulted_at": "2026-12-31T15:04:00-03:00",
+  "timezone": "America/Santiago",
+  "weather": [
+    {
+      "city": "Santiago",
+      "min": 17,
+      "max": 37,
+      "condition": "Caluroso, nubes en aumento",
+      "url": "https://www.accuweather.com/es/cl/santiago/60449/weather-today/60449",
+      "raw_f": [
+        62,
+        99
+      ],
+      "provider": "AccuWeather",
+      "period": "2026-12-31",
+      "unit": "°C",
+      "method": "Fahrenheit convertido y redondeado; mínima nocturna según proveedor",
+      "verified": true
+    },
+    {
+      "city": "Concepción",
+      "min": 15,
+      "max": 26,
+      "condition": "Soleado, brisa por la tarde",
+      "url": "https://www.accuweather.com/es/cl/concepcion/57655/weather-forecast/57655",
+      "raw_f": [
+        59,
+        79
+      ],
+      "provider": "AccuWeather",
+      "period": "2026-12-31",
+      "unit": "°C",
+      "method": "Fahrenheit convertido y redondeado; mínima nocturna según proveedor",
+      "verified": true
+    },
+    {
+      "city": "Casablanca",
+      "min": 14,
+      "max": 33,
+      "condition": "Caluroso, mayormente nublado",
+      "url": "https://www.accuweather.com/en/cl/casablanca/61301/10-day-weather-forecast/61301",
+      "raw_f": [
+        58,
+        92
+      ],
+      "provider": "AccuWeather",
+      "period": "2026-12-31",
+      "unit": "°C",
+      "method": "Fahrenheit convertido y redondeado; mínima nocturna según proveedor",
+      "verified": true
+    }
+  ],
+  "weather_attempts": [
+    {
+      "provider": "DMC",
+      "url": "https://www.meteochile.gob.cl/",
+      "result": "comprobando navegador; sin serie por localidad"
+    },
+    {
+      "provider": "Yr",
+      "url": "https://www.yr.no/en/forecast/daily-table",
+      "result": "robots.txt bloquea consulta"
+    },
+    {
+      "provider": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.82,-33.32&longitude=-70.66,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "result": "URL inaccesible"
+    },
+    {
+      "provider": "AccuWeather",
+      "result": "pronósticos fechados para tres ciudades"
+    }
+  ],
+  "indicators": [
+    {
+      "label": "Dólar observado",
+      "value": 1021.95,
+      "display": "$1.021,95",
+      "date": "2026-12-30",
+      "source": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios"
+    },
+    {
+      "label": "UF",
+      "value": 41678.5,
+      "display": "$41.678,50",
+      "date": "2026-12-31",
+      "source": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2026.htm"
+    },
+    {
+      "label": "Euro",
+      "value": 1086.83,
+      "display": "$1.086,83",
+      "date": "2026-12-30",
+      "source": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios"
+    },
+    {
+      "label": "UTM",
+      "value": 72802,
+      "display": "$72.802",
+      "date": "2026-12",
+      "source": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm"
+    }
+  ],
+  "stage2": {
+    "version": "3.0",
+    "articles": 12,
+    "photos": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Rio_Mapocho.jpg/960px-Rio_Mapocho.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Rio_Mapocho.jpg",
+        "credit": "Yupanasimi · 12 mayo 2010",
+        "license": "CC BY-SA 4.0",
+        "file_checked": true
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/GAM_f01.jpg/960px-GAM_f01.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:GAM_f01.jpg",
+        "credit": "Rodrigo Fernández · 2 noviembre 2016",
+        "license": "CC BY-SA 4.0",
+        "file_checked": true
+      }
+    ],
+    "checks": [
+      "Portada 4 titulares OK",
+      "Foto principal OK",
+      "Una foto interior acreditada; diversidad inferior al estándar de referencia",
+      "Créditos OK",
+      "Composición fluida CSS canónico OK",
+      "Blancos: control estructural, visual pendiente",
+      "Legibilidad CSS canónico OK",
+      "Identidad y servicio OK",
+      "Integridad y voz por noticia OK",
+      "Inspección visual integral y audio no disponibles"
+    ],
+    "matinal_public": "no verificable",
+    "warnings": [
+      "Comparación con matinal registrada",
+      "Revisión estática",
+      "Dos fotos, menor diversidad visual"
+    ]
+  }
+}
