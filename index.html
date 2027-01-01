@@ -14,7 +14,9 @@
 (function(){
 'use strict';
 const $=id=>document.getElementById(id);
-let selected=false,activeURL=null,activeRevision=null;
+let selected=false,manualSelection=false,activeURL=null,activeRevision=null,activeType=null,activeDate=null,lastLatestKey=null;
+const wanted=new URLSearchParams(location.search).get('edicion');
+function readerInView(){const r=$('reader').getBoundingClientRect();return r.bottom>0&&r.top<(document.documentElement.clientHeight||0);}
 function revisionURL(url,revision){
   const u=new URL(url,document.baseURI);
   if(typeof revision==='string'&&Number.isFinite(Date.parse(revision)))u.searchParams.set('rev',revision);
@@ -32,10 +34,10 @@ function edition(item,type){
   const url=safeURL('ediciones/'+item.fecha+'/'+type+'.html');
   return url?{...item,tipo:type,url}:null;
 }
-function read(item,scroll){
+function read(item,scroll,manual=false){
   if(!item||!safeURL(item.url))return;
-  selected=true;
-  activeURL=item.url;activeRevision=item.revision||null;
+  selected=true;manualSelection=manual;
+  activeURL=item.url;activeRevision=item.revision||null;activeType=item.tipo;activeDate=item.fecha;
   const source=revisionURL(item.url,activeRevision);
   $('reader').src=source;
   $('direct').href=source;
@@ -56,27 +58,35 @@ async function refresh(){
     for(const [item,meta,btn,type] of [[m,'matmeta','matbtn','matinal'],[v,'vesmeta','vesbtn','vespertina']]){
       $(meta).textContent=item?.titulo||'La próxima edición se mostrará cuando esté publicada';
       $(btn).disabled=!item;$(btn).textContent=item?'Leer edición '+type:'Próximamente';
-      $(btn).onclick=()=>read(item,true);
+      $(btn).onclick=()=>read(item,true,true);
     }
     const archive=d.archivo.map(x=>edition({...x,revision:d.updated_at},x.tipo)).filter(Boolean).sort((a,b)=>b.fecha.localeCompare(a.fecha)||(a.tipo===b.tipo?0:a.tipo==='vespertina'?-1:1));
     $('archive').replaceChildren();
     const seen=new Set();
     for(const item of archive){if(seen.has(item.url))continue;seen.add(item.url);
       const li=document.createElement('li'),a=document.createElement('a');a.href=item.url;a.textContent=item.titulo||item.fecha;
-      a.onclick=e=>{if(e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();read(item,true);};
+      a.onclick=e=>{if(e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();read(item,true,true);};
       li.appendChild(a);$('archive').appendChild(li);
     }
-    if(!selected){const wanted=new URLSearchParams(location.search).get('edicion');
-      const candidates=[m,v].filter(Boolean).sort((a,b)=>b.fecha.localeCompare(a.fecha)||(a.tipo==='vespertina'?-1:1));
-      read((wanted==='matinal'?m:wanted==='vespertina'?v:null)||candidates[0],false);
+    const candidates=[m,v].filter(Boolean).sort((a,b)=>b.fecha.localeCompare(a.fecha)||(a.tipo==='vespertina'?-1:1));
+    const preferred=(wanted==='matinal'?m:wanted==='vespertina'?v:null)||candidates[0];
+    const latestKey=candidates.map(item=>item.url).join('|');
+    const editionsChanged=lastLatestKey!==null&&lastLatestKey!==latestKey;
+    if(!selected||(!manualSelection&&preferred.url!==activeURL&&!readerInView())){
+      read(preferred,false);
     }
+    lastLatestKey=latestKey;
     const date=new Date(d.updated_at);
     $('update').textContent=Number.isNaN(date.getTime())?'Ediciones disponibles':'Última actualización: '+new Intl.DateTimeFormat('es-CL',{dateStyle:'long',timeStyle:'short',timeZone:'America/Santiago'}).format(date)+' · Santiago';
-    const changed=[m,v,...archive].find(item=>item&&item.url===activeURL&&item.revision!==activeRevision);
-    $('publication-status').textContent=changed?'Hay una actualización de esta edición. Vuelve a seleccionarla para cargarla; tu lectura actual se mantiene.':'';
+    const sameTurn=activeType==='matinal'?m:v;
+    const newerSameTurn=sameTurn&&sameTurn.fecha>activeDate?sameTurn:null;
+    const newerGlobal=candidates[0]&&(candidates[0].fecha>activeDate||(candidates[0].fecha===activeDate&&activeType==='matinal'&&candidates[0].tipo==='vespertina'))?candidates[0]:null;
+    const pending=(wanted==='matinal'||wanted==='vespertina')&&!manualSelection?newerSameTurn:(newerSameTurn||newerGlobal);
+    const changed=!editionsChanged&&[m,v,...archive].find(item=>item&&item.url===activeURL&&item.revision!==activeRevision);
+    $('publication-status').textContent=pending?'Nueva edición disponible: '+(pending.titulo||pending.tipo+' · '+pending.fecha)+'. Selecciona «Leer edición '+pending.tipo+'» para abrirla; tu lectura actual se mantiene.':changed?'Hay una actualización del índice. Vuelve a seleccionar esta edición si deseas cargar su versión disponible; tu lectura actual se mantiene.':'';
   }catch{
     $('publication-status').textContent='No pudimos actualizar el listado. Puedes leer la edición ya cargada o volver a intentar más tarde.';
-    if(!selected)$('matbtn').onclick=()=>read({url:new URL('ediciones/2026-10-24/matinal.html',document.baseURI).href,tipo:'matinal',fecha:'2026-10-24',titulo:'Matinal · 24 de octubre de 2026'},true);
+    if(!selected)$('matbtn').onclick=()=>read({url:new URL('ediciones/2026-10-24/matinal.html',document.baseURI).href,tipo:'matinal',fecha:'2026-10-24',titulo:'Matinal · 24 de octubre de 2026'},true,true);
   }
 }
 refresh();
