@@ -1,0 +1,159 @@
+{
+  "fecha": "2027-01-01",
+  "tipo": "matinal",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2027-01-01T07:02:20-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "ciudad": "Santiago",
+      "min": 17,
+      "max": 33,
+      "condition": "Nubosidad matinal, calor y viento",
+      "condicion": "Nubosidad matinal, calor y viento",
+      "source": "Megatiempo",
+      "fuente": "Megatiempo",
+      "url": "https://www.megatiempo.cl/pronostico/15946-tiempo-santiago-proximos-dias-enero-2027-1ab.html",
+      "fecha": "2027-01-01",
+      "vigencia": "2027-01-01",
+      "period": "día completo, pronóstico",
+      "periodo": "día completo, pronóstico",
+      "unidad": "°C",
+      "consultado": "2027-01-01T07:02:20-03:00"
+    },
+    {
+      "city": "Concepción",
+      "ciudad": "Concepción",
+      "min": 14,
+      "max": 24,
+      "condition": "Sol, nubes y niebla nocturna",
+      "condicion": "Sol, nubes y niebla nocturna",
+      "source": "Meteored",
+      "fuente": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "fecha": "2027-01-01",
+      "vigencia": "2027-01-01",
+      "period": "día completo, pronóstico",
+      "periodo": "día completo, pronóstico",
+      "unidad": "°C",
+      "consultado": "2027-01-01T07:02:20-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "ciudad": "Casablanca",
+      "min": 16,
+      "max": 29,
+      "condition": "Despejado tras nubosidad inicial",
+      "condicion": "Despejado tras nubosidad inicial",
+      "source": "MundoChileno",
+      "fuente": "MundoChileno",
+      "url": "https://www.mundochileno.com/casablanca/clima",
+      "fecha": "2027-01-01",
+      "vigencia": "2027-01-01",
+      "period": "resto del día; no mínima diaria",
+      "periodo": "resto del día; no mínima diaria",
+      "unidad": "°C",
+      "consultado": "2027-01-01T07:02:20-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1021.95,
+      "display": "$1.021,95",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fecha": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "unidad": "CLP",
+      "consultado": "2027-01-01T07:02:20-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41686.55,
+      "display": "$41.686,55",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2027.htm",
+      "fecha": "2027-01-01",
+      "vigencia": "2027-01-01",
+      "unidad": "CLP",
+      "consultado": "2027-01-01T07:02:20-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1086.83,
+      "display": "$1.086,83",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fecha": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "unidad": "CLP",
+      "consultado": "2027-01-01T07:02:20-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 73239,
+      "display": "$73.239",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2027.htm",
+      "fecha": "2027-01",
+      "vigencia": "2027-01",
+      "unidad": "CLP",
+      "consultado": "2027-01-01T07:02:20-03:00"
+    }
+  ],
+  "intentos": [
+    {
+      "fuente": "DMC",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/datosEstacionesPronostico",
+      "resultado": "Observaciones, no pronóstico"
+    },
+    {
+      "fuente": "Weather Chile",
+      "url": "https://weatherchile.app/ciudad/stgoc",
+      "resultado": "Tarjetas anteriores"
+    },
+    {
+      "fuente": "Yr",
+      "url": "https://www.yr.no/en/forecast/daily-table/2-3871336/Chile/Santiago%20Metropolitan/Santiago",
+      "resultado": "No accesible"
+    },
+    {
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "No accesible"
+    },
+    {
+      "fuente": "Meteored Casablanca",
+      "url": "https://www.meteored.cl/casablanca-1-519951.html",
+      "resultado": "Ubicación o temperaturas inconsistentes; descartado"
+    }
+  ],
+  "limitaciones": [
+    "Casablanca: extremos previstos para el resto del día; no mínima diaria.",
+    "Dólar y euro: último dato oficial comprobado del 30 de diciembre.",
+    "Evidencia reconstruida a partir de la consulta matinal registrada y el HTML recuperado; no se volvió a consultar las fuentes ni se modificó el cierre.",
+    "Dos fotografías documentales de archivo; no se completó render integral ni prueba audible."
+  ],
+  "control": {
+    "diseno": "3.0",
+    "articulos": 12,
+    "palabras": 2272,
+    "parrafos": 104,
+    "fotografias": 2,
+    "anclas_rotas": [],
+    "ids_duplicados": [],
+    "voz": "Panel y botones por artículo; control estructural",
+    "visual": "Render y prueba audible pendientes",
+    "medios": [
+      "Palacio de La Moneda, 24 de agosto de 2026. Archivo; matiasvillacura, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Vista_al_Palacio_de_La_Moneda_(Agosto_-_2026).jpg",
+      "Eje monumental de Brasilia y Congreso Nacional, 2 de enero de 2023. Archivo; Sintegrity, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bras%C3%ADlia_-_Congresso_nacional.jpg"
+    ],
+    "blob_recuperado": "4b23d3f1914e42b9dec82f85a0dfa6a60103667f"
+  },
+  "recuperacion": "2027-01-01T09:26:22-03:00"
+}
