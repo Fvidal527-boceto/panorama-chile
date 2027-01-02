@@ -1,0 +1,441 @@
+{
+  "fecha": "2027-01-02",
+  "date": "2027-01-02",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "timezone": "America/Santiago",
+  "consulta": "2027-01-02T10:48:40-03:00",
+  "consulted_at": "2027-01-02T10:48:40-03:00",
+  "cierre": "2027-01-02T10:51:00-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "min": 17,
+      "max": 30,
+      "condition": "Soleado",
+      "source": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "period": "Día completo, pronóstico",
+      "evidence": "Hoy 2 Ene, soleado 30° / 17°",
+      "ciudad": "Santiago",
+      "condicion": "Soleado",
+      "provider": "Meteored",
+      "fuente": "Meteored",
+      "fecha": "2027-01-02",
+      "vigencia": "2027-01-02",
+      "periodo": "Día completo, pronóstico",
+      "unit": "°C",
+      "unidad": "°C",
+      "verified": true,
+      "consultado": "2027-01-02T10:48:40-03:00"
+    },
+    {
+      "city": "Concepción",
+      "min": 15,
+      "max": 22,
+      "condition": "Parcialmente nuboso",
+      "source": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "period": "Día completo, pronóstico",
+      "evidence": "Hoy 2 Ene, parcialmente nuboso 22° / 15°",
+      "ciudad": "Concepción",
+      "condicion": "Parcialmente nuboso",
+      "provider": "Meteored",
+      "fuente": "Meteored",
+      "fecha": "2027-01-02",
+      "vigencia": "2027-01-02",
+      "periodo": "Día completo, pronóstico",
+      "unit": "°C",
+      "unidad": "°C",
+      "verified": true,
+      "consultado": "2027-01-02T10:48:40-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "min": 14,
+      "max": 29,
+      "condition": "Despejado",
+      "source": "Tiempo.es",
+      "url": "https://www.tiempo.es/el-tiempo/para-7-dias/chile-casablanca-cl3896410.html",
+      "period": "2 ene. y noche del 2 al 3, pronóstico",
+      "evidence": "Sábado 02 de enero 2027: 29°C máxima; noche 23:00–05:00 14°C mínima",
+      "ciudad": "Casablanca",
+      "condicion": "Despejado",
+      "provider": "Tiempo.es",
+      "fuente": "Tiempo.es",
+      "fecha": "2027-01-02",
+      "vigencia": "2027-01-02",
+      "periodo": "2 ene. y noche del 2 al 3, pronóstico",
+      "unit": "°C",
+      "unidad": "°C",
+      "verified": true,
+      "consultado": "2027-01-02T10:48:40-03:00"
+    }
+  ],
+  "weather": [
+    {
+      "city": "Santiago",
+      "min": 17,
+      "max": 30,
+      "condition": "Soleado",
+      "source": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Santiago%2Bde%2BChile-America%2BSur-Chile-Region%2BMetropolitana%2Bde%2BSantiago-SCEL-1-18578.html",
+      "period": "Día completo, pronóstico",
+      "evidence": "Hoy 2 Ene, soleado 30° / 17°",
+      "ciudad": "Santiago",
+      "condicion": "Soleado",
+      "provider": "Meteored",
+      "fuente": "Meteored",
+      "fecha": "2027-01-02",
+      "vigencia": "2027-01-02",
+      "periodo": "Día completo, pronóstico",
+      "unit": "°C",
+      "unidad": "°C",
+      "verified": true,
+      "consultado": "2027-01-02T10:48:40-03:00"
+    },
+    {
+      "city": "Concepción",
+      "min": 15,
+      "max": 22,
+      "condition": "Parcialmente nuboso",
+      "source": "Meteored",
+      "url": "https://www.meteored.cl/tiempo-en_Concepcion-America%2BSur-Chile-Biobio-SCIE-1-18576.html",
+      "period": "Día completo, pronóstico",
+      "evidence": "Hoy 2 Ene, parcialmente nuboso 22° / 15°",
+      "ciudad": "Concepción",
+      "condicion": "Parcialmente nuboso",
+      "provider": "Meteored",
+      "fuente": "Meteored",
+      "fecha": "2027-01-02",
+      "vigencia": "2027-01-02",
+      "periodo": "Día completo, pronóstico",
+      "unit": "°C",
+      "unidad": "°C",
+      "verified": true,
+      "consultado": "2027-01-02T10:48:40-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "min": 14,
+      "max": 29,
+      "condition": "Despejado",
+      "source": "Tiempo.es",
+      "url": "https://www.tiempo.es/el-tiempo/para-7-dias/chile-casablanca-cl3896410.html",
+      "period": "2 ene. y noche del 2 al 3, pronóstico",
+      "evidence": "Sábado 02 de enero 2027: 29°C máxima; noche 23:00–05:00 14°C mínima",
+      "ciudad": "Casablanca",
+      "condicion": "Despejado",
+      "provider": "Tiempo.es",
+      "fuente": "Tiempo.es",
+      "fecha": "2027-01-02",
+      "vigencia": "2027-01-02",
+      "periodo": "2 ene. y noche del 2 al 3, pronóstico",
+      "unit": "°C",
+      "unidad": "°C",
+      "verified": true,
+      "consultado": "2027-01-02T10:48:40-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "label": "Dólar observado",
+      "value": 1021.95,
+      "display": "$1.021,95",
+      "date": "2026-12-30",
+      "source": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "displayDate": "30 dic. (último hábil)",
+      "nombre": "Dólar observado",
+      "valor": 1021.95,
+      "fuente": "Banco Central",
+      "fecha": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "unidad": "CLP",
+      "consultado": "2027-01-02T10:48:40-03:00"
+    },
+    {
+      "label": "UF",
+      "value": 41694.59,
+      "display": "$41.694,59",
+      "date": "2027-01-02",
+      "source": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2027.htm",
+      "displayDate": "2 ene.",
+      "nombre": "UF",
+      "valor": 41694.59,
+      "fuente": "SII",
+      "fecha": "2027-01-02",
+      "vigencia": "2027-01-02",
+      "unidad": "CLP",
+      "consultado": "2027-01-02T10:48:40-03:00"
+    },
+    {
+      "label": "Euro",
+      "value": 1086.83,
+      "display": "$1.086,83",
+      "date": "2026-12-30",
+      "source": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio?_afrLoop=3014244997735764&_afrWindowId=null&_afrWindowMode=0",
+      "displayDate": "30 dic. (último hábil)",
+      "nombre": "Euro",
+      "valor": 1086.83,
+      "fuente": "Banco Central",
+      "fecha": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "unidad": "CLP",
+      "consultado": "2027-01-02T10:48:40-03:00"
+    },
+    {
+      "label": "UTM",
+      "value": 73239,
+      "display": "$73.239",
+      "date": "2027-01",
+      "source": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2027.htm",
+      "displayDate": "enero 2027",
+      "nombre": "UTM",
+      "valor": 73239,
+      "fuente": "SII",
+      "fecha": "2027-01",
+      "vigencia": "2027-01",
+      "unidad": "CLP",
+      "consultado": "2027-01-02T10:48:40-03:00"
+    }
+  ],
+  "indicators": [
+    {
+      "label": "Dólar observado",
+      "value": 1021.95,
+      "display": "$1.021,95",
+      "date": "2026-12-30",
+      "source": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "displayDate": "30 dic. (último hábil)",
+      "nombre": "Dólar observado",
+      "valor": 1021.95,
+      "fuente": "Banco Central",
+      "fecha": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "unidad": "CLP",
+      "consultado": "2027-01-02T10:48:40-03:00"
+    },
+    {
+      "label": "UF",
+      "value": 41694.59,
+      "display": "$41.694,59",
+      "date": "2027-01-02",
+      "source": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2027.htm",
+      "displayDate": "2 ene.",
+      "nombre": "UF",
+      "valor": 41694.59,
+      "fuente": "SII",
+      "fecha": "2027-01-02",
+      "vigencia": "2027-01-02",
+      "unidad": "CLP",
+      "consultado": "2027-01-02T10:48:40-03:00"
+    },
+    {
+      "label": "Euro",
+      "value": 1086.83,
+      "display": "$1.086,83",
+      "date": "2026-12-30",
+      "source": "Banco Central",
+      "url": "https://www.bcentral.cl/inicio?_afrLoop=3014244997735764&_afrWindowId=null&_afrWindowMode=0",
+      "displayDate": "30 dic. (último hábil)",
+      "nombre": "Euro",
+      "valor": 1086.83,
+      "fuente": "Banco Central",
+      "fecha": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "unidad": "CLP",
+      "consultado": "2027-01-02T10:48:40-03:00"
+    },
+    {
+      "label": "UTM",
+      "value": 73239,
+      "display": "$73.239",
+      "date": "2027-01",
+      "source": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2027.htm",
+      "displayDate": "enero 2027",
+      "nombre": "UTM",
+      "valor": 73239,
+      "fuente": "SII",
+      "fecha": "2027-01",
+      "vigencia": "2027-01",
+      "unidad": "CLP",
+      "consultado": "2027-01-02T10:48:40-03:00"
+    }
+  ],
+  "intentos": [
+    {
+      "fuente": "DMC Santiago",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330020",
+      "resultado": "Meteograma vigente localizado, sin extremos diarios comprobados en resultado"
+    },
+    {
+      "fuente": "DMC Concepción",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/360019",
+      "resultado": "Meteograma vigente localizado; se eligió pronóstico diario explícito"
+    },
+    {
+      "fuente": "DMC Casablanca",
+      "url": "https://climatologia.meteochile.gob.cl/publicaciones/boletinAgroclimatico/boletinAgroclimatico202610.pdf",
+      "resultado": "No se localizó un pronóstico diario fechado de la ciudad"
+    },
+    {
+      "fuente": "Yr",
+      "url": "https://www.yr.no/en/forecast/daily-table/2-3896410/Chile/Valpara%C3%ADso/Casablanca",
+      "resultado": "Consulta de búsqueda bloqueada por robots.txt"
+    },
+    {
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "URL no accesible por herramienta web"
+    },
+    {
+      "fuente": "Megatiempo",
+      "url": "https://www.megatiempo.cl/pronostico/15946-tiempo-santiago-proximos-dias-enero-2027-1ab.html",
+      "resultado": "Pronóstico 2 ene. fechado 31 dic.: 15°/32°; preferido Meteored actualizado hoy"
+    },
+    {
+      "fuente": "Weather Atlas",
+      "url": "https://www.weather-atlas.com/es/chile/concepcion",
+      "resultado": "Pronóstico 2 ene. 15°/21°; preferido Meteored para consistencia de fuente y actualización"
+    },
+    {
+      "fuente": "Meteored Casablanca",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "resultado": "Captura de 27 dic. con proyección 2 ene.; preferido Tiempo.es del día"
+    },
+    {
+      "fuente": "Tiempo.es",
+      "url": "https://www.tiempo.es/el-tiempo/para-7-dias/chile-casablanca-cl3896410.html",
+      "resultado": "2 ene., máxima y mínima nocturna explícitas"
+    }
+  ],
+  "weather_attempts": [
+    {
+      "fuente": "DMC Santiago",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/330020",
+      "resultado": "Meteograma vigente localizado, sin extremos diarios comprobados en resultado"
+    },
+    {
+      "fuente": "DMC Concepción",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/graficoMeteogramaEstacion/360019",
+      "resultado": "Meteograma vigente localizado; se eligió pronóstico diario explícito"
+    },
+    {
+      "fuente": "DMC Casablanca",
+      "url": "https://climatologia.meteochile.gob.cl/publicaciones/boletinAgroclimatico/boletinAgroclimatico202610.pdf",
+      "resultado": "No se localizó un pronóstico diario fechado de la ciudad"
+    },
+    {
+      "fuente": "Yr",
+      "url": "https://www.yr.no/en/forecast/daily-table/2-3896410/Chile/Valpara%C3%ADso/Casablanca",
+      "resultado": "Consulta de búsqueda bloqueada por robots.txt"
+    },
+    {
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "URL no accesible por herramienta web"
+    },
+    {
+      "fuente": "Megatiempo",
+      "url": "https://www.megatiempo.cl/pronostico/15946-tiempo-santiago-proximos-dias-enero-2027-1ab.html",
+      "resultado": "Pronóstico 2 ene. fechado 31 dic.: 15°/32°; preferido Meteored actualizado hoy"
+    },
+    {
+      "fuente": "Weather Atlas",
+      "url": "https://www.weather-atlas.com/es/chile/concepcion",
+      "resultado": "Pronóstico 2 ene. 15°/21°; preferido Meteored para consistencia de fuente y actualización"
+    },
+    {
+      "fuente": "Meteored Casablanca",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "resultado": "Captura de 27 dic. con proyección 2 ene.; preferido Tiempo.es del día"
+    },
+    {
+      "fuente": "Tiempo.es",
+      "url": "https://www.tiempo.es/el-tiempo/para-7-dias/chile-casablanca-cl3896410.html",
+      "resultado": "2 ene., máxima y mínima nocturna explícitas"
+    }
+  ],
+  "limitaciones": [
+    "Casablanca: mínima del período nocturno 23:00–05:00 de acuerdo con Tiempo.es; no se presenta como mínima observada.",
+    "Dólar y euro: vigencia 30 dic. confirmada en la consulta del Banco Central del 2 ene.; no se incluye el dólar del 4 ene. anunciado.",
+    "Matinal de hoy recuperada concurrentemente a las 10:48 CLST; se actualizó comparación y se sustituyeron tres notas repetidas.",
+    "Render local no completado: Chromium instalado como lanzador, sin binario /usr/lib/chromium/chromium. Se verificó estructura, fuentes, enlaces, créditos y lector por noticia; inspección multimedia y prueba audible pendientes."
+  ],
+  "control": {
+    "diseno": "3.0",
+    "articulos": 14,
+    "palabras": 2573,
+    "fotografias": 5,
+    "anclas_rotas": [],
+    "ids_duplicados": [],
+    "voz": "CSS y script canónicos íntegros; panel y todos los botones comprobados por análisis de HTML; audio no probado.",
+    "visual": "CSS 3.0 canónico íntegro; control estático completado; Chromium local no logró iniciarse. Revisión pública posterior.",
+    "medios": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Tehran_Skyline.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Tehran_Skyline.jpg/960px-Tehran_Skyline.jpg",
+        "credit": "Hamed Saber",
+        "date": "12 junio 2006",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "archivo": true,
+        "ficha_verificada": true,
+        "carga": "pendiente verificación pública"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Havana_DSC01711_(37621328844).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Skyline_of_Havana_DSC01711_(37621328844).jpg/960px-Skyline_of_Havana_DSC01711_(37621328844).jpg",
+        "credit": "Elizabeth K. Joseph",
+        "date": "6 noviembre 2017",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "archivo": true,
+        "ficha_verificada": true,
+        "carga": "pendiente verificación pública"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Snowland%2C_kashmir.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Snowland%2C_kashmir.jpg/960px-Snowland%2C_kashmir.jpg",
+        "credit": "Rhythemvatsa",
+        "date": "11 enero 2014",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "archivo": true,
+        "ficha_verificada": true,
+        "carga": "pendiente verificación pública"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Artemis_III_Crew.webp",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Artemis_III_Crew.webp/960px-Artemis_III_Crew.webp",
+        "credit": "NASA / Bill Stafford",
+        "date": "9 junio 2026",
+        "license": "Dominio público (EE.UU.)",
+        "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "archivo": true,
+        "ficha_verificada": true,
+        "carga": "pendiente verificación pública"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:EFE_CM-112_Juan_Pablo_II_-_Concepci%C3%B3n.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/EFE_CM-112_Juan_Pablo_II_-_Concepci%C3%B3n.jpg/960px-EFE_CM-112_Juan_Pablo_II_-_Concepci%C3%B3n.jpg",
+        "credit": "Kabelleger / David Gubler",
+        "date": "24 julio 2019",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "archivo": true,
+        "ficha_verificada": true,
+        "carga": "pendiente verificación pública"
+      }
+    ],
+    "matinal": "2027-01-02 · cierre 07:00 CLST · recuperada en GitHub 10:48; alias SHA 9a94cc5c5aa307be4d13265a12d7192a4eefdc85",
+    "comparacion": "Actualizada con la matinal recuperada concurrentemente. Se sustituyeron los duplicados de cobre, Codelco y Andacollo; nueva reacción y diplomacia de Irán; complemento no presentado como novedad para Mapocho."
+  }
+}
