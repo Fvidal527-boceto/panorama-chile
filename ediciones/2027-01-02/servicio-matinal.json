@@ -1,0 +1,164 @@
+{
+  "fecha": "2027-01-02",
+  "tipo": "matinal",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2027-01-02T07:00:00-03:00",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "ciudad": "Santiago",
+      "min": 18,
+      "max": 29,
+      "condition": "Nubes dispersas",
+      "condicion": "Nubes dispersas",
+      "source": "Weather2Travel / meteoblue",
+      "fuente": "Weather2Travel / meteoblue",
+      "url": "https://www.weather2travel.com/chile/santiago/forecast/",
+      "emision": "2 ene. 04:00 GMT",
+      "fecha": "2027-01-02",
+      "vigencia": "2027-01-02",
+      "period": "día completo, pronóstico",
+      "periodo": "día completo, pronóstico",
+      "unidad": "°C",
+      "consultado": "2027-01-02T07:00:00-03:00"
+    },
+    {
+      "city": "Concepción",
+      "ciudad": "Concepción",
+      "min": 16,
+      "max": 21,
+      "condition": "Nubosidad variable",
+      "condicion": "Nubosidad variable",
+      "source": "Weather2Travel / meteoblue",
+      "fuente": "Weather2Travel / meteoblue",
+      "url": "https://www.weather2travel.com/chile/concepcion/forecast/",
+      "emision": "1 ene. 04:00 GMT",
+      "fecha": "2027-01-02",
+      "vigencia": "2027-01-02",
+      "period": "día completo, pronóstico",
+      "periodo": "día completo, pronóstico",
+      "unidad": "°C",
+      "consultado": "2027-01-02T07:00:00-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "ciudad": "Casablanca",
+      "min": 15,
+      "max": 25,
+      "condition": "Poco nuboso",
+      "condicion": "Poco nuboso",
+      "source": "ElTiempoEn",
+      "fuente": "ElTiempoEn",
+      "url": "https://eltiempoen.net/chile/el-tiempo-en-casablanca",
+      "emision": "1 ene. 13:40 CLST",
+      "fecha": "2027-01-02",
+      "vigencia": "2027-01-02",
+      "period": "día completo, pronóstico",
+      "periodo": "día completo, pronóstico",
+      "unidad": "°C",
+      "consultado": "2027-01-02T07:00:00-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1021.95,
+      "display": "$1.021,95",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fecha": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "unidad": "CLP",
+      "consultado": "2027-01-02T07:00:00-03:00"
+    },
+    {
+      "nombre": "UF",
+      "valor": 41694.59,
+      "display": "$41.694,59",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2027.htm",
+      "fecha": "2027-01-02",
+      "vigencia": "2027-01-02",
+      "unidad": "CLP",
+      "consultado": "2027-01-02T07:00:00-03:00"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1086.83,
+      "display": "$1.086,83",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fecha": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "unidad": "CLP",
+      "consultado": "2027-01-02T07:00:00-03:00"
+    },
+    {
+      "nombre": "UTM",
+      "valor": 73239,
+      "display": "$73.239",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2027.htm",
+      "fecha": "2027-01",
+      "vigencia": "2027-01",
+      "unidad": "CLP",
+      "consultado": "2027-01-02T07:00:00-03:00"
+    }
+  ],
+  "intentos": [
+    {
+      "fuente": "DMC",
+      "url": "https://climatologia.meteochile.gob.cl/application/diarioe/datosEstacionesPronostico",
+      "resultado": "Búsqueda sin pronóstico completo"
+    },
+    {
+      "fuente": "Yr",
+      "url": "https://www.yr.no/",
+      "resultado": "Acceso bloqueado por robots.txt"
+    },
+    {
+      "fuente": "Open-Meteo",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=-33.45,-36.83,-33.32&longitude=-70.67,-73.05,-71.41&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=America%2FSantiago&forecast_days=1",
+      "resultado": "No accesible mediante búsqueda"
+    },
+    {
+      "fuente": "Weather2Travel / ElTiempoEn",
+      "resultado": "Pronósticos fechados para las tres ciudades, enlaces específicos arriba"
+    }
+  ],
+  "limitaciones": [
+    "Evidencia reconstruida del HTML recuperado y el registro de la consulta matinal; no se volvieron a consultar las fuentes ni se alteró el cierre.",
+    "Dólar y euro: dato oficial del 30 de diciembre, fecha explícita.",
+    "No se completó render integral ni prueba audible en la recuperación."
+  ],
+  "control": {
+    "diseno": "3.0",
+    "articulos": 12,
+    "parrafos": 105,
+    "fotografias": 2,
+    "anclas_rotas": [],
+    "ids_duplicados": [],
+    "voz": "Recursos canónicos inline; control estructural",
+    "visual": "Render y prueba audible pendientes",
+    "medios": {
+      "iran": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tehran%2C_Milad_Tower.jpg/960px-Tehran%2C_Milad_Tower.jpg",
+        "Teherán y torre Milad · Mehrraz · 22 diciembre 2019 · Archivo",
+        "https://commons.wikimedia.org/wiki/File:Tehran,_Milad_Tower.jpg",
+        "4.0"
+      ],
+      "cobre": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Chuquicamata_copper_mine_chile.jpg/960px-Chuquicamata_copper_mine_chile.jpg",
+        "Vista aérea de Chuquicamata · Owen Cliffe · mayo 2004 · Archivo",
+        "https://commons.wikimedia.org/wiki/File:Chuquicamata_copper_mine_chile.jpg",
+        "3.0"
+      ]
+    },
+    "blob_recuperado": "8d4ca2cc605dec86ff077d780476dd3578c7b7ca"
+  },
+  "recuperacion": "2027-01-02T10:48:29-03:00"
+}
