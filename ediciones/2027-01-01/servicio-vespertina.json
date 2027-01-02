@@ -1,0 +1,187 @@
+{
+  "fecha": "2027-01-01",
+  "tipo": "vespertina",
+  "zona_horaria": "America/Santiago",
+  "consulta": "2027-01-02T12:28:58-03:00",
+  "cierre": "2027-01-02T12:28:58-03:00",
+  "recuperacion": "2027-01-02T12:28:58-03:00",
+  "corte_informativo": "2027-01-01, sin hechos fechados el día 2; no se recuperó el cierre original",
+  "tiempo": [
+    {
+      "city": "Santiago",
+      "max": 34,
+      "min": null,
+      "condition": "Máxima prevista",
+      "source": "Meteored · ECMWF",
+      "url": "https://www.meteored.cl/noticias/prediccion/hasta-33-c-en-aysen-la-dorsal-calida-desplazara-las-altas-temperaturas-hacia-la-patagonia-este-fin-de-semana.html",
+      "period": "1 ene · previsión publicada 31 dic",
+      "verified": true,
+      "ciudad": "Santiago",
+      "condicion": "Máxima prevista",
+      "fuente": "Meteored · ECMWF",
+      "fecha": "2027-01-01",
+      "vigencia": "2027-01-01",
+      "periodo": "1 ene · previsión publicada 31 dic",
+      "unidad": "°C",
+      "consultado": "2027-01-02T12:28:58-03:00"
+    },
+    {
+      "city": "Concepción",
+      "max": 25,
+      "min": null,
+      "condition": "Máxima prevista",
+      "source": "Meteored · ECMWF",
+      "url": "https://www.meteored.cl/noticias/prediccion/hasta-33-c-en-aysen-la-dorsal-calida-desplazara-las-altas-temperaturas-hacia-la-patagonia-este-fin-de-semana.html",
+      "period": "1 ene · previsión publicada 31 dic",
+      "verified": true,
+      "ciudad": "Concepción",
+      "condicion": "Máxima prevista",
+      "fuente": "Meteored · ECMWF",
+      "fecha": "2027-01-01",
+      "vigencia": "2027-01-01",
+      "periodo": "1 ene · previsión publicada 31 dic",
+      "unidad": "°C",
+      "consultado": "2027-01-02T12:28:58-03:00"
+    },
+    {
+      "city": "Casablanca",
+      "max": null,
+      "min": null,
+      "condition": "Sin dato verificado",
+      "source": "Meteored / AccuWeather",
+      "url": "https://www.meteored.cl/tiempo-en_Casablanca-America%2BSur-Chile-Valparaiso--1-18194.html",
+      "period": "1 ene · no se recuperó pronóstico reproducible",
+      "verified": false,
+      "ciudad": "Casablanca",
+      "condicion": "Sin dato verificado",
+      "fuente": "Meteored / AccuWeather",
+      "fecha": "2027-01-01",
+      "vigencia": "2027-01-01",
+      "periodo": "1 ene · no se recuperó pronóstico reproducible",
+      "unidad": "°C",
+      "consultado": "2027-01-02T12:28:58-03:00"
+    }
+  ],
+  "indicadores": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1021.95,
+      "display": "$1.021,95",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fecha": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "unidad": "CLP",
+      "consultado": "2027-01-02T12:28:58-03:00",
+      "verified": true,
+      "evidence": "Banco Central valor reproducido en portal 2 ene y evidencia del último día hábil en Matinal 1 ene (30 dic)."
+    },
+    {
+      "nombre": "UF",
+      "valor": 41686.55,
+      "display": "$41.686,55",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/uf/uf2027.htm",
+      "fecha": "2027-01-01",
+      "vigencia": "2027-01-01",
+      "unidad": "CLP",
+      "consultado": "2027-01-02T12:28:58-03:00",
+      "verified": true,
+      "evidence": "SII tabla enero día 1"
+    },
+    {
+      "nombre": "Euro",
+      "valor": 1086.83,
+      "display": "$1.086,83",
+      "source": "Banco Central",
+      "fuente": "Banco Central",
+      "url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios",
+      "fecha": "2026-12-30",
+      "vigencia": "2026-12-30",
+      "unidad": "CLP",
+      "consultado": "2027-01-02T12:28:58-03:00",
+      "verified": true,
+      "evidence": "Banco Central valor reproducido en portal 2 ene y evidencia del último día hábil en Matinal 1 ene (30 dic)."
+    },
+    {
+      "nombre": "UTM",
+      "valor": 73239,
+      "display": "$73.239",
+      "source": "SII",
+      "fuente": "SII",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2027.htm",
+      "fecha": "2027-01",
+      "vigencia": "2027-01",
+      "unidad": "CLP",
+      "consultado": "2027-01-02T12:28:58-03:00",
+      "verified": true,
+      "evidence": "SII tabla enero"
+    }
+  ],
+  "intentos": [
+    {
+      "fuente": "DMC",
+      "resultado": "No se obtuvo archivo de pronóstico por ciudad para la tarde del 1; Senapred 31 dic conserva contexto general",
+      "url": "https://www.senapred.cl/2026/12/31/autoridades-actualizan-informacion-sobre-episodio-de-altas-temperaturas-extremas-entre-coquimbo-y-los-lagos/"
+    },
+    {
+      "fuente": "Yr",
+      "resultado": "Bloqueado por robots.txt en la búsqueda; no se obtuvo pronóstico histórico reproducible"
+    },
+    {
+      "fuente": "Meteored",
+      "resultado": "Pronóstico fechado ECMWF disponible, Santiago y Concepción; tarjeta Casablanca cambiante y sin confirmación reproducible"
+    },
+    {
+      "fuente": "AccuWeather",
+      "resultado": "Resultado indexado 1 ene, pero al abrir se recuperó 17 dic; descartado para Casablanca",
+      "url": "https://www.accuweather.com/en/cl/casablanca/61301/weather-forecast/61301"
+    }
+  ],
+  "control": {
+    "diseno": "3.0",
+    "articulos": 13,
+    "palabras": 1948,
+    "fotografias": 2,
+    "ilustraciones": 1,
+    "medios": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2017_Santiago_de_Chile_-_R%C3%ADo_Mapocho_desde_el_Puente_de_la_calle_Patronato.jpg/960px-2017_Santiago_de_Chile_-_R%C3%ADo_Mapocho_desde_el_Puente_de_la_calle_Patronato.jpg",
+        "alt": "Vista del río Mapocho desde el puente de calle Patronato",
+        "caption": "El Mapocho en Santiago, desde el puente de calle Patronato. Archivo, 5 jul 2017: no muestra el episodio actual.",
+        "author": "Felipe Restrepo Acosta",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Santiago_de_Chile_-_R%C3%ADo_Mapocho_desde_el_Puente_de_la_calle_Patronato.jpg",
+        "license": "CC BY-SA 4.0",
+        "licurl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Building_Parliment_Lithuania_Vilnius.jpg/960px-Building_Parliment_Lithuania_Vilnius.jpg",
+        "alt": "Edificio del Parlamento de Lituania en Vilna",
+        "caption": "Parlamento de Lituania, Vilna. Archivo, 30 nov 2025; no corresponde a la ceremonia de la presidencia europea.",
+        "author": "Mojmir Churavy",
+        "source": "https://commons.wikimedia.org/wiki/File:Building_Parliment_Lithuania_Vilnius.jpg",
+        "license": "CC0 1.0",
+        "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ],
+    "anclas_rotas": [],
+    "ids_duplicados": [],
+    "voz": "Script original y panel íntegros; un botón por artículo; prueba audible pendiente",
+    "visual": "Inspección estática; intento Chromium falló (binario no disponible); render integral y prueba audible pendientes",
+    "estado_historico": "Nueva producción de recuperación; original no disponible. No tocar alias ni latest del 2 ene."
+  },
+  "stage2": {
+    "1_portada": "OK estructura 4 titulares y tiempos",
+    "2_imagen_principal": "OK recuperación miniatura y licencia",
+    "3_interiores": "OK una fotografía interior y gráfica informativa; dos días anteriores revisados",
+    "4_creditos": "OK autor, fecha, archivo, licencia, fuente y reducción",
+    "5_composicion": "OK patrones portada, lead y pares; inspección estática",
+    "6_blancos": "Control estructural; render pendiente",
+    "7_legibilidad": "CSS 3.0 íntegro; render pendiente",
+    "8_identidad": "OK CSS exacto 3.0",
+    "9_integridad": "OK todos los artículos del manuscrito y controles de voz",
+    "10_revision": "No disponible: intento de render Chromium falló por binario ausente; revisión estática completada"
+  }
+}

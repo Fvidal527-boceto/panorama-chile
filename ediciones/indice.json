@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T10:51:00-03:00",
+  "updated_at": "2027-01-02T12:29:32-03:00",
   "latest": {
     "matinal": {
       "fecha": "2027-01-02",
@@ -27,6 +27,12 @@
       "tipo": "matinal",
       "url": "ediciones/2027-01-02/matinal.html",
       "titulo": "Matinal · 2 de enero de 2027"
+    },
+    {
+      "fecha": "2027-01-01",
+      "tipo": "vespertina",
+      "url": "ediciones/2027-01-01/vespertina.html",
+      "titulo": "Vespertina · 1 de enero de 2027"
     },
     {
       "fecha": "2027-01-01",
